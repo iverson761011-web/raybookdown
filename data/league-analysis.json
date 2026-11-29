@@ -4,8 +4,8 @@
   "Platform": "yahoo",
   "Season": 2026,
   "Status": "ok",
-  "GeneratedAtUtc": "2026-11-29T07:12:57.243Z",
-  "RetrievedAtUtc": "2026-11-29T07:12:53.5294401+00:00",
+  "GeneratedAtUtc": "2026-11-29T08:47:31.904Z",
+  "RetrievedAtUtc": "2026-11-29T08:47:28.2982824+00:00",
   "SourceUpdatedAtUtc": null,
   "CurrentWeek": 6,
   "TeamCount": 14,
@@ -19,15 +19,15 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:44.6596388+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:44.6596388+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:21.2187195+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:21.2187195+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
           "PlayerCount": 14,
           "Players": [
             {
-              "Player": "Fred VanVleet",
+              "Player": "Payton Pritchard",
               "Position": "PG",
               "Status": null,
               "EligiblePositions": [
@@ -35,7 +35,7 @@
                 "G",
                 "Util"
               ],
-              "TeamCode": "HOU",
+              "TeamCode": "BOS",
               "IsUndroppable": false
             },
             {
@@ -52,15 +52,16 @@
               "IsUndroppable": false
             },
             {
-              "Player": "Christian Anderson",
+              "Player": "Jordan Goodwin",
               "Position": "G",
               "Status": null,
               "EligiblePositions": [
                 "PG",
+                "SG",
                 "G",
                 "Util"
               ],
-              "TeamCode": "CHA",
+              "TeamCode": "PHX",
               "IsUndroppable": false
             },
             {
@@ -145,20 +146,19 @@
               "IsUndroppable": false
             },
             {
-              "Player": "Jordan Goodwin",
+              "Player": "Fred VanVleet",
               "Position": "BN",
               "Status": null,
               "EligiblePositions": [
                 "PG",
-                "SG",
                 "G",
                 "Util"
               ],
-              "TeamCode": "PHX",
+              "TeamCode": "HOU",
               "IsUndroppable": false
             },
             {
-              "Player": "Payton Pritchard",
+              "Player": "Christian Anderson",
               "Position": "BN",
               "Status": null,
               "EligiblePositions": [
@@ -166,7 +166,7 @@
                 "G",
                 "Util"
               ],
-              "TeamCode": "BOS",
+              "TeamCode": "CHA",
               "IsUndroppable": false
             },
             {
@@ -221,8 +221,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -370,8 +370,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -385,25 +385,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo PPPPPPPPP Baskets 陣容",
-          "RetrievedAtUtc": "2026-11-29T07:12:44.6596388+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:21.2187195+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo PPPPPPPPP Baskets 當週比分",
-          "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo PPPPPPPPP Baskets 取得額度",
-          "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-11-29T07:12:39.6866161+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:17.5867592+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -543,7 +543,7 @@
       "Recommendations": {
         "SchemaVersion": 1,
         "Status": "insufficient_data",
-        "GeneratedAtUtc": "2026-11-29T07:12:57.243Z",
+        "GeneratedAtUtc": "2026-11-29T08:47:31.904Z",
         "ReportDateET": "2026-11-28",
         "Strategy": "aggressive_week",
         "Reasons": [
@@ -554,15 +554,15 @@
         "WatchCandidates": [],
         "DropReviews": [
           {
-            "Player": "Fred VanVleet",
-            "TeamCode": "HOU",
+            "Player": "Payton Pritchard",
+            "TeamCode": "BOS",
             "SampleGames7": 3,
-            "SampleGames14": 6,
+            "SampleGames14": 7,
             "RemainingGames": 0,
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
               "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
             ],
             "Protected": false
           },
@@ -580,15 +580,15 @@
             "Protected": false
           },
           {
-            "Player": "Christian Anderson",
-            "TeamCode": "CHA",
+            "Player": "Jordan Goodwin",
+            "TeamCode": "PHX",
             "SampleGames7": 3,
-            "SampleGames14": 6,
+            "SampleGames14": 7,
             "RemainingGames": 0,
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
-              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
+              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
             ],
             "Protected": false
           },
@@ -675,23 +675,23 @@
             "Protected": false
           },
           {
-            "Player": "Jordan Goodwin",
-            "TeamCode": "PHX",
+            "Player": "Fred VanVleet",
+            "TeamCode": "HOU",
             "SampleGames7": 3,
-            "SampleGames14": 7,
+            "SampleGames14": 6,
             "RemainingGames": 0,
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
-              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
               "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
             ],
             "Protected": false
           },
           {
-            "Player": "Payton Pritchard",
-            "TeamCode": "BOS",
+            "Player": "Christian Anderson",
+            "TeamCode": "CHA",
             "SampleGames7": 3,
-            "SampleGames14": 7,
+            "SampleGames14": 6,
             "RemainingGames": 0,
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
@@ -752,25 +752,25 @@
         "Sources": [
           {
             "Name": "Flaim / Yahoo Roster",
-            "RetrievedAtUtc": "2026-11-29T07:12:44.659Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:21.218Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Market",
-            "RetrievedAtUtc": "2026-11-29T07:12:39.686Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:17.586Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Matchup",
-            "RetrievedAtUtc": "2026-11-29T07:12:36.554Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.027Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Budget",
-            "RetrievedAtUtc": "2026-11-29T07:12:37.647Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.822Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
@@ -782,19 +782,19 @@
           },
           {
             "Name": "NBA官方完整比賽日",
-            "RetrievedAtUtc": "2026-11-29T07:12:21.444Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:02.969Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/games?date=2026-11-28"
           },
           {
             "Name": "NBA官方傷勢報告",
-            "RetrievedAtUtc": "2026-11-29T07:12:22.480Z",
-            "SourceUpdatedAtUtc": "2026-11-29T07:00:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_00AM.pdf"
+            "RetrievedAtUtc": "2026-11-29T08:47:03.725Z",
+            "SourceUpdatedAtUtc": "2026-11-29T08:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45AM.pdf"
           },
           {
             "Name": "NBA官方週賽程",
-            "RetrievedAtUtc": "2026-11-29T07:12:55.303Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:30.179Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/teams"
           }
@@ -826,8 +826,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:45.3869113+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:45.3869113+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:21.8207198+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:21.8207198+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -850,7 +850,7 @@
               "IsUndroppable": true
             },
             {
-              "Player": "Egor Dëmin",
+              "Player": "De'Anthony Melton",
               "Position": "SG",
               "Status": null,
               "EligiblePositions": [
@@ -859,7 +859,7 @@
                 "G",
                 "Util"
               ],
-              "TeamCode": "BKN",
+              "TeamCode": "GSW",
               "IsUndroppable": false
             },
             {
@@ -888,6 +888,20 @@
                 "Util"
               ],
               "TeamCode": "LAC",
+              "IsUndroppable": false
+            },
+            {
+              "Player": "Kelly Oubre Jr.",
+              "Position": "PF",
+              "Status": null,
+              "EligiblePositions": [
+                "SF",
+                "PF",
+                "F",
+                "FC",
+                "Util"
+              ],
+              "TeamCode": "IND",
               "IsUndroppable": false
             },
             {
@@ -941,20 +955,6 @@
               "IsUndroppable": false
             },
             {
-              "Player": "Kelly Oubre Jr.",
-              "Position": "Util",
-              "Status": null,
-              "EligiblePositions": [
-                "SF",
-                "PF",
-                "F",
-                "FC",
-                "Util"
-              ],
-              "TeamCode": "IND",
-              "IsUndroppable": false
-            },
-            {
               "Player": "Cedric Coward",
               "Position": "Util",
               "Status": null,
@@ -970,8 +970,8 @@
               "IsUndroppable": false
             },
             {
-              "Player": "De'Anthony Melton",
-              "Position": "BN",
+              "Player": "Egor Dëmin",
+              "Position": "Util",
               "Status": null,
               "EligiblePositions": [
                 "PG",
@@ -979,7 +979,7 @@
                 "G",
                 "Util"
               ],
-              "TeamCode": "GSW",
+              "TeamCode": "BKN",
               "IsUndroppable": false
             },
             {
@@ -1029,8 +1029,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -1049,7 +1049,7 @@
             "Losses": 7,
             "Ties": 1
           },
-          "OwnGamesRemaining": 5,
+          "OwnGamesRemaining": 6,
           "OpponentGamesRemaining": 5,
           "Categories": [
             {
@@ -1178,8 +1178,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -1193,25 +1193,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo BenKidd's Brilliant Team 陣容",
-          "RetrievedAtUtc": "2026-11-29T07:12:45.3869113+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:21.8207198+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo BenKidd's Brilliant Team 當週比分",
-          "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo BenKidd's Brilliant Team 取得額度",
-          "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-11-29T07:12:39.6866161+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:17.5867592+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -1348,7 +1348,7 @@
       "Recommendations": {
         "SchemaVersion": 1,
         "Status": "insufficient_data",
-        "GeneratedAtUtc": "2026-11-29T07:12:57.243Z",
+        "GeneratedAtUtc": "2026-11-29T08:47:31.904Z",
         "ReportDateET": "2026-11-28",
         "Strategy": "aggressive_week",
         "Reasons": [
@@ -1373,14 +1373,15 @@
             "Protected": true
           },
           {
-            "Player": "Egor Dëmin",
-            "TeamCode": "BKN",
-            "SampleGames7": 4,
-            "SampleGames14": 7,
+            "Player": "De'Anthony Melton",
+            "TeamCode": "GSW",
+            "SampleGames7": 2,
+            "SampleGames14": 5,
             "RemainingGames": 0,
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
-              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
               "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
             ],
             "Protected": false
@@ -1409,6 +1410,19 @@
               "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
               "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
               "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+            ],
+            "Protected": false
+          },
+          {
+            "Player": "Kelly Oubre Jr.",
+            "TeamCode": "IND",
+            "SampleGames7": 4,
+            "SampleGames14": 7,
+            "RemainingGames": 0,
+            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+            "Reasons": [
+              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
             ],
             "Protected": false
           },
@@ -1466,19 +1480,6 @@
             "Protected": false
           },
           {
-            "Player": "Kelly Oubre Jr.",
-            "TeamCode": "IND",
-            "SampleGames7": 4,
-            "SampleGames14": 7,
-            "RemainingGames": 0,
-            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
-            "Reasons": [
-              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
-            ],
-            "Protected": false
-          },
-          {
             "Player": "Cedric Coward",
             "TeamCode": "MEM",
             "SampleGames7": 3,
@@ -1492,15 +1493,14 @@
             "Protected": false
           },
           {
-            "Player": "De'Anthony Melton",
-            "TeamCode": "GSW",
-            "SampleGames7": 2,
-            "SampleGames14": 5,
+            "Player": "Egor Dëmin",
+            "TeamCode": "BKN",
+            "SampleGames7": 4,
+            "SampleGames14": 7,
             "RemainingGames": 0,
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
-              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
               "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
             ],
             "Protected": false
@@ -1554,25 +1554,25 @@
         "Sources": [
           {
             "Name": "Flaim / Yahoo Roster",
-            "RetrievedAtUtc": "2026-11-29T07:12:45.386Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:21.820Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Market",
-            "RetrievedAtUtc": "2026-11-29T07:12:39.686Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:17.586Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Matchup",
-            "RetrievedAtUtc": "2026-11-29T07:12:36.554Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.027Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Budget",
-            "RetrievedAtUtc": "2026-11-29T07:12:37.647Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.822Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
@@ -1584,19 +1584,19 @@
           },
           {
             "Name": "NBA官方完整比賽日",
-            "RetrievedAtUtc": "2026-11-29T07:12:21.444Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:02.969Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/games?date=2026-11-28"
           },
           {
             "Name": "NBA官方傷勢報告",
-            "RetrievedAtUtc": "2026-11-29T07:12:22.480Z",
-            "SourceUpdatedAtUtc": "2026-11-29T07:00:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_00AM.pdf"
+            "RetrievedAtUtc": "2026-11-29T08:47:03.725Z",
+            "SourceUpdatedAtUtc": "2026-11-29T08:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45AM.pdf"
           },
           {
             "Name": "NBA官方週賽程",
-            "RetrievedAtUtc": "2026-11-29T07:12:55.303Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:30.179Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/teams"
           }
@@ -1628,8 +1628,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:46.1212419+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:46.1212419+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:22.4008764+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:22.4008764+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -1816,8 +1816,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -1965,8 +1965,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -1980,25 +1980,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo Derek's Boss Team 陣容",
-          "RetrievedAtUtc": "2026-11-29T07:12:46.1212419+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:22.4008764+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Derek's Boss Team 當週比分",
-          "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Derek's Boss Team 取得額度",
-          "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-11-29T07:12:39.6866161+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:17.5867592+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -2139,7 +2139,7 @@
       "Recommendations": {
         "SchemaVersion": 1,
         "Status": "insufficient_data",
-        "GeneratedAtUtc": "2026-11-29T07:12:57.243Z",
+        "GeneratedAtUtc": "2026-11-29T08:47:31.904Z",
         "ReportDateET": "2026-11-28",
         "Strategy": "aggressive_week",
         "Reasons": [
@@ -2333,25 +2333,25 @@
         "Sources": [
           {
             "Name": "Flaim / Yahoo Roster",
-            "RetrievedAtUtc": "2026-11-29T07:12:46.121Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:22.400Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Market",
-            "RetrievedAtUtc": "2026-11-29T07:12:39.686Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:17.586Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Matchup",
-            "RetrievedAtUtc": "2026-11-29T07:12:36.554Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.027Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Budget",
-            "RetrievedAtUtc": "2026-11-29T07:12:37.647Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.822Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
@@ -2363,19 +2363,19 @@
           },
           {
             "Name": "NBA官方完整比賽日",
-            "RetrievedAtUtc": "2026-11-29T07:12:21.444Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:02.969Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/games?date=2026-11-28"
           },
           {
             "Name": "NBA官方傷勢報告",
-            "RetrievedAtUtc": "2026-11-29T07:12:22.480Z",
-            "SourceUpdatedAtUtc": "2026-11-29T07:00:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_00AM.pdf"
+            "RetrievedAtUtc": "2026-11-29T08:47:03.725Z",
+            "SourceUpdatedAtUtc": "2026-11-29T08:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45AM.pdf"
           },
           {
             "Name": "NBA官方週賽程",
-            "RetrievedAtUtc": "2026-11-29T07:12:55.303Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:30.179Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/teams"
           }
@@ -2407,8 +2407,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:46.9811583+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:46.9811583+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:22.9766180+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:22.9766180+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -2590,8 +2590,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -2739,8 +2739,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -2754,25 +2754,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo HanK's Agreeable Team 陣容",
-          "RetrievedAtUtc": "2026-11-29T07:12:46.9811583+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:22.9766180+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo HanK's Agreeable Team 當週比分",
-          "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo HanK's Agreeable Team 取得額度",
-          "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-11-29T07:12:39.6866161+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:17.5867592+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -2910,7 +2910,7 @@
       "Recommendations": {
         "SchemaVersion": 1,
         "Status": "insufficient_data",
-        "GeneratedAtUtc": "2026-11-29T07:12:57.243Z",
+        "GeneratedAtUtc": "2026-11-29T08:47:31.904Z",
         "ReportDateET": "2026-11-28",
         "Strategy": "aggressive_week",
         "Reasons": [
@@ -3086,25 +3086,25 @@
         "Sources": [
           {
             "Name": "Flaim / Yahoo Roster",
-            "RetrievedAtUtc": "2026-11-29T07:12:46.981Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:22.976Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Market",
-            "RetrievedAtUtc": "2026-11-29T07:12:39.686Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:17.586Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Matchup",
-            "RetrievedAtUtc": "2026-11-29T07:12:36.554Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.027Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Budget",
-            "RetrievedAtUtc": "2026-11-29T07:12:37.647Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.822Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
@@ -3116,19 +3116,19 @@
           },
           {
             "Name": "NBA官方完整比賽日",
-            "RetrievedAtUtc": "2026-11-29T07:12:21.444Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:02.969Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/games?date=2026-11-28"
           },
           {
             "Name": "NBA官方傷勢報告",
-            "RetrievedAtUtc": "2026-11-29T07:12:22.480Z",
-            "SourceUpdatedAtUtc": "2026-11-29T07:00:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_00AM.pdf"
+            "RetrievedAtUtc": "2026-11-29T08:47:03.725Z",
+            "SourceUpdatedAtUtc": "2026-11-29T08:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45AM.pdf"
           },
           {
             "Name": "NBA官方週賽程",
-            "RetrievedAtUtc": "2026-11-29T07:12:55.303Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:30.179Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/teams"
           }
@@ -3160,8 +3160,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:47.6801700+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:47.6801700+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:23.5947273+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:23.5947273+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -3250,34 +3250,8 @@
               "IsUndroppable": false
             },
             {
-              "Player": "Isaiah Hartenstein",
-              "Position": "C",
-              "Status": null,
-              "EligiblePositions": [
-                "C",
-                "FC",
-                "Util"
-              ],
-              "TeamCode": "OKC",
-              "IsUndroppable": false
-            },
-            {
-              "Player": "Jalen Smith",
-              "Position": "FC",
-              "Status": null,
-              "EligiblePositions": [
-                "PF",
-                "F",
-                "C",
-                "FC",
-                "Util"
-              ],
-              "TeamCode": "CHI",
-              "IsUndroppable": false
-            },
-            {
               "Player": "Jusuf Nurkić",
-              "Position": "Util",
+              "Position": "C",
               "Status": null,
               "EligiblePositions": [
                 "C",
@@ -3289,7 +3263,7 @@
             },
             {
               "Player": "Derik Queen",
-              "Position": "Util",
+              "Position": "FC",
               "Status": null,
               "EligiblePositions": [
                 "PF",
@@ -3302,8 +3276,34 @@
               "IsUndroppable": false
             },
             {
+              "Player": "Isaiah Hartenstein",
+              "Position": "Util",
+              "Status": null,
+              "EligiblePositions": [
+                "C",
+                "FC",
+                "Util"
+              ],
+              "TeamCode": "OKC",
+              "IsUndroppable": false
+            },
+            {
+              "Player": "Jalen Smith",
+              "Position": "Util",
+              "Status": null,
+              "EligiblePositions": [
+                "PF",
+                "F",
+                "C",
+                "FC",
+                "Util"
+              ],
+              "TeamCode": "CHI",
+              "IsUndroppable": false
+            },
+            {
               "Player": "Josh Giddey",
-              "Position": "BN",
+              "Position": "Util",
               "Status": "O",
               "EligiblePositions": [
                 "PG",
@@ -3369,8 +3369,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -3518,8 +3518,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -3533,25 +3533,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo Jie 陣容",
-          "RetrievedAtUtc": "2026-11-29T07:12:47.6801700+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:23.5947273+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Jie 當週比分",
-          "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Jie 取得額度",
-          "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-11-29T07:12:39.6866161+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:17.5867592+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -3689,7 +3689,7 @@
       "Recommendations": {
         "SchemaVersion": 1,
         "Status": "insufficient_data",
-        "GeneratedAtUtc": "2026-11-29T07:12:57.243Z",
+        "GeneratedAtUtc": "2026-11-29T08:47:31.904Z",
         "ReportDateET": "2026-11-28",
         "Strategy": "aggressive_week",
         "Reasons": [
@@ -3780,33 +3780,6 @@
             "Protected": false
           },
           {
-            "Player": "Isaiah Hartenstein",
-            "TeamCode": "OKC",
-            "SampleGames7": 4,
-            "SampleGames14": 7,
-            "RemainingGames": 0,
-            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
-            "Reasons": [
-              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
-            ],
-            "Protected": false
-          },
-          {
-            "Player": "Jalen Smith",
-            "TeamCode": "CHI",
-            "SampleGames7": 3,
-            "SampleGames14": 5,
-            "RemainingGames": 0,
-            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
-            "Reasons": [
-              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
-            ],
-            "Protected": false
-          },
-          {
             "Player": "Jusuf Nurkić",
             "TeamCode": "UTA",
             "SampleGames7": 1,
@@ -3830,6 +3803,33 @@
             "Reasons": [
               "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
               "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+            ],
+            "Protected": false
+          },
+          {
+            "Player": "Isaiah Hartenstein",
+            "TeamCode": "OKC",
+            "SampleGames7": 4,
+            "SampleGames14": 7,
+            "RemainingGames": 0,
+            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+            "Reasons": [
+              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
+            ],
+            "Protected": false
+          },
+          {
+            "Player": "Jalen Smith",
+            "TeamCode": "CHI",
+            "SampleGames7": 3,
+            "SampleGames14": 5,
+            "RemainingGames": 0,
+            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+            "Reasons": [
+              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
               "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
             ],
             "Protected": false
@@ -3897,25 +3897,25 @@
         "Sources": [
           {
             "Name": "Flaim / Yahoo Roster",
-            "RetrievedAtUtc": "2026-11-29T07:12:47.680Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:23.594Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Market",
-            "RetrievedAtUtc": "2026-11-29T07:12:39.686Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:17.586Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Matchup",
-            "RetrievedAtUtc": "2026-11-29T07:12:36.554Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.027Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Budget",
-            "RetrievedAtUtc": "2026-11-29T07:12:37.647Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.822Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
@@ -3927,19 +3927,19 @@
           },
           {
             "Name": "NBA官方完整比賽日",
-            "RetrievedAtUtc": "2026-11-29T07:12:21.444Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:02.969Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/games?date=2026-11-28"
           },
           {
             "Name": "NBA官方傷勢報告",
-            "RetrievedAtUtc": "2026-11-29T07:12:22.480Z",
-            "SourceUpdatedAtUtc": "2026-11-29T07:00:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_00AM.pdf"
+            "RetrievedAtUtc": "2026-11-29T08:47:03.725Z",
+            "SourceUpdatedAtUtc": "2026-11-29T08:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45AM.pdf"
           },
           {
             "Name": "NBA官方週賽程",
-            "RetrievedAtUtc": "2026-11-29T07:12:55.303Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:30.179Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/teams"
           }
@@ -3971,8 +3971,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:48.3842053+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:48.3842053+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:24.1736286+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:24.1736286+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -4045,7 +4045,7 @@
               "IsUndroppable": true
             },
             {
-              "Player": "Noah Clowney",
+              "Player": "Joan Beringer",
               "Position": "F",
               "Status": null,
               "EligiblePositions": [
@@ -4055,7 +4055,7 @@
                 "FC",
                 "Util"
               ],
-              "TeamCode": "BKN",
+              "TeamCode": "MIN",
               "IsUndroppable": false
             },
             {
@@ -4144,8 +4144,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -4164,7 +4164,7 @@
             "Losses": 2,
             "Ties": 3
           },
-          "OwnGamesRemaining": 9,
+          "OwnGamesRemaining": 10,
           "OpponentGamesRemaining": 7,
           "Categories": [
             {
@@ -4293,8 +4293,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -4308,25 +4308,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo 新店皮霸 陣容",
-          "RetrievedAtUtc": "2026-11-29T07:12:48.3842053+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:24.1736286+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 新店皮霸 當週比分",
-          "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 新店皮霸 取得額度",
-          "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-11-29T07:12:39.6866161+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:17.5867592+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -4460,7 +4460,7 @@
       "Recommendations": {
         "SchemaVersion": 1,
         "Status": "insufficient_data",
-        "GeneratedAtUtc": "2026-11-29T07:12:57.243Z",
+        "GeneratedAtUtc": "2026-11-29T08:47:31.904Z",
         "ReportDateET": "2026-11-28",
         "Strategy": "aggressive_week",
         "Reasons": [
@@ -4539,14 +4539,14 @@
             "Protected": true
           },
           {
-            "Player": "Noah Clowney",
-            "TeamCode": "BKN",
-            "SampleGames7": 4,
+            "Player": "Joan Beringer",
+            "TeamCode": "MIN",
+            "SampleGames7": 3,
             "SampleGames14": 7,
             "RemainingGames": 0,
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
-              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
               "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
             ],
             "Protected": false
@@ -4639,25 +4639,25 @@
         "Sources": [
           {
             "Name": "Flaim / Yahoo Roster",
-            "RetrievedAtUtc": "2026-11-29T07:12:48.384Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:24.173Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Market",
-            "RetrievedAtUtc": "2026-11-29T07:12:39.686Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:17.586Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Matchup",
-            "RetrievedAtUtc": "2026-11-29T07:12:36.554Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.027Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Budget",
-            "RetrievedAtUtc": "2026-11-29T07:12:37.647Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.822Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
@@ -4669,19 +4669,19 @@
           },
           {
             "Name": "NBA官方完整比賽日",
-            "RetrievedAtUtc": "2026-11-29T07:12:21.444Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:02.969Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/games?date=2026-11-28"
           },
           {
             "Name": "NBA官方傷勢報告",
-            "RetrievedAtUtc": "2026-11-29T07:12:22.480Z",
-            "SourceUpdatedAtUtc": "2026-11-29T07:00:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_00AM.pdf"
+            "RetrievedAtUtc": "2026-11-29T08:47:03.725Z",
+            "SourceUpdatedAtUtc": "2026-11-29T08:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45AM.pdf"
           },
           {
             "Name": "NBA官方週賽程",
-            "RetrievedAtUtc": "2026-11-29T07:12:55.303Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:30.179Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/teams"
           }
@@ -4713,8 +4713,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:49.2114924+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:49.2114924+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:24.8101204+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:24.8101204+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -4792,15 +4792,17 @@
               "IsUndroppable": false
             },
             {
-              "Player": "Kel'el Ware",
+              "Player": "Domantas Sabonis",
               "Position": "C",
               "Status": null,
               "EligiblePositions": [
+                "PF",
+                "F",
                 "C",
                 "FC",
                 "Util"
               ],
-              "TeamCode": "MIL",
+              "TeamCode": "SAC",
               "IsUndroppable": false
             },
             {
@@ -4857,17 +4859,15 @@
               "IsUndroppable": false
             },
             {
-              "Player": "Domantas Sabonis",
+              "Player": "Kel'el Ware",
               "Position": "BN",
               "Status": null,
               "EligiblePositions": [
-                "PF",
-                "F",
                 "C",
                 "FC",
                 "Util"
               ],
-              "TeamCode": "SAC",
+              "TeamCode": "MIL",
               "IsUndroppable": false
             },
             {
@@ -4903,8 +4903,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -5052,8 +5052,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -5067,25 +5067,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo Mamba 陣容",
-          "RetrievedAtUtc": "2026-11-29T07:12:49.2114924+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:24.8101204+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Mamba 當週比分",
-          "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Mamba 取得額度",
-          "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-11-29T07:12:39.6866161+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:17.5867592+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -5227,7 +5227,7 @@
       "Recommendations": {
         "SchemaVersion": 1,
         "Status": "insufficient_data",
-        "GeneratedAtUtc": "2026-11-29T07:12:57.243Z",
+        "GeneratedAtUtc": "2026-11-29T08:47:31.904Z",
         "ReportDateET": "2026-11-28",
         "Strategy": "aggressive_week",
         "Reasons": [
@@ -5303,15 +5303,16 @@
             "Protected": false
           },
           {
-            "Player": "Kel'el Ware",
-            "TeamCode": "MIL",
-            "SampleGames7": 4,
-            "SampleGames14": 8,
+            "Player": "Domantas Sabonis",
+            "TeamCode": "SAC",
+            "SampleGames7": 2,
+            "SampleGames14": 6,
             "RemainingGames": 0,
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
-              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
+              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
             ],
             "Protected": false
           },
@@ -5370,16 +5371,15 @@
             "Protected": false
           },
           {
-            "Player": "Domantas Sabonis",
-            "TeamCode": "SAC",
-            "SampleGames7": 2,
-            "SampleGames14": 6,
+            "Player": "Kel'el Ware",
+            "TeamCode": "MIL",
+            "SampleGames7": 4,
+            "SampleGames14": 8,
             "RemainingGames": 0,
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
-              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
             ],
             "Protected": false
           },
@@ -5418,25 +5418,25 @@
         "Sources": [
           {
             "Name": "Flaim / Yahoo Roster",
-            "RetrievedAtUtc": "2026-11-29T07:12:49.211Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:24.810Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Market",
-            "RetrievedAtUtc": "2026-11-29T07:12:39.686Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:17.586Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Matchup",
-            "RetrievedAtUtc": "2026-11-29T07:12:36.554Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.027Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Budget",
-            "RetrievedAtUtc": "2026-11-29T07:12:37.647Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.822Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
@@ -5448,19 +5448,19 @@
           },
           {
             "Name": "NBA官方完整比賽日",
-            "RetrievedAtUtc": "2026-11-29T07:12:21.444Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:02.969Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/games?date=2026-11-28"
           },
           {
             "Name": "NBA官方傷勢報告",
-            "RetrievedAtUtc": "2026-11-29T07:12:22.480Z",
-            "SourceUpdatedAtUtc": "2026-11-29T07:00:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_00AM.pdf"
+            "RetrievedAtUtc": "2026-11-29T08:47:03.725Z",
+            "SourceUpdatedAtUtc": "2026-11-29T08:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45AM.pdf"
           },
           {
             "Name": "NBA官方週賽程",
-            "RetrievedAtUtc": "2026-11-29T07:12:55.303Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:30.179Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/teams"
           }
@@ -5492,72 +5492,42 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:49.9150983+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:49.9150983+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:25.3733124+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:25.3733124+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
           "PlayerCount": 12,
           "Players": [
             {
-              "Player": "Buddy Hield",
-              "Position": "SG",
+              "Player": "Luka Dončić",
+              "Position": "PG",
               "Status": null,
               "EligiblePositions": [
+                "PG",
                 "SG",
                 "G",
-                "SF",
-                "F",
-                "FC",
                 "Util"
               ],
-              "TeamCode": "CHI",
-              "IsUndroppable": false
+              "TeamCode": "LAL",
+              "IsUndroppable": true
             },
             {
-              "Player": "Julius Randle",
-              "Position": "PF",
-              "Status": null,
+              "Player": "Immanuel Quickley",
+              "Position": "SG",
+              "Status": "Q",
               "EligiblePositions": [
-                "PF",
-                "F",
-                "FC",
+                "PG",
+                "SG",
+                "G",
                 "Util"
               ],
-              "TeamCode": "BKN",
-              "IsUndroppable": false
-            },
-            {
-              "Player": "Danny Wolf",
-              "Position": "F",
-              "Status": null,
-              "EligiblePositions": [
-                "PF",
-                "F",
-                "C",
-                "FC",
-                "Util"
-              ],
-              "TeamCode": "BKN",
-              "IsUndroppable": false
-            },
-            {
-              "Player": "Jabari Smith Jr.",
-              "Position": "FC",
-              "Status": null,
-              "EligiblePositions": [
-                "PF",
-                "F",
-                "C",
-                "FC",
-                "Util"
-              ],
-              "TeamCode": "HOU",
+              "TeamCode": "TOR",
               "IsUndroppable": false
             },
             {
               "Player": "Jrue Holiday",
-              "Position": "BN",
+              "Position": "G",
               "Status": null,
               "EligiblePositions": [
                 "PG",
@@ -5569,20 +5539,37 @@
               "IsUndroppable": false
             },
             {
-              "Player": "Donovan Clingan",
-              "Position": "BN",
+              "Player": "Dyson Daniels",
+              "Position": "SF",
               "Status": null,
               "EligiblePositions": [
-                "C",
+                "SG",
+                "G",
+                "SF",
+                "F",
                 "FC",
                 "Util"
               ],
-              "TeamCode": "POR",
+              "TeamCode": "ATL",
+              "IsUndroppable": false
+            },
+            {
+              "Player": "De'Andre Hunter",
+              "Position": "PF",
+              "Status": null,
+              "EligiblePositions": [
+                "SF",
+                "PF",
+                "F",
+                "FC",
+                "Util"
+              ],
+              "TeamCode": "SAC",
               "IsUndroppable": false
             },
             {
               "Player": "Christian Braun",
-              "Position": "BN",
+              "Position": "F",
               "Status": null,
               "EligiblePositions": [
                 "SG",
@@ -5597,58 +5584,70 @@
               "IsUndroppable": false
             },
             {
-              "Player": "Immanuel Quickley",
-              "Position": "BN",
-              "Status": "Q",
-              "EligiblePositions": [
-                "PG",
-                "SG",
-                "G",
-                "Util"
-              ],
-              "TeamCode": "TOR",
-              "IsUndroppable": false
-            },
-            {
-              "Player": "Dyson Daniels",
-              "Position": "BN",
+              "Player": "Donovan Clingan",
+              "Position": "C",
               "Status": null,
               "EligiblePositions": [
-                "SG",
-                "G",
-                "SF",
-                "F",
+                "C",
                 "FC",
                 "Util"
               ],
-              "TeamCode": "ATL",
+              "TeamCode": "POR",
               "IsUndroppable": false
             },
             {
-              "Player": "Luka Dončić",
+              "Player": "Jabari Smith Jr.",
               "Position": "BN",
               "Status": null,
               "EligiblePositions": [
-                "PG",
-                "SG",
-                "G",
+                "PF",
+                "F",
+                "C",
+                "FC",
                 "Util"
               ],
-              "TeamCode": "LAL",
-              "IsUndroppable": true
+              "TeamCode": "HOU",
+              "IsUndroppable": false
             },
             {
-              "Player": "De'Andre Hunter",
+              "Player": "Julius Randle",
               "Position": "BN",
               "Status": null,
               "EligiblePositions": [
-                "SF",
                 "PF",
                 "F",
                 "FC",
                 "Util"
               ],
-              "TeamCode": "SAC",
+              "TeamCode": "BKN",
+              "IsUndroppable": false
+            },
+            {
+              "Player": "Buddy Hield",
+              "Position": "BN",
+              "Status": null,
+              "EligiblePositions": [
+                "SG",
+                "G",
+                "SF",
+                "F",
+                "FC",
+                "Util"
+              ],
+              "TeamCode": "CHI",
+              "IsUndroppable": false
+            },
+            {
+              "Player": "Allen Graves",
+              "Position": "BN",
+              "Status": null,
+              "EligiblePositions": [
+                "PF",
+                "F",
+                "FC",
+                "Util"
+              ],
+              "TeamCode": "TOR",
               "IsUndroppable": false
             },
             {
@@ -5672,8 +5671,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -5821,8 +5820,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -5836,25 +5835,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo SLAM DUNK 陣容",
-          "RetrievedAtUtc": "2026-11-29T07:12:49.9150983+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:25.3733124+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo SLAM DUNK 當週比分",
-          "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo SLAM DUNK 取得額度",
-          "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-11-29T07:12:39.6866161+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:17.5867592+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -5992,7 +5991,7 @@
       "Recommendations": {
         "SchemaVersion": 1,
         "Status": "insufficient_data",
-        "GeneratedAtUtc": "2026-11-29T07:12:57.243Z",
+        "GeneratedAtUtc": "2026-11-29T08:47:31.904Z",
         "ReportDateET": "2026-11-28",
         "Strategy": "aggressive_week",
         "Reasons": [
@@ -6003,9 +6002,104 @@
         "WatchCandidates": [],
         "DropReviews": [
           {
-            "Player": "Buddy Hield",
-            "TeamCode": "CHI",
-            "SampleGames7": 4,
+            "Player": "Luka Dončić",
+            "TeamCode": "LAL",
+            "SampleGames7": 2,
+            "SampleGames14": 6,
+            "RemainingGames": 0,
+            "Review": "保留：Yahoo標示不可丟棄",
+            "Reasons": [
+              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+            ],
+            "Protected": true
+          },
+          {
+            "Player": "Immanuel Quickley",
+            "TeamCode": "TOR",
+            "SampleGames7": 2,
+            "SampleGames14": 6,
+            "RemainingGames": 0,
+            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+            "Reasons": [
+              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+            ],
+            "Protected": false
+          },
+          {
+            "Player": "Jrue Holiday",
+            "TeamCode": "POR",
+            "SampleGames7": 3,
+            "SampleGames14": 7,
+            "RemainingGames": 0,
+            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+            "Reasons": [
+              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
+            ],
+            "Protected": false
+          },
+          {
+            "Player": "Dyson Daniels",
+            "TeamCode": "ATL",
+            "SampleGames7": 2,
+            "SampleGames14": 5,
+            "RemainingGames": 0,
+            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+            "Reasons": [
+              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+            ],
+            "Protected": false
+          },
+          {
+            "Player": "De'Andre Hunter",
+            "TeamCode": "SAC",
+            "SampleGames7": 2,
+            "SampleGames14": 5,
+            "RemainingGames": 0,
+            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+            "Reasons": [
+              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+            ],
+            "Protected": false
+          },
+          {
+            "Player": "Christian Braun",
+            "TeamCode": "DEN",
+            "SampleGames7": 3,
+            "SampleGames14": 6,
+            "RemainingGames": 0,
+            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+            "Reasons": [
+              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
+            ],
+            "Protected": false
+          },
+          {
+            "Player": "Donovan Clingan",
+            "TeamCode": "POR",
+            "SampleGames7": 3,
+            "SampleGames14": 7,
+            "RemainingGames": 0,
+            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+            "Reasons": [
+              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
+            ],
+            "Protected": false
+          },
+          {
+            "Player": "Jabari Smith Jr.",
+            "TeamCode": "HOU",
+            "SampleGames7": 3,
             "SampleGames14": 7,
             "RemainingGames": 0,
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
@@ -6029,117 +6123,23 @@
             "Protected": false
           },
           {
-            "Player": "Danny Wolf",
-            "TeamCode": "BKN",
+            "Player": "Buddy Hield",
+            "TeamCode": "CHI",
             "SampleGames7": 4,
             "SampleGames14": 7,
             "RemainingGames": 0,
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
               "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-              "7日與14日相對各自前窗的加權產出均下滑超過20%，且多場／中位數同向；仍需比較換人代價。"
-            ],
-            "Protected": false
-          },
-          {
-            "Player": "Jabari Smith Jr.",
-            "TeamCode": "HOU",
-            "SampleGames7": 3,
-            "SampleGames14": 7,
-            "RemainingGames": 0,
-            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
-            "Reasons": [
-              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
               "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
             ],
             "Protected": false
           },
           {
-            "Player": "Jrue Holiday",
-            "TeamCode": "POR",
-            "SampleGames7": 3,
-            "SampleGames14": 7,
-            "RemainingGames": 0,
-            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
-            "Reasons": [
-              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
-            ],
-            "Protected": false
-          },
-          {
-            "Player": "Donovan Clingan",
-            "TeamCode": "POR",
-            "SampleGames7": 3,
-            "SampleGames14": 7,
-            "RemainingGames": 0,
-            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
-            "Reasons": [
-              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
-            ],
-            "Protected": false
-          },
-          {
-            "Player": "Christian Braun",
-            "TeamCode": "DEN",
-            "SampleGames7": 3,
-            "SampleGames14": 6,
-            "RemainingGames": 0,
-            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
-            "Reasons": [
-              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
-            ],
-            "Protected": false
-          },
-          {
-            "Player": "Immanuel Quickley",
+            "Player": "Allen Graves",
             "TeamCode": "TOR",
             "SampleGames7": 2,
             "SampleGames14": 6,
-            "RemainingGames": 0,
-            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
-            "Reasons": [
-              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
-            ],
-            "Protected": false
-          },
-          {
-            "Player": "Dyson Daniels",
-            "TeamCode": "ATL",
-            "SampleGames7": 2,
-            "SampleGames14": 5,
-            "RemainingGames": 0,
-            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
-            "Reasons": [
-              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
-            ],
-            "Protected": false
-          },
-          {
-            "Player": "Luka Dončić",
-            "TeamCode": "LAL",
-            "SampleGames7": 2,
-            "SampleGames14": 6,
-            "RemainingGames": 0,
-            "Review": "保留：Yahoo標示不可丟棄",
-            "Reasons": [
-              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
-            ],
-            "Protected": true
-          },
-          {
-            "Player": "De'Andre Hunter",
-            "TeamCode": "SAC",
-            "SampleGames7": 2,
-            "SampleGames14": 5,
             "RemainingGames": 0,
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
@@ -6167,25 +6167,25 @@
         "Sources": [
           {
             "Name": "Flaim / Yahoo Roster",
-            "RetrievedAtUtc": "2026-11-29T07:12:49.915Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:25.373Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Market",
-            "RetrievedAtUtc": "2026-11-29T07:12:39.686Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:17.586Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Matchup",
-            "RetrievedAtUtc": "2026-11-29T07:12:36.554Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.027Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Budget",
-            "RetrievedAtUtc": "2026-11-29T07:12:37.647Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.822Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
@@ -6197,19 +6197,19 @@
           },
           {
             "Name": "NBA官方完整比賽日",
-            "RetrievedAtUtc": "2026-11-29T07:12:21.444Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:02.969Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/games?date=2026-11-28"
           },
           {
             "Name": "NBA官方傷勢報告",
-            "RetrievedAtUtc": "2026-11-29T07:12:22.480Z",
-            "SourceUpdatedAtUtc": "2026-11-29T07:00:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_00AM.pdf"
+            "RetrievedAtUtc": "2026-11-29T08:47:03.725Z",
+            "SourceUpdatedAtUtc": "2026-11-29T08:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45AM.pdf"
           },
           {
             "Name": "NBA官方週賽程",
-            "RetrievedAtUtc": "2026-11-29T07:12:55.303Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:30.179Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/teams"
           }
@@ -6241,8 +6241,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:35.7902343+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:35.7902343+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:14.4956038+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:14.4956038+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -6304,7 +6304,7 @@
               "IsUndroppable": false
             },
             {
-              "Player": "Alperen Şengün",
+              "Player": "Zion Williamson",
               "Position": "PF",
               "Status": null,
               "EligiblePositions": [
@@ -6314,8 +6314,8 @@
                 "FC",
                 "Util"
               ],
-              "TeamCode": "HOU",
-              "IsUndroppable": true
+              "TeamCode": "NOP",
+              "IsUndroppable": false
             },
             {
               "Player": "Julian Champagnie",
@@ -6332,7 +6332,7 @@
               "IsUndroppable": false
             },
             {
-              "Player": "Ivica Zubac",
+              "Player": "Brook Lopez",
               "Position": "C",
               "Status": null,
               "EligiblePositions": [
@@ -6340,7 +6340,7 @@
                 "FC",
                 "Util"
               ],
-              "TeamCode": "IND",
+              "TeamCode": "LAC",
               "IsUndroppable": false
             },
             {
@@ -6360,7 +6360,7 @@
               "IsUndroppable": false
             },
             {
-              "Player": "Zion Williamson",
+              "Player": "Alperen Şengün",
               "Position": "Util",
               "Status": null,
               "EligiblePositions": [
@@ -6370,7 +6370,19 @@
                 "FC",
                 "Util"
               ],
-              "TeamCode": "NOP",
+              "TeamCode": "HOU",
+              "IsUndroppable": true
+            },
+            {
+              "Player": "Ivica Zubac",
+              "Position": "Util",
+              "Status": null,
+              "EligiblePositions": [
+                "C",
+                "FC",
+                "Util"
+              ],
+              "TeamCode": "IND",
               "IsUndroppable": false
             },
             {
@@ -6383,18 +6395,6 @@
                 "Util"
               ],
               "TeamCode": "DAL",
-              "IsUndroppable": false
-            },
-            {
-              "Player": "Brook Lopez",
-              "Position": "Util",
-              "Status": null,
-              "EligiblePositions": [
-                "C",
-                "FC",
-                "Util"
-              ],
-              "TeamCode": "LAC",
               "IsUndroppable": false
             },
             {
@@ -6444,8 +6444,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -6465,7 +6465,7 @@
             "Ties": 2
           },
           "OwnGamesRemaining": 7,
-          "OpponentGamesRemaining": 9,
+          "OpponentGamesRemaining": 10,
           "Categories": [
             {
               "Name": "Minutes Played",
@@ -6593,8 +6593,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -6608,25 +6608,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo RayBookDown 陣容",
-          "RetrievedAtUtc": "2026-11-29T07:12:35.7902343+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:14.4956038+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo RayBookDown 當週比分",
-          "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo RayBookDown 取得額度",
-          "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-11-29T07:12:39.6866161+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:17.5867592+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -6764,7 +6764,7 @@
       "Recommendations": {
         "SchemaVersion": 1,
         "Status": "insufficient_data",
-        "GeneratedAtUtc": "2026-11-29T07:12:57.243Z",
+        "GeneratedAtUtc": "2026-11-29T08:47:31.904Z",
         "ReportDateET": "2026-11-28",
         "Strategy": "aggressive_week",
         "Reasons": [
@@ -6828,17 +6828,18 @@
             "Protected": false
           },
           {
-            "Player": "Alperen Şengün",
-            "TeamCode": "HOU",
-            "SampleGames7": 3,
-            "SampleGames14": 7,
+            "Player": "Zion Williamson",
+            "TeamCode": "NOP",
+            "SampleGames7": 2,
+            "SampleGames14": 5,
             "RemainingGames": 0,
-            "Review": "保留：Yahoo標示不可丟棄",
+            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
-              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
+              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
             ],
-            "Protected": true
+            "Protected": false
           },
           {
             "Player": "Julian Champagnie",
@@ -6854,14 +6855,14 @@
             "Protected": false
           },
           {
-            "Player": "Ivica Zubac",
-            "TeamCode": "IND",
-            "SampleGames7": 4,
+            "Player": "Brook Lopez",
+            "TeamCode": "LAC",
+            "SampleGames7": 3,
             "SampleGames14": 7,
             "RemainingGames": 0,
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
-              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
               "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
             ],
             "Protected": false
@@ -6881,16 +6882,28 @@
             "Protected": false
           },
           {
-            "Player": "Zion Williamson",
-            "TeamCode": "NOP",
-            "SampleGames7": 2,
-            "SampleGames14": 5,
+            "Player": "Alperen Şengün",
+            "TeamCode": "HOU",
+            "SampleGames7": 3,
+            "SampleGames14": 7,
+            "RemainingGames": 0,
+            "Review": "保留：Yahoo標示不可丟棄",
+            "Reasons": [
+              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
+            ],
+            "Protected": true
+          },
+          {
+            "Player": "Ivica Zubac",
+            "TeamCode": "IND",
+            "SampleGames7": 4,
+            "SampleGames14": 7,
             "RemainingGames": 0,
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
-              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
             ],
             "Protected": false
           },
@@ -6903,19 +6916,6 @@
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
               "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
-            ],
-            "Protected": false
-          },
-          {
-            "Player": "Brook Lopez",
-            "TeamCode": "LAC",
-            "SampleGames7": 3,
-            "SampleGames14": 7,
-            "RemainingGames": 0,
-            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
-            "Reasons": [
-              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
               "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
             ],
             "Protected": false
@@ -6966,25 +6966,25 @@
         "Sources": [
           {
             "Name": "Flaim / Yahoo Roster",
-            "RetrievedAtUtc": "2026-11-29T07:12:35.790Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:14.495Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Market",
-            "RetrievedAtUtc": "2026-11-29T07:12:39.686Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:17.586Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Matchup",
-            "RetrievedAtUtc": "2026-11-29T07:12:36.554Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.027Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Budget",
-            "RetrievedAtUtc": "2026-11-29T07:12:37.647Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.822Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
@@ -6996,19 +6996,19 @@
           },
           {
             "Name": "NBA官方完整比賽日",
-            "RetrievedAtUtc": "2026-11-29T07:12:21.444Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:02.969Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/games?date=2026-11-28"
           },
           {
             "Name": "NBA官方傷勢報告",
-            "RetrievedAtUtc": "2026-11-29T07:12:22.480Z",
-            "SourceUpdatedAtUtc": "2026-11-29T07:00:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_00AM.pdf"
+            "RetrievedAtUtc": "2026-11-29T08:47:03.725Z",
+            "SourceUpdatedAtUtc": "2026-11-29T08:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45AM.pdf"
           },
           {
             "Name": "NBA官方週賽程",
-            "RetrievedAtUtc": "2026-11-29T07:12:55.303Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:30.179Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/teams"
           }
@@ -7040,12 +7040,12 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:50.6513755+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:50.6513755+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:25.9672918+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:25.9672918+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
-          "PlayerCount": 14,
+          "PlayerCount": 13,
           "Players": [
             {
               "Player": "Stephon Castle",
@@ -7117,19 +7117,18 @@
               "IsUndroppable": false
             },
             {
-              "Player": "Jalen Slawson",
+              "Player": "Jalen Johnson",
               "Position": "F",
-              "Status": "O",
+              "Status": null,
               "EligiblePositions": [
                 "SF",
                 "PF",
                 "F",
                 "FC",
-                "Util",
-                "IL"
+                "Util"
               ],
-              "TeamCode": "IND",
-              "IsUndroppable": false
+              "TeamCode": "ATL",
+              "IsUndroppable": true
             },
             {
               "Player": "Yves Missi",
@@ -7144,18 +7143,17 @@
               "IsUndroppable": false
             },
             {
-              "Player": "Jalen Johnson",
+              "Player": "Maxime Raynaud",
               "Position": "FC",
-              "Status": null,
+              "Status": "O",
               "EligiblePositions": [
-                "SF",
-                "PF",
-                "F",
+                "C",
                 "FC",
-                "Util"
+                "Util",
+                "IL"
               ],
-              "TeamCode": "ATL",
-              "IsUndroppable": true
+              "TeamCode": "SAC",
+              "IsUndroppable": false
             },
             {
               "Player": "Ajay Mitchell",
@@ -7185,8 +7183,21 @@
               "IsUndroppable": false
             },
             {
+              "Player": "Jalen Duren",
+              "Position": "IL",
+              "Status": "O",
+              "EligiblePositions": [
+                "C",
+                "FC",
+                "Util",
+                "IL"
+              ],
+              "TeamCode": "DET",
+              "IsUndroppable": false
+            },
+            {
               "Player": "Damian Lillard",
-              "Position": "Util",
+              "Position": "IL",
               "Status": "O",
               "EligiblePositions": [
                 "PG",
@@ -7213,32 +7224,6 @@
               ],
               "TeamCode": "MIL",
               "IsUndroppable": false
-            },
-            {
-              "Player": "Jalen Duren",
-              "Position": "IL",
-              "Status": "O",
-              "EligiblePositions": [
-                "C",
-                "FC",
-                "Util",
-                "IL"
-              ],
-              "TeamCode": "DET",
-              "IsUndroppable": false
-            },
-            {
-              "Player": "Maxime Raynaud",
-              "Position": "IL",
-              "Status": "O",
-              "EligiblePositions": [
-                "C",
-                "FC",
-                "Util",
-                "IL"
-              ],
-              "TeamCode": "SAC",
-              "IsUndroppable": false
             }
           ]
         }
@@ -7246,8 +7231,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -7267,7 +7252,7 @@
             "Ties": 3
           },
           "OwnGamesRemaining": 7,
-          "OpponentGamesRemaining": 9,
+          "OpponentGamesRemaining": 10,
           "Categories": [
             {
               "Name": "Minutes Played",
@@ -7395,8 +7380,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -7410,25 +7395,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo Project BAO 陣容",
-          "RetrievedAtUtc": "2026-11-29T07:12:50.6513755+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:25.9672918+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Project BAO 當週比分",
-          "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Project BAO 取得額度",
-          "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-11-29T07:12:39.6866161+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:17.5867592+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -7564,7 +7549,7 @@
       "Recommendations": {
         "SchemaVersion": 1,
         "Status": "insufficient_data",
-        "GeneratedAtUtc": "2026-11-29T07:12:57.243Z",
+        "GeneratedAtUtc": "2026-11-29T08:47:31.904Z",
         "ReportDateET": "2026-11-28",
         "Strategy": "aggressive_week",
         "Reasons": [
@@ -7640,17 +7625,18 @@
             "Protected": false
           },
           {
-            "Player": "Jalen Slawson",
-            "TeamCode": "IND",
-            "SampleGames7": 4,
-            "SampleGames14": 7,
+            "Player": "Jalen Johnson",
+            "TeamCode": "ATL",
+            "SampleGames7": 2,
+            "SampleGames14": 5,
             "RemainingGames": 0,
-            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+            "Review": "保留：Yahoo標示不可丟棄",
             "Reasons": [
-              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
+              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
             ],
-            "Protected": false
+            "Protected": true
           },
           {
             "Player": "Yves Missi",
@@ -7667,18 +7653,21 @@
             "Protected": false
           },
           {
-            "Player": "Jalen Johnson",
-            "TeamCode": "ATL",
-            "SampleGames7": 2,
-            "SampleGames14": 5,
-            "RemainingGames": 0,
-            "Review": "保留：Yahoo標示不可丟棄",
+            "Player": "Maxime Raynaud",
+            "TeamCode": "SAC",
+            "SampleGames7": null,
+            "SampleGames14": null,
+            "RemainingGames": null,
+            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
+              "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
+              "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
               "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+              "本週剩餘排定場次尚未完整核實。",
               "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
               "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
             ],
-            "Protected": true
+            "Protected": false
           },
           {
             "Player": "Ajay Mitchell",
@@ -7703,6 +7692,23 @@
             "Reasons": [
               "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
               "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
+            ],
+            "Protected": false
+          },
+          {
+            "Player": "Jalen Duren",
+            "TeamCode": "DET",
+            "SampleGames7": null,
+            "SampleGames14": null,
+            "RemainingGames": null,
+            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+            "Reasons": [
+              "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
+              "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
+              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+              "本週剩餘排定場次尚未完整核實。",
+              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
             ],
             "Protected": false
           },
@@ -7733,64 +7739,30 @@
               "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
             ],
             "Protected": false
-          },
-          {
-            "Player": "Jalen Duren",
-            "TeamCode": "DET",
-            "SampleGames7": null,
-            "SampleGames14": null,
-            "RemainingGames": null,
-            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
-            "Reasons": [
-              "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
-              "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
-              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-              "本週剩餘排定場次尚未完整核實。",
-              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
-            ],
-            "Protected": false
-          },
-          {
-            "Player": "Maxime Raynaud",
-            "TeamCode": "SAC",
-            "SampleGames7": null,
-            "SampleGames14": null,
-            "RemainingGames": null,
-            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
-            "Reasons": [
-              "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
-              "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
-              "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-              "本週剩餘排定場次尚未完整核實。",
-              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
-            ],
-            "Protected": false
           }
         ],
         "Sources": [
           {
             "Name": "Flaim / Yahoo Roster",
-            "RetrievedAtUtc": "2026-11-29T07:12:50.651Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:25.967Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Market",
-            "RetrievedAtUtc": "2026-11-29T07:12:39.686Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:17.586Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Matchup",
-            "RetrievedAtUtc": "2026-11-29T07:12:36.554Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.027Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Budget",
-            "RetrievedAtUtc": "2026-11-29T07:12:37.647Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.822Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
@@ -7802,19 +7774,19 @@
           },
           {
             "Name": "NBA官方完整比賽日",
-            "RetrievedAtUtc": "2026-11-29T07:12:21.444Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:02.969Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/games?date=2026-11-28"
           },
           {
             "Name": "NBA官方傷勢報告",
-            "RetrievedAtUtc": "2026-11-29T07:12:22.480Z",
-            "SourceUpdatedAtUtc": "2026-11-29T07:00:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_00AM.pdf"
+            "RetrievedAtUtc": "2026-11-29T08:47:03.725Z",
+            "SourceUpdatedAtUtc": "2026-11-29T08:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45AM.pdf"
           },
           {
             "Name": "NBA官方週賽程",
-            "RetrievedAtUtc": "2026-11-29T07:12:55.303Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:30.179Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/teams"
           }
@@ -7845,8 +7817,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:51.3763844+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:51.3763844+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:26.5618064+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:26.5618064+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -8056,8 +8028,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -8205,8 +8177,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -8220,25 +8192,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo Gemini TEAM 陣容",
-          "RetrievedAtUtc": "2026-11-29T07:12:51.3763844+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:26.5618064+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Gemini TEAM 當週比分",
-          "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Gemini TEAM 取得額度",
-          "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-11-29T07:12:39.6866161+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:17.5867592+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -8375,7 +8347,7 @@
       "Recommendations": {
         "SchemaVersion": 1,
         "Status": "insufficient_data",
-        "GeneratedAtUtc": "2026-11-29T07:12:57.243Z",
+        "GeneratedAtUtc": "2026-11-29T08:47:31.904Z",
         "ReportDateET": "2026-11-28",
         "Strategy": "aggressive_week",
         "Reasons": [
@@ -8577,25 +8549,25 @@
         "Sources": [
           {
             "Name": "Flaim / Yahoo Roster",
-            "RetrievedAtUtc": "2026-11-29T07:12:51.376Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:26.561Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Market",
-            "RetrievedAtUtc": "2026-11-29T07:12:39.686Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:17.586Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Matchup",
-            "RetrievedAtUtc": "2026-11-29T07:12:36.554Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.027Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Budget",
-            "RetrievedAtUtc": "2026-11-29T07:12:37.647Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.822Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
@@ -8607,19 +8579,19 @@
           },
           {
             "Name": "NBA官方完整比賽日",
-            "RetrievedAtUtc": "2026-11-29T07:12:21.444Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:02.969Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/games?date=2026-11-28"
           },
           {
             "Name": "NBA官方傷勢報告",
-            "RetrievedAtUtc": "2026-11-29T07:12:22.480Z",
-            "SourceUpdatedAtUtc": "2026-11-29T07:00:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_00AM.pdf"
+            "RetrievedAtUtc": "2026-11-29T08:47:03.725Z",
+            "SourceUpdatedAtUtc": "2026-11-29T08:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45AM.pdf"
           },
           {
             "Name": "NBA官方週賽程",
-            "RetrievedAtUtc": "2026-11-29T07:12:55.303Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:30.179Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/teams"
           }
@@ -8651,8 +8623,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:52.0673806+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:52.0673806+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:27.1416972+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:27.1416972+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -8840,8 +8812,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -8989,8 +8961,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -9004,25 +8976,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo 閃電五連鞭 (JoeDub) 陣容",
-          "RetrievedAtUtc": "2026-11-29T07:12:52.0673806+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:27.1416972+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 閃電五連鞭 (JoeDub) 當週比分",
-          "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 閃電五連鞭 (JoeDub) 取得額度",
-          "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-11-29T07:12:39.6866161+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:17.5867592+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -9160,7 +9132,7 @@
       "Recommendations": {
         "SchemaVersion": 1,
         "Status": "insufficient_data",
-        "GeneratedAtUtc": "2026-11-29T07:12:57.243Z",
+        "GeneratedAtUtc": "2026-11-29T08:47:31.904Z",
         "ReportDateET": "2026-11-28",
         "Strategy": "aggressive_week",
         "Reasons": [
@@ -9351,25 +9323,25 @@
         "Sources": [
           {
             "Name": "Flaim / Yahoo Roster",
-            "RetrievedAtUtc": "2026-11-29T07:12:52.067Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:27.141Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Market",
-            "RetrievedAtUtc": "2026-11-29T07:12:39.686Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:17.586Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Matchup",
-            "RetrievedAtUtc": "2026-11-29T07:12:36.554Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.027Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Budget",
-            "RetrievedAtUtc": "2026-11-29T07:12:37.647Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.822Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
@@ -9381,19 +9353,19 @@
           },
           {
             "Name": "NBA官方完整比賽日",
-            "RetrievedAtUtc": "2026-11-29T07:12:21.444Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:02.969Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/games?date=2026-11-28"
           },
           {
             "Name": "NBA官方傷勢報告",
-            "RetrievedAtUtc": "2026-11-29T07:12:22.480Z",
-            "SourceUpdatedAtUtc": "2026-11-29T07:00:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_00AM.pdf"
+            "RetrievedAtUtc": "2026-11-29T08:47:03.725Z",
+            "SourceUpdatedAtUtc": "2026-11-29T08:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45AM.pdf"
           },
           {
             "Name": "NBA官方週賽程",
-            "RetrievedAtUtc": "2026-11-29T07:12:55.303Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:30.179Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/teams"
           }
@@ -9425,8 +9397,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:52.7695991+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:52.7695991+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:27.7258983+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:27.7258983+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -9445,18 +9417,16 @@
               "IsUndroppable": true
             },
             {
-              "Player": "Jaylen Wells",
+              "Player": "Jalen Suggs",
               "Position": "SG",
               "Status": null,
               "EligiblePositions": [
+                "PG",
                 "SG",
                 "G",
-                "SF",
-                "F",
-                "FC",
                 "Util"
               ],
-              "TeamCode": "MEM",
+              "TeamCode": "ORL",
               "IsUndroppable": false
             },
             {
@@ -9560,20 +9530,21 @@
               "IsUndroppable": false
             },
             {
-              "Player": "Jalen Suggs",
+              "Player": "Aaron Gordon",
               "Position": "Util",
               "Status": null,
               "EligiblePositions": [
-                "PG",
-                "SG",
-                "G",
+                "PF",
+                "F",
+                "C",
+                "FC",
                 "Util"
               ],
-              "TeamCode": "ORL",
+              "TeamCode": "DEN",
               "IsUndroppable": false
             },
             {
-              "Player": "Anfernee Simons",
+              "Player": "Collin Gillespie",
               "Position": "Util",
               "Status": null,
               "EligiblePositions": [
@@ -9582,7 +9553,7 @@
                 "G",
                 "Util"
               ],
-              "TeamCode": "PHI",
+              "TeamCode": "PHX",
               "IsUndroppable": false
             },
             {
@@ -9634,8 +9605,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -9654,7 +9625,7 @@
             "Losses": 5,
             "Ties": 2
           },
-          "OwnGamesRemaining": 9,
+          "OwnGamesRemaining": 10,
           "OpponentGamesRemaining": 7,
           "Categories": [
             {
@@ -9783,8 +9754,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -9798,25 +9769,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo 北川瞳鈴眼 陣容",
-          "RetrievedAtUtc": "2026-11-29T07:12:52.7695991+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:27.7258983+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 北川瞳鈴眼 當週比分",
-          "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 北川瞳鈴眼 取得額度",
-          "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-11-29T07:12:39.6866161+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:17.5867592+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -9955,7 +9926,7 @@
       "Recommendations": {
         "SchemaVersion": 1,
         "Status": "insufficient_data",
-        "GeneratedAtUtc": "2026-11-29T07:12:57.243Z",
+        "GeneratedAtUtc": "2026-11-29T08:47:31.904Z",
         "ReportDateET": "2026-11-28",
         "Strategy": "aggressive_week",
         "Reasons": [
@@ -9979,15 +9950,15 @@
             "Protected": true
           },
           {
-            "Player": "Jaylen Wells",
-            "TeamCode": "MEM",
+            "Player": "Jalen Suggs",
+            "TeamCode": "ORL",
             "SampleGames7": 3,
-            "SampleGames14": 7,
+            "SampleGames14": 6,
             "RemainingGames": 0,
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
-              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
+              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
             ],
             "Protected": false
           },
@@ -10086,27 +10057,27 @@
             "Protected": false
           },
           {
-            "Player": "Jalen Suggs",
-            "TeamCode": "ORL",
+            "Player": "Aaron Gordon",
+            "TeamCode": "DEN",
             "SampleGames7": 3,
             "SampleGames14": 6,
             "RemainingGames": 0,
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
               "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+              "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
             ],
             "Protected": false
           },
           {
-            "Player": "Anfernee Simons",
-            "TeamCode": "PHI",
-            "SampleGames7": 4,
-            "SampleGames14": 8,
+            "Player": "Collin Gillespie",
+            "TeamCode": "PHX",
+            "SampleGames7": 3,
+            "SampleGames14": 7,
             "RemainingGames": 0,
             "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
             "Reasons": [
-              "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+              "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
               "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
             ],
             "Protected": false
@@ -10160,25 +10131,25 @@
         "Sources": [
           {
             "Name": "Flaim / Yahoo Roster",
-            "RetrievedAtUtc": "2026-11-29T07:12:52.769Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:27.725Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Market",
-            "RetrievedAtUtc": "2026-11-29T07:12:39.686Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:17.586Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Matchup",
-            "RetrievedAtUtc": "2026-11-29T07:12:36.554Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.027Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Budget",
-            "RetrievedAtUtc": "2026-11-29T07:12:37.647Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.822Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
@@ -10190,19 +10161,19 @@
           },
           {
             "Name": "NBA官方完整比賽日",
-            "RetrievedAtUtc": "2026-11-29T07:12:21.444Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:02.969Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/games?date=2026-11-28"
           },
           {
             "Name": "NBA官方傷勢報告",
-            "RetrievedAtUtc": "2026-11-29T07:12:22.480Z",
-            "SourceUpdatedAtUtc": "2026-11-29T07:00:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_00AM.pdf"
+            "RetrievedAtUtc": "2026-11-29T08:47:03.725Z",
+            "SourceUpdatedAtUtc": "2026-11-29T08:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45AM.pdf"
           },
           {
             "Name": "NBA官方週賽程",
-            "RetrievedAtUtc": "2026-11-29T07:12:55.303Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:30.179Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/teams"
           }
@@ -10234,8 +10205,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:53.4825699+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:53.4825699+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:28.2827596+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:28.2827596+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -10443,8 +10414,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -10464,7 +10435,7 @@
             "Ties": 1
           },
           "OwnGamesRemaining": 5,
-          "OpponentGamesRemaining": 5,
+          "OpponentGamesRemaining": 6,
           "Categories": [
             {
               "Name": "Minutes Played",
@@ -10592,8 +10563,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
-        "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+        "CheckedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
+        "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -10607,25 +10578,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo 元川楓 陣容",
-          "RetrievedAtUtc": "2026-11-29T07:12:53.4825699+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:28.2827596+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 元川楓 當週比分",
-          "RetrievedAtUtc": "2026-11-29T07:12:36.5543600+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.0271354+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 元川楓 取得額度",
-          "RetrievedAtUtc": "2026-11-29T07:12:37.6470648+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:15.8222177+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-11-29T07:12:39.6866161+00:00",
+          "RetrievedAtUtc": "2026-11-29T08:47:17.5867592+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -10768,7 +10739,7 @@
       "Recommendations": {
         "SchemaVersion": 1,
         "Status": "insufficient_data",
-        "GeneratedAtUtc": "2026-11-29T07:12:57.243Z",
+        "GeneratedAtUtc": "2026-11-29T08:47:31.904Z",
         "ReportDateET": "2026-11-28",
         "Strategy": "aggressive_week",
         "Reasons": [
@@ -10974,25 +10945,25 @@
         "Sources": [
           {
             "Name": "Flaim / Yahoo Roster",
-            "RetrievedAtUtc": "2026-11-29T07:12:53.482Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:28.282Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Market",
-            "RetrievedAtUtc": "2026-11-29T07:12:39.686Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:17.586Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Matchup",
-            "RetrievedAtUtc": "2026-11-29T07:12:36.554Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.027Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "Flaim / Yahoo Budget",
-            "RetrievedAtUtc": "2026-11-29T07:12:37.647Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:15.822Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
@@ -11004,19 +10975,19 @@
           },
           {
             "Name": "NBA官方完整比賽日",
-            "RetrievedAtUtc": "2026-11-29T07:12:21.444Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:02.969Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/games?date=2026-11-28"
           },
           {
             "Name": "NBA官方傷勢報告",
-            "RetrievedAtUtc": "2026-11-29T07:12:22.480Z",
-            "SourceUpdatedAtUtc": "2026-11-29T07:00:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_00AM.pdf"
+            "RetrievedAtUtc": "2026-11-29T08:47:03.725Z",
+            "SourceUpdatedAtUtc": "2026-11-29T08:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45AM.pdf"
           },
           {
             "Name": "NBA官方週賽程",
-            "RetrievedAtUtc": "2026-11-29T07:12:55.303Z",
+            "RetrievedAtUtc": "2026-11-29T08:47:30.179Z",
             "SourceUpdatedAtUtc": null,
             "Url": "https://www.nba.com/teams"
           }
