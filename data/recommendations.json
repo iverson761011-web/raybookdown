@@ -1,16 +1,305 @@
 {
   "SchemaVersion": 1,
-  "Status": "unavailable",
-  "GeneratedAtUtc": "2026-11-30T05:13:50.685Z",
+  "Status": "insufficient_data",
+  "GeneratedAtUtc": "2026-11-30T07:26:34.353Z",
   "ReportDateET": "2026-11-29",
   "Strategy": "aggressive_week",
   "Reasons": [
-    "陣容、自由市場或本週比分缺失、超過36小時或時間在未來；不產生新的加入排序。"
+    "目前沒有候選通過全部加入條件，不以共用市場名單代替推薦。",
+    "目前也沒有足夠依據整理本隊的觀察人選；不回填自由市場前幾名。"
   ],
   "Candidates": [],
   "WatchCandidates": [],
-  "DropReviews": [],
-  "Sources": [],
+  "DropReviews": [
+    {
+      "Player": "Darius Garland",
+      "TeamCode": "LAC",
+      "SampleGames7": null,
+      "SampleGames14": null,
+      "RemainingGames": null,
+      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+      "Reasons": [
+        "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
+        "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "本週剩餘排定場次尚未完整核實。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+      ],
+      "Protected": false
+    },
+    {
+      "Player": "Donovan Mitchell",
+      "TeamCode": "CLE",
+      "SampleGames7": null,
+      "SampleGames14": null,
+      "RemainingGames": null,
+      "Review": "保留：Yahoo標示不可丟棄",
+      "Reasons": [
+        "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
+        "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "本週剩餘排定場次尚未完整核實。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+      ],
+      "Protected": true
+    },
+    {
+      "Player": "Terrence Shannon Jr.",
+      "TeamCode": "MIN",
+      "SampleGames7": null,
+      "SampleGames14": null,
+      "RemainingGames": null,
+      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+      "Reasons": [
+        "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
+        "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "本週剩餘排定場次尚未完整核實。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+      ],
+      "Protected": false
+    },
+    {
+      "Player": "Tristan da Silva",
+      "TeamCode": "ORL",
+      "SampleGames7": null,
+      "SampleGames14": null,
+      "RemainingGames": null,
+      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+      "Reasons": [
+        "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
+        "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "本週剩餘排定場次尚未完整核實。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+      ],
+      "Protected": false
+    },
+    {
+      "Player": "Zion Williamson",
+      "TeamCode": "NOP",
+      "SampleGames7": null,
+      "SampleGames14": null,
+      "RemainingGames": null,
+      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+      "Reasons": [
+        "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
+        "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "本週剩餘排定場次尚未完整核實。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+      ],
+      "Protected": false
+    },
+    {
+      "Player": "Julian Champagnie",
+      "TeamCode": "SAS",
+      "SampleGames7": null,
+      "SampleGames14": null,
+      "RemainingGames": null,
+      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+      "Reasons": [
+        "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
+        "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "本週剩餘排定場次尚未完整核實。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+      ],
+      "Protected": false
+    },
+    {
+      "Player": "Brook Lopez",
+      "TeamCode": "LAC",
+      "SampleGames7": null,
+      "SampleGames14": null,
+      "RemainingGames": null,
+      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+      "Reasons": [
+        "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
+        "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "本週剩餘排定場次尚未完整核實。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+      ],
+      "Protected": false
+    },
+    {
+      "Player": "Kyshawn George",
+      "TeamCode": "WAS",
+      "SampleGames7": null,
+      "SampleGames14": null,
+      "RemainingGames": null,
+      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+      "Reasons": [
+        "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
+        "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "本週剩餘排定場次尚未完整核實。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+      ],
+      "Protected": false
+    },
+    {
+      "Player": "Alperen Şengün",
+      "TeamCode": "HOU",
+      "SampleGames7": null,
+      "SampleGames14": null,
+      "RemainingGames": null,
+      "Review": "保留：Yahoo標示不可丟棄",
+      "Reasons": [
+        "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
+        "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "本週剩餘排定場次尚未完整核實。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+      ],
+      "Protected": true
+    },
+    {
+      "Player": "Ivica Zubac",
+      "TeamCode": "IND",
+      "SampleGames7": null,
+      "SampleGames14": null,
+      "RemainingGames": null,
+      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+      "Reasons": [
+        "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
+        "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "本週剩餘排定場次尚未完整核實。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+      ],
+      "Protected": false
+    },
+    {
+      "Player": "Ja'Kobe Walter",
+      "TeamCode": "TOR",
+      "SampleGames7": null,
+      "SampleGames14": null,
+      "RemainingGames": null,
+      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+      "Reasons": [
+        "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
+        "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "本週剩餘排定場次尚未完整核實。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+      ],
+      "Protected": false
+    },
+    {
+      "Player": "Zach LaVine",
+      "TeamCode": "SAC",
+      "SampleGames7": null,
+      "SampleGames14": null,
+      "RemainingGames": null,
+      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+      "Reasons": [
+        "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
+        "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "本週剩餘排定場次尚未完整核實。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+      ],
+      "Protected": false
+    },
+    {
+      "Player": "Cameron Boozer",
+      "TeamCode": "MEM",
+      "SampleGames7": null,
+      "SampleGames14": null,
+      "RemainingGames": null,
+      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+      "Reasons": [
+        "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
+        "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "本週剩餘排定場次尚未完整核實。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+      ],
+      "Protected": false
+    },
+    {
+      "Player": "Aday Mara",
+      "TeamCode": "OKC",
+      "SampleGames7": null,
+      "SampleGames14": null,
+      "RemainingGames": null,
+      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+      "Reasons": [
+        "完整姓名尚未連到唯一的官方球員ID，或來源存在同名歧義。",
+        "最新官方比賽球隊與Yahoo球隊代碼不一致或缺少，未推定轉隊；場次未知。",
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "本週剩餘排定場次尚未完整核實。",
+        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+      ],
+      "Protected": false
+    }
+  ],
+  "Sources": [
+    {
+      "Name": "Flaim / Yahoo Roster",
+      "RetrievedAtUtc": "2026-11-30T07:26:14.307Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": null
+    },
+    {
+      "Name": "Flaim / Yahoo Market",
+      "RetrievedAtUtc": "2026-11-30T07:26:17.863Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": null
+    },
+    {
+      "Name": "Flaim / Yahoo Matchup",
+      "RetrievedAtUtc": "2026-11-30T07:26:14.945Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": null
+    },
+    {
+      "Name": "Flaim / Yahoo Budget",
+      "RetrievedAtUtc": "2026-11-30T07:26:15.846Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": null
+    },
+    {
+      "Name": "Flaim / Yahoo Transactions",
+      "RetrievedAtUtc": "2026-11-30T07:26:15.539Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": null
+    },
+    {
+      "Name": "NBA官方完整比賽日",
+      "RetrievedAtUtc": "2026-11-30T07:26:00.902Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/games?date=2026-11-29"
+    },
+    {
+      "Name": "NBA官方傷勢報告",
+      "RetrievedAtUtc": "2026-11-30T07:26:02.556Z",
+      "SourceUpdatedAtUtc": "2026-11-30T07:15:00.000Z",
+      "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_02_15AM.pdf"
+    },
+    {
+      "Name": "NBA官方週賽程",
+      "RetrievedAtUtc": "2026-11-30T07:26:32.538Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/teams"
+    }
+  ],
   "Week": {
     "Basis": "taipei_calendar",
     "StartDateTaipei": "2026-11-30",
@@ -19,6 +308,8 @@
   },
   "Notes": [
     "以下為7/14日樣本與排定場次的情境估算，非實際出賽或類別勝率保證。",
-    "對手後續增量、可用欄位、每週Add餘額與操作合法性仍需在Yahoo確認。"
+    "對手後續增量、可用欄位、每週Add餘額與操作合法性仍需在Yahoo確認。",
+    "本週剩餘Add未知或來源已過期；沒有從每週上限或觀察交易筆數推算可用額度。",
+    "Yahoo對戰週起訖與時區未核實；場次僅採標示的台灣日曆週，不宣稱等同Yahoo計次期間。"
   ]
 }
