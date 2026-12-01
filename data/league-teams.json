@@ -3,8 +3,8 @@
     "League":  "Funny League 2026-27",
     "Platform":  "yahoo",
     "Season":  2026,
-    "CheckedAtUtc":  "2026-12-01T06:10:07.3926839+00:00",
-    "RetrievedAtUtc":  "2026-12-01T06:10:07.3926839+00:00",
+    "CheckedAtUtc":  "2026-12-01T09:33:34.1424733+00:00",
+    "RetrievedAtUtc":  "2026-12-01T09:33:34.1424733+00:00",
     "SourceUpdatedAtUtc":  null,
     "Status":  "ok",
     "ErrorType":  null,
@@ -13,8 +13,8 @@
     "Rules":  {
                   "Status":  "ok",
                   "Source":  "Flaim Fantasy / Yahoo",
-                  "CheckedAtUtc":  "2026-12-01T06:09:45.6551122+00:00",
-                  "RetrievedAtUtc":  "2026-12-01T06:09:45.6551122+00:00",
+                  "CheckedAtUtc":  "2026-12-01T09:33:13.8737980+00:00",
+                  "RetrievedAtUtc":  "2026-12-01T09:33:13.8737980+00:00",
                   "SourceUpdatedAtUtc":  null,
                   "ErrorType":  null,
                   "Data":  {
@@ -83,8 +83,8 @@
     "Market":  {
                    "Status":  "ok",
                    "Source":  "Flaim Fantasy / Yahoo",
-                   "CheckedAtUtc":  "2026-12-01T06:09:50.8497802+00:00",
-                   "RetrievedAtUtc":  "2026-12-01T06:09:50.8497802+00:00",
+                   "CheckedAtUtc":  "2026-12-01T09:33:18.9836793+00:00",
+                   "RetrievedAtUtc":  "2026-12-01T09:33:18.9836793+00:00",
                    "SourceUpdatedAtUtc":  null,
                    "ErrorType":  null,
                    "Data":  {
@@ -111,9 +111,9 @@
                                                     "Player":  "Daniel Gafford",
                                                     "Position":  "C",
                                                     "TeamCode":  "DAL",
-                                                    "Availability":  "waivers",
+                                                    "Availability":  "free_agent",
                                                     "PercentOwned":  45,
-                                                    "WaiverDate":  "2026-12-01"
+                                                    "WaiverDate":  null
                                                 },
                                                 {
                                                     "Player":  "Jared McCain",
@@ -127,24 +127,8 @@
                                                     "Player":  "Grayson Allen",
                                                     "Position":  "SG,SF",
                                                     "TeamCode":  "CHA",
-                                                    "Availability":  "waivers",
+                                                    "Availability":  "free_agent",
                                                     "PercentOwned":  37,
-                                                    "WaiverDate":  "2026-12-01"
-                                                },
-                                                {
-                                                    "Player":  "Tre Jones",
-                                                    "Position":  "PG,SG",
-                                                    "TeamCode":  "CHI",
-                                                    "Availability":  "free_agent",
-                                                    "PercentOwned":  35,
-                                                    "WaiverDate":  null
-                                                },
-                                                {
-                                                    "Player":  "Khaman Maluach",
-                                                    "Position":  "C",
-                                                    "TeamCode":  "PHX",
-                                                    "Availability":  "free_agent",
-                                                    "PercentOwned":  34,
                                                     "WaiverDate":  null
                                                 },
                                                 {
@@ -152,8 +136,16 @@
                                                     "Position":  "SG,SF",
                                                     "TeamCode":  "LAL",
                                                     "Availability":  "free_agent",
-                                                    "PercentOwned":  34,
+                                                    "PercentOwned":  33,
                                                     "WaiverDate":  null
+                                                },
+                                                {
+                                                    "Player":  "Matisse Thybulle",
+                                                    "Position":  "SG,SF",
+                                                    "TeamCode":  "LAL",
+                                                    "Availability":  "waivers",
+                                                    "PercentOwned":  32,
+                                                    "WaiverDate":  "2026-12-03"
                                                 },
                                                 {
                                                     "Player":  "De\u0027Anthony Melton",
@@ -188,33 +180,49 @@
                                                     "WaiverDate":  null
                                                 },
                                                 {
+                                                    "Player":  "Kyle Kuzma",
+                                                    "Position":  "SF,PF",
+                                                    "TeamCode":  "MIL",
+                                                    "Availability":  "waivers",
+                                                    "PercentOwned":  25,
+                                                    "WaiverDate":  "2026-12-03"
+                                                },
+                                                {
+                                                    "Player":  "Tristan da Silva",
+                                                    "Position":  "SF,PF",
+                                                    "TeamCode":  "ORL",
+                                                    "Availability":  "waivers",
+                                                    "PercentOwned":  25,
+                                                    "WaiverDate":  "2026-12-02"
+                                                },
+                                                {
+                                                    "Player":  "Mikel Brown Jr.",
+                                                    "Position":  "PG",
+                                                    "TeamCode":  "BKN",
+                                                    "Availability":  "waivers",
+                                                    "PercentOwned":  23,
+                                                    "WaiverDate":  "2026-12-03"
+                                                },
+                                                {
                                                     "Player":  "Egor Dëmin",
                                                     "Position":  "PG,SG",
                                                     "TeamCode":  "BKN",
-                                                    "Availability":  "waivers",
-                                                    "PercentOwned":  22,
-                                                    "WaiverDate":  "2026-12-01"
-                                                },
-                                                {
-                                                    "Player":  "Jaylen Wells",
-                                                    "Position":  "SG,SF",
-                                                    "TeamCode":  "MEM",
                                                     "Availability":  "free_agent",
                                                     "PercentOwned":  21,
                                                     "WaiverDate":  null
                                                 },
                                                 {
+                                                    "Player":  "Zaccharie Risacher",
+                                                    "Position":  "SF,PF",
+                                                    "TeamCode":  "DAL",
+                                                    "Availability":  "waivers",
+                                                    "PercentOwned":  21,
+                                                    "WaiverDate":  "2026-12-03"
+                                                },
+                                                {
                                                     "Player":  "Reed Sheppard",
                                                     "Position":  "PG,SG",
                                                     "TeamCode":  "HOU",
-                                                    "Availability":  "free_agent",
-                                                    "PercentOwned":  19,
-                                                    "WaiverDate":  null
-                                                },
-                                                {
-                                                    "Player":  "Scoot Henderson",
-                                                    "Position":  "PG",
-                                                    "TeamCode":  "POR",
                                                     "Availability":  "free_agent",
                                                     "PercentOwned":  19,
                                                     "WaiverDate":  null
@@ -232,11 +240,11 @@
                                                     "Position":  "SG",
                                                     "TeamCode":  "LAC",
                                                     "Availability":  "free_agent",
-                                                    "PercentOwned":  16,
+                                                    "PercentOwned":  15,
                                                     "WaiverDate":  null
                                                 },
                                                 {
-                                                    "Player":  "Bobby Portis Jr.",
+                                                    "Player":  "Bobby Portis",
                                                     "Position":  "PF,C",
                                                     "TeamCode":  "MIA",
                                                     "Availability":  "free_agent",
@@ -247,9 +255,17 @@
                                                     "Player":  "Aaron Nesmith",
                                                     "Position":  "SG,SF",
                                                     "TeamCode":  "IND",
-                                                    "Availability":  "waivers",
+                                                    "Availability":  "free_agent",
                                                     "PercentOwned":  13,
-                                                    "WaiverDate":  "2026-12-01"
+                                                    "WaiverDate":  null
+                                                },
+                                                {
+                                                    "Player":  "Brice Sensabaugh",
+                                                    "Position":  "SG,SF,PF",
+                                                    "TeamCode":  "UTA",
+                                                    "Availability":  "free_agent",
+                                                    "PercentOwned":  12,
+                                                    "WaiverDate":  null
                                                 },
                                                 {
                                                     "Player":  "Jaxson Hayes",
@@ -271,14 +287,6 @@
                                                     "Player":  "Anfernee Simons",
                                                     "Position":  "PG,SG",
                                                     "TeamCode":  "PHI",
-                                                    "Availability":  "waivers",
-                                                    "PercentOwned":  11,
-                                                    "WaiverDate":  "2026-12-01"
-                                                },
-                                                {
-                                                    "Player":  "Brice Sensabaugh",
-                                                    "Position":  "SG,SF,PF",
-                                                    "TeamCode":  "UTA",
                                                     "Availability":  "free_agent",
                                                     "PercentOwned":  11,
                                                     "WaiverDate":  null
@@ -340,14 +348,6 @@
                                                     "WaiverDate":  null
                                                 },
                                                 {
-                                                    "Player":  "Robert Williams III",
-                                                    "Position":  "C",
-                                                    "TeamCode":  "POR",
-                                                    "Availability":  "free_agent",
-                                                    "PercentOwned":  9,
-                                                    "WaiverDate":  null
-                                                },
-                                                {
                                                     "Player":  "Isaiah Stewart",
                                                     "Position":  "PF,C",
                                                     "TeamCode":  "MEM",
@@ -380,6 +380,14 @@
                                                     "WaiverDate":  null
                                                 },
                                                 {
+                                                    "Player":  "Robert Williams III",
+                                                    "Position":  "C",
+                                                    "TeamCode":  "POR",
+                                                    "Availability":  "free_agent",
+                                                    "PercentOwned":  8,
+                                                    "WaiverDate":  null
+                                                },
+                                                {
                                                     "Player":  "Andre Drummond",
                                                     "Position":  "C",
                                                     "TeamCode":  "NYK",
@@ -404,12 +412,20 @@
                                                     "WaiverDate":  null
                                                 },
                                                 {
+                                                    "Player":  "Max Strus",
+                                                    "Position":  "SF,PF",
+                                                    "TeamCode":  "LAC",
+                                                    "Availability":  "free_agent",
+                                                    "PercentOwned":  7,
+                                                    "WaiverDate":  null
+                                                },
+                                                {
                                                     "Player":  "Noah Clowney",
                                                     "Position":  "PF,C",
                                                     "TeamCode":  "BKN",
-                                                    "Availability":  "waivers",
+                                                    "Availability":  "free_agent",
                                                     "PercentOwned":  7,
-                                                    "WaiverDate":  "2026-12-01"
+                                                    "WaiverDate":  null
                                                 },
                                                 {
                                                     "Player":  "Sam Hauser",
@@ -420,25 +436,9 @@
                                                     "WaiverDate":  null
                                                 },
                                                 {
-                                                    "Player":  "Luguentz Dort",
-                                                    "Position":  "SG,SF",
-                                                    "TeamCode":  "ATL",
-                                                    "Availability":  "free_agent",
-                                                    "PercentOwned":  6,
-                                                    "WaiverDate":  null
-                                                },
-                                                {
                                                     "Player":  "Mark Williams",
                                                     "Position":  "C",
                                                     "TeamCode":  "PHX",
-                                                    "Availability":  "free_agent",
-                                                    "PercentOwned":  6,
-                                                    "WaiverDate":  null
-                                                },
-                                                {
-                                                    "Player":  "Max Strus",
-                                                    "Position":  "SF,PF",
-                                                    "TeamCode":  "LAC",
                                                     "Availability":  "free_agent",
                                                     "PercentOwned":  6,
                                                     "WaiverDate":  null
@@ -476,6 +476,14 @@
                                                     "WaiverDate":  null
                                                 },
                                                 {
+                                                    "Player":  "Jaylon Tyson",
+                                                    "Position":  "SG,SF,PF",
+                                                    "TeamCode":  "CLE",
+                                                    "Availability":  "free_agent",
+                                                    "PercentOwned":  5,
+                                                    "WaiverDate":  null
+                                                },
+                                                {
                                                     "Player":  "Bennedict Mathurin",
                                                     "Position":  "SG,SF",
                                                     "TeamCode":  "NOP",
@@ -506,14 +514,6 @@
                                                     "Availability":  "waivers",
                                                     "PercentOwned":  4,
                                                     "WaiverDate":  "2026-12-02"
-                                                },
-                                                {
-                                                    "Player":  "Jaylon Tyson",
-                                                    "Position":  "SG,SF,PF",
-                                                    "TeamCode":  "CLE",
-                                                    "Availability":  "free_agent",
-                                                    "PercentOwned":  4,
-                                                    "WaiverDate":  null
                                                 },
                                                 {
                                                     "Player":  "Kasparas Jakučionis",
@@ -903,23 +903,24 @@
                       "Roster":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:56.8971076+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:56.8971076+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:24.3449305+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:24.3449305+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
                                                   "PlayerCount":  14,
                                                   "Players":  [
                                                                   {
-                                                                      "Player":  "Payton Pritchard",
+                                                                      "Player":  "Jordan Goodwin",
                                                                       "Position":  "PG",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
                                                                                                 "PG",
+                                                                                                "SG",
                                                                                                 "G",
                                                                                                 "Util"
                                                                                             ],
-                                                                      "TeamCode":  "BOS",
+                                                                      "TeamCode":  "PHX",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
@@ -1004,18 +1005,6 @@
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Darius Acuff Jr.",
-                                                                      "Position":  "Util",
-                                                                      "Status":  null,
-                                                                      "EligiblePositions":  [
-                                                                                                "PG",
-                                                                                                "G",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "SAC",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
                                                                       "Player":  "Kris Dunn",
                                                                       "Position":  "Util",
                                                                       "Status":  null,
@@ -1029,21 +1018,8 @@
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Jordan Goodwin",
-                                                                      "Position":  "BN",
-                                                                      "Status":  null,
-                                                                      "EligiblePositions":  [
-                                                                                                "PG",
-                                                                                                "SG",
-                                                                                                "G",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "PHX",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
                                                                       "Player":  "VJ Edgecombe",
-                                                                      "Position":  "BN",
+                                                                      "Position":  "Util",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
                                                                                                 "PG",
@@ -1052,6 +1028,30 @@
                                                                                                 "Util"
                                                                                             ],
                                                                       "TeamCode":  "PHI",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Payton Pritchard",
+                                                                      "Position":  "BN",
+                                                                      "Status":  null,
+                                                                      "EligiblePositions":  [
+                                                                                                "PG",
+                                                                                                "G",
+                                                                                                "Util"
+                                                                                            ],
+                                                                      "TeamCode":  "BOS",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Darius Acuff Jr.",
+                                                                      "Position":  "BN",
+                                                                      "Status":  null,
+                                                                      "EligiblePositions":  [
+                                                                                                "PG",
+                                                                                                "G",
+                                                                                                "Util"
+                                                                                            ],
+                                                                      "TeamCode":  "SAC",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
@@ -1106,8 +1106,8 @@
                       "Matchup":  {
                                       "Status":  "ok",
                                       "Source":  "Flaim Fantasy / Yahoo",
-                                      "CheckedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
-                                      "RetrievedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
+                                      "CheckedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
+                                      "RetrievedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
                                       "SourceUpdatedAtUtc":  null,
                                       "ErrorType":  null,
                                       "Data":  {
@@ -1132,8 +1132,8 @@
                                                                       {
                                                                           "Name":  "Minutes Played",
                                                                           "Label":  "MIN",
-                                                                          "OwnValue":  "161",
-                                                                          "OpponentValue":  "94",
+                                                                          "OwnValue":  "163",
+                                                                          "OpponentValue":  "97",
                                                                           "Result":  "win",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -1236,8 +1236,8 @@
                                                                       {
                                                                           "Name":  "Assist/Turnover Ratio",
                                                                           "Label":  "A/T",
-                                                                          "OwnValue":  "3.900",
-                                                                          "OpponentValue":  "0.667",
+                                                                          "OwnValue":  "3.90",
+                                                                          "OpponentValue":  ".67",
                                                                           "Result":  "win",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -1255,8 +1255,8 @@
                       "Budget":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -1276,8 +1276,8 @@
                       "Roster":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:57.8241241+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:57.8241241+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:25.2139198+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:25.2139198+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -1466,8 +1466,8 @@
                       "Matchup":  {
                                       "Status":  "ok",
                                       "Source":  "Flaim Fantasy / Yahoo",
-                                      "CheckedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
-                                      "RetrievedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
+                                      "CheckedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
+                                      "RetrievedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
                                       "SourceUpdatedAtUtc":  null,
                                       "ErrorType":  null,
                                       "Data":  {
@@ -1492,8 +1492,8 @@
                                                                       {
                                                                           "Name":  "Minutes Played",
                                                                           "Label":  "MIN",
-                                                                          "OwnValue":  "132",
-                                                                          "OpponentValue":  "124",
+                                                                          "OwnValue":  "134",
+                                                                          "OpponentValue":  "125",
                                                                           "Result":  "win",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -1596,8 +1596,8 @@
                                                                       {
                                                                           "Name":  "Assist/Turnover Ratio",
                                                                           "Label":  "A/T",
-                                                                          "OwnValue":  "3.750",
-                                                                          "OpponentValue":  "1.923",
+                                                                          "OwnValue":  "3.75",
+                                                                          "OpponentValue":  "1.92",
                                                                           "Result":  "win",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -1615,8 +1615,8 @@
                       "Budget":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -1636,8 +1636,8 @@
                       "Roster":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:58.7834256+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:58.7834256+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:26.0109059+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:26.0109059+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -1824,8 +1824,8 @@
                       "Matchup":  {
                                       "Status":  "ok",
                                       "Source":  "Flaim Fantasy / Yahoo",
-                                      "CheckedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
-                                      "RetrievedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
+                                      "CheckedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
+                                      "RetrievedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
                                       "SourceUpdatedAtUtc":  null,
                                       "ErrorType":  null,
                                       "Data":  {
@@ -1850,8 +1850,8 @@
                                                                       {
                                                                           "Name":  "Minutes Played",
                                                                           "Label":  "MIN",
-                                                                          "OwnValue":  "184",
-                                                                          "OpponentValue":  "140",
+                                                                          "OwnValue":  "187",
+                                                                          "OpponentValue":  "142",
                                                                           "Result":  "win",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -1954,8 +1954,8 @@
                                                                       {
                                                                           "Name":  "Assist/Turnover Ratio",
                                                                           "Label":  "A/T",
-                                                                          "OwnValue":  "1.750",
-                                                                          "OpponentValue":  "2.444",
+                                                                          "OwnValue":  "1.75",
+                                                                          "OpponentValue":  "2.44",
                                                                           "Result":  "loss",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -1973,8 +1973,8 @@
                       "Budget":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -1994,8 +1994,8 @@
                       "Roster":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:59.5656119+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:59.5656119+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:26.7623043+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:26.7623043+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -2177,8 +2177,8 @@
                       "Matchup":  {
                                       "Status":  "ok",
                                       "Source":  "Flaim Fantasy / Yahoo",
-                                      "CheckedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
-                                      "RetrievedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
+                                      "CheckedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
+                                      "RetrievedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
                                       "SourceUpdatedAtUtc":  null,
                                       "ErrorType":  null,
                                       "Data":  {
@@ -2198,13 +2198,13 @@
                                                                          "Ties":  1
                                                                      },
                                                    "OwnGamesRemaining":  41,
-                                                   "OpponentGamesRemaining":  39,
+                                                   "OpponentGamesRemaining":  47,
                                                    "Categories":  [
                                                                       {
                                                                           "Name":  "Minutes Played",
                                                                           "Label":  "MIN",
-                                                                          "OwnValue":  "188",
-                                                                          "OpponentValue":  "147",
+                                                                          "OwnValue":  "191",
+                                                                          "OpponentValue":  "150",
                                                                           "Result":  "win",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -2307,8 +2307,8 @@
                                                                       {
                                                                           "Name":  "Assist/Turnover Ratio",
                                                                           "Label":  "A/T",
-                                                                          "OwnValue":  "2.625",
-                                                                          "OpponentValue":  "1.727",
+                                                                          "OwnValue":  "2.63",
+                                                                          "OpponentValue":  "1.73",
                                                                           "Result":  "win",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -2326,8 +2326,8 @@
                       "Budget":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -2347,29 +2347,43 @@
                       "Roster":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:10:00.4243390+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:10:00.4243390+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:27.7011837+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:27.7011837+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
                                                   "PlayerCount":  14,
                                                   "Players":  [
                                                                   {
-                                                                      "Player":  "Jeremiah Fears",
+                                                                      "Player":  "Tyrese Haliburton",
                                                                       "Position":  "PG",
-                                                                      "Status":  null,
+                                                                      "Status":  "O",
+                                                                      "EligiblePositions":  [
+                                                                                                "PG",
+                                                                                                "SG",
+                                                                                                "G",
+                                                                                                "Util",
+                                                                                                "IL"
+                                                                                            ],
+                                                                      "TeamCode":  "IND",
+                                                                      "IsUndroppable":  true
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Josh Giddey",
+                                                                      "Position":  "SG",
+                                                                      "Status":  "P",
                                                                       "EligiblePositions":  [
                                                                                                 "PG",
                                                                                                 "SG",
                                                                                                 "G",
                                                                                                 "Util"
                                                                                             ],
-                                                                      "TeamCode":  "NOP",
+                                                                      "TeamCode":  "CHI",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
                                                                       "Player":  "Brayden Burries",
-                                                                      "Position":  "SG",
+                                                                      "Position":  "G",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
                                                                                                 "SG",
@@ -2380,8 +2394,8 @@
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Matisse Thybulle",
-                                                                      "Position":  "G",
+                                                                      "Player":  "Luguentz Dort",
+                                                                      "Position":  "SF",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
                                                                                                 "SG",
@@ -2391,12 +2405,12 @@
                                                                                                 "FC",
                                                                                                 "Util"
                                                                                             ],
-                                                                      "TeamCode":  "LAL",
+                                                                      "TeamCode":  "ATL",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
                                                                       "Player":  "Brandon Miller",
-                                                                      "Position":  "SF",
+                                                                      "Position":  "PF",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
                                                                                                 "SF",
@@ -2410,7 +2424,7 @@
                                                                   },
                                                                   {
                                                                       "Player":  "Naz Reid",
-                                                                      "Position":  "PF",
+                                                                      "Position":  "F",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
                                                                                                 "PF",
@@ -2423,7 +2437,7 @@
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Isaiah Hartenstein",
+                                                                      "Player":  "Jusuf Nurkić",
                                                                       "Position":  "C",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
@@ -2431,12 +2445,26 @@
                                                                                                 "FC",
                                                                                                 "Util"
                                                                                             ],
-                                                                      "TeamCode":  "OKC",
+                                                                      "TeamCode":  "UTA",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Jalen Smith",
+                                                                      "Position":  "FC",
+                                                                      "Status":  null,
+                                                                      "EligiblePositions":  [
+                                                                                                "PF",
+                                                                                                "F",
+                                                                                                "C",
+                                                                                                "FC",
+                                                                                                "Util"
+                                                                                            ],
+                                                                      "TeamCode":  "CHI",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
                                                                       "Player":  "Derik Queen",
-                                                                      "Position":  "FC",
+                                                                      "Position":  "Util",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
                                                                                                 "PF",
@@ -2449,47 +2477,33 @@
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Jusuf Nurkić",
+                                                                      "Player":  "Jeremiah Fears",
                                                                       "Position":  "Util",
                                                                       "Status":  null,
-                                                                      "EligiblePositions":  [
-                                                                                                "C",
-                                                                                                "FC",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "UTA",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
-                                                                      "Player":  "Jalen Smith",
-                                                                      "Position":  "Util",
-                                                                      "Status":  null,
-                                                                      "EligiblePositions":  [
-                                                                                                "PF",
-                                                                                                "F",
-                                                                                                "C",
-                                                                                                "FC",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "CHI",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
-                                                                      "Player":  "Josh Giddey",
-                                                                      "Position":  "Util",
-                                                                      "Status":  "P",
                                                                       "EligiblePositions":  [
                                                                                                 "PG",
                                                                                                 "SG",
                                                                                                 "G",
                                                                                                 "Util"
                                                                                             ],
-                                                                      "TeamCode":  "CHI",
+                                                                      "TeamCode":  "NOP",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Isaiah Hartenstein",
+                                                                      "Position":  "Util",
+                                                                      "Status":  null,
+                                                                      "EligiblePositions":  [
+                                                                                                "C",
+                                                                                                "FC",
+                                                                                                "Util"
+                                                                                            ],
+                                                                      "TeamCode":  "OKC",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
                                                                       "Player":  "Paul Reed",
-                                                                      "Position":  "BN",
+                                                                      "Position":  "IL",
                                                                       "Status":  "O",
                                                                       "EligiblePositions":  [
                                                                                                 "PF",
@@ -2520,20 +2534,6 @@
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Tyrese Haliburton",
-                                                                      "Position":  "IL",
-                                                                      "Status":  "O",
-                                                                      "EligiblePositions":  [
-                                                                                                "PG",
-                                                                                                "SG",
-                                                                                                "G",
-                                                                                                "Util",
-                                                                                                "IL"
-                                                                                            ],
-                                                                      "TeamCode":  "IND",
-                                                                      "IsUndroppable":  true
-                                                                  },
-                                                                  {
                                                                       "Player":  "Jaylen Brown",
                                                                       "Position":  "IL",
                                                                       "Status":  "O",
@@ -2556,8 +2556,8 @@
                       "Matchup":  {
                                       "Status":  "ok",
                                       "Source":  "Flaim Fantasy / Yahoo",
-                                      "CheckedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
-                                      "RetrievedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
+                                      "CheckedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
+                                      "RetrievedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
                                       "SourceUpdatedAtUtc":  null,
                                       "ErrorType":  null,
                                       "Data":  {
@@ -2576,14 +2576,14 @@
                                                                          "Losses":  4,
                                                                          "Ties":  1
                                                                      },
-                                                   "OwnGamesRemaining":  42,
+                                                   "OwnGamesRemaining":  43,
                                                    "OpponentGamesRemaining":  42,
                                                    "Categories":  [
                                                                       {
                                                                           "Name":  "Minutes Played",
                                                                           "Label":  "MIN",
-                                                                          "OwnValue":  "183",
-                                                                          "OpponentValue":  "230",
+                                                                          "OwnValue":  "186",
+                                                                          "OpponentValue":  "233",
                                                                           "Result":  "loss",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -2686,8 +2686,8 @@
                                                                       {
                                                                           "Name":  "Assist/Turnover Ratio",
                                                                           "Label":  "A/T",
-                                                                          "OwnValue":  "1.769",
-                                                                          "OpponentValue":  "1.318",
+                                                                          "OwnValue":  "1.77",
+                                                                          "OpponentValue":  "1.32",
                                                                           "Result":  "win",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -2705,8 +2705,8 @@
                       "Budget":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -2726,28 +2726,30 @@
                       "Roster":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:10:01.2533959+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:10:01.2533959+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:28.4616450+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:28.4616450+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
                                                   "PlayerCount":  12,
                                                   "Players":  [
                                                                   {
-                                                                      "Player":  "De\u0027Aaron Fox",
-                                                                      "Position":  "PG",
+                                                                      "Player":  "Cameron Johnson",
+                                                                      "Position":  "BN",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
-                                                                                                "PG",
-                                                                                                "G",
+                                                                                                "SF",
+                                                                                                "PF",
+                                                                                                "F",
+                                                                                                "FC",
                                                                                                 "Util"
                                                                                             ],
-                                                                      "TeamCode":  "SAS",
+                                                                      "TeamCode":  "DEN",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
                                                                       "Player":  "Kevin Huerter",
-                                                                      "Position":  "SG",
+                                                                      "Position":  "BN",
                                                                       "Status":  "O",
                                                                       "EligiblePositions":  [
                                                                                                 "SG",
@@ -2762,17 +2764,15 @@
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Cameron Johnson",
-                                                                      "Position":  "SF",
+                                                                      "Player":  "De\u0027Aaron Fox",
+                                                                      "Position":  "BN",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
-                                                                                                "SF",
-                                                                                                "PF",
-                                                                                                "F",
-                                                                                                "FC",
+                                                                                                "PG",
+                                                                                                "G",
                                                                                                 "Util"
                                                                                             ],
-                                                                      "TeamCode":  "DEN",
+                                                                      "TeamCode":  "SAS",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
@@ -2900,8 +2900,8 @@
                       "Matchup":  {
                                       "Status":  "ok",
                                       "Source":  "Flaim Fantasy / Yahoo",
-                                      "CheckedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
-                                      "RetrievedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
+                                      "CheckedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
+                                      "RetrievedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
                                       "SourceUpdatedAtUtc":  null,
                                       "ErrorType":  null,
                                       "Data":  {
@@ -2927,7 +2927,7 @@
                                                                           "Name":  "Minutes Played",
                                                                           "Label":  "MIN",
                                                                           "OwnValue":  "70",
-                                                                          "OpponentValue":  "164",
+                                                                          "OpponentValue":  "166",
                                                                           "Result":  "loss",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -3030,8 +3030,8 @@
                                                                       {
                                                                           "Name":  "Assist/Turnover Ratio",
                                                                           "Label":  "A/T",
-                                                                          "OwnValue":  "1.500",
-                                                                          "OpponentValue":  "1.429",
+                                                                          "OwnValue":  "1.50",
+                                                                          "OpponentValue":  "1.43",
                                                                           "Result":  "win",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -3049,8 +3049,8 @@
                       "Budget":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -3070,8 +3070,8 @@
                       "Roster":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:10:02.1858534+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:10:02.1858534+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:29.3873073+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:29.3873073+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -3163,15 +3163,17 @@
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Moussa Diabaté",
+                                                                      "Player":  "LeBron James",
                                                                       "Position":  "FC",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
-                                                                                                "C",
+                                                                                                "SF",
+                                                                                                "PF",
+                                                                                                "F",
                                                                                                 "FC",
                                                                                                 "Util"
                                                                                             ],
-                                                                      "TeamCode":  "CHA",
+                                                                      "TeamCode":  "PHI",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
@@ -3213,17 +3215,15 @@
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "LeBron James",
+                                                                      "Player":  "Moussa Diabaté",
                                                                       "Position":  "BN",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
-                                                                                                "SF",
-                                                                                                "PF",
-                                                                                                "F",
+                                                                                                "C",
                                                                                                 "FC",
                                                                                                 "Util"
                                                                                             ],
-                                                                      "TeamCode":  "PHI",
+                                                                      "TeamCode":  "CHA",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
@@ -3259,8 +3259,8 @@
                       "Matchup":  {
                                       "Status":  "ok",
                                       "Source":  "Flaim Fantasy / Yahoo",
-                                      "CheckedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
-                                      "RetrievedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
+                                      "CheckedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
+                                      "RetrievedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
                                       "SourceUpdatedAtUtc":  null,
                                       "ErrorType":  null,
                                       "Data":  {
@@ -3285,8 +3285,8 @@
                                                                       {
                                                                           "Name":  "Minutes Played",
                                                                           "Label":  "MIN",
-                                                                          "OwnValue":  "86",
-                                                                          "OpponentValue":  "109",
+                                                                          "OwnValue":  "89",
+                                                                          "OpponentValue":  "112",
                                                                           "Result":  "loss",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -3389,8 +3389,8 @@
                                                                       {
                                                                           "Name":  "Assist/Turnover Ratio",
                                                                           "Label":  "A/T",
-                                                                          "OwnValue":  "5.000",
-                                                                          "OpponentValue":  "0.889",
+                                                                          "OwnValue":  "5.00",
+                                                                          "OpponentValue":  ".89",
                                                                           "Result":  "win",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -3408,8 +3408,8 @@
                       "Budget":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -3429,15 +3429,15 @@
                       "Roster":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:10:02.9864028+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:10:02.9864028+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:30.1382725+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:30.1382725+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
                                                   "PlayerCount":  13,
                                                   "Players":  [
                                                                   {
-                                                                      "Player":  "Luka Dončić",
+                                                                      "Player":  "Immanuel Quickley",
                                                                       "Position":  "PG",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
@@ -3446,34 +3446,63 @@
                                                                                                 "G",
                                                                                                 "Util"
                                                                                             ],
-                                                                      "TeamCode":  "LAL",
-                                                                      "IsUndroppable":  true
-                                                                  },
-                                                                  {
-                                                                      "Player":  "De\u0027Andre Hunter",
-                                                                      "Position":  "SF",
-                                                                      "Status":  null,
-                                                                      "EligiblePositions":  [
-                                                                                                "SF",
-                                                                                                "PF",
-                                                                                                "F",
-                                                                                                "FC",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "SAC",
+                                                                      "TeamCode":  "TOR",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Julius Randle",
-                                                                      "Position":  "PF",
+                                                                      "Player":  "Buddy Hield",
+                                                                      "Position":  "SG",
                                                                       "Status":  null,
+                                                                      "EligiblePositions":  [
+                                                                                                "SG",
+                                                                                                "G",
+                                                                                                "SF",
+                                                                                                "F",
+                                                                                                "FC",
+                                                                                                "Util"
+                                                                                            ],
+                                                                      "TeamCode":  "CHI",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Jrue Holiday",
+                                                                      "Position":  "G",
+                                                                      "Status":  null,
+                                                                      "EligiblePositions":  [
+                                                                                                "PG",
+                                                                                                "SG",
+                                                                                                "G",
+                                                                                                "Util"
+                                                                                            ],
+                                                                      "TeamCode":  "POR",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Dyson Daniels",
+                                                                      "Position":  "SF",
+                                                                      "Status":  null,
+                                                                      "EligiblePositions":  [
+                                                                                                "SG",
+                                                                                                "G",
+                                                                                                "SF",
+                                                                                                "F",
+                                                                                                "FC",
+                                                                                                "Util"
+                                                                                            ],
+                                                                      "TeamCode":  "ATL",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Allen Graves",
+                                                                      "Position":  "PF",
+                                                                      "Status":  "Q",
                                                                       "EligiblePositions":  [
                                                                                                 "PF",
                                                                                                 "F",
                                                                                                 "FC",
                                                                                                 "Util"
                                                                                             ],
-                                                                      "TeamCode":  "BKN",
+                                                                      "TeamCode":  "TOR",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
@@ -3491,8 +3520,20 @@
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Luke Kornet",
+                                                                      "Player":  "Donovan Clingan",
                                                                       "Position":  "C",
+                                                                      "Status":  null,
+                                                                      "EligiblePositions":  [
+                                                                                                "C",
+                                                                                                "FC",
+                                                                                                "Util"
+                                                                                            ],
+                                                                      "TeamCode":  "POR",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Luke Kornet",
+                                                                      "Position":  "BN",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
                                                                                                 "C",
@@ -3503,47 +3544,34 @@
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Donovan Clingan",
+                                                                      "Player":  "Julius Randle",
                                                                       "Position":  "BN",
                                                                       "Status":  null,
-                                                                      "EligiblePositions":  [
-                                                                                                "C",
-                                                                                                "FC",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "POR",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
-                                                                      "Player":  "Allen Graves",
-                                                                      "Position":  "BN",
-                                                                      "Status":  "Q",
                                                                       "EligiblePositions":  [
                                                                                                 "PF",
                                                                                                 "F",
                                                                                                 "FC",
                                                                                                 "Util"
                                                                                             ],
-                                                                      "TeamCode":  "TOR",
+                                                                      "TeamCode":  "BKN",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Dyson Daniels",
+                                                                      "Player":  "De\u0027Andre Hunter",
                                                                       "Position":  "BN",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
-                                                                                                "SG",
-                                                                                                "G",
                                                                                                 "SF",
+                                                                                                "PF",
                                                                                                 "F",
                                                                                                 "FC",
                                                                                                 "Util"
                                                                                             ],
-                                                                      "TeamCode":  "ATL",
+                                                                      "TeamCode":  "SAC",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Jrue Holiday",
+                                                                      "Player":  "Luka Dončić",
                                                                       "Position":  "BN",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
@@ -3552,36 +3580,8 @@
                                                                                                 "G",
                                                                                                 "Util"
                                                                                             ],
-                                                                      "TeamCode":  "POR",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
-                                                                      "Player":  "Immanuel Quickley",
-                                                                      "Position":  "BN",
-                                                                      "Status":  null,
-                                                                      "EligiblePositions":  [
-                                                                                                "PG",
-                                                                                                "SG",
-                                                                                                "G",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "TOR",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
-                                                                      "Player":  "Buddy Hield",
-                                                                      "Position":  "BN",
-                                                                      "Status":  null,
-                                                                      "EligiblePositions":  [
-                                                                                                "SG",
-                                                                                                "G",
-                                                                                                "SF",
-                                                                                                "F",
-                                                                                                "FC",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "CHI",
-                                                                      "IsUndroppable":  false
+                                                                      "TeamCode":  "LAL",
+                                                                      "IsUndroppable":  true
                                                                   },
                                                                   {
                                                                       "Player":  "Christian Braun",
@@ -3621,8 +3621,8 @@
                       "Matchup":  {
                                       "Status":  "ok",
                                       "Source":  "Flaim Fantasy / Yahoo",
-                                      "CheckedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
-                                      "RetrievedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
+                                      "CheckedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
+                                      "RetrievedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
                                       "SourceUpdatedAtUtc":  null,
                                       "ErrorType":  null,
                                       "Data":  {
@@ -3647,7 +3647,7 @@
                                                                       {
                                                                           "Name":  "Minutes Played",
                                                                           "Label":  "MIN",
-                                                                          "OwnValue":  "164",
+                                                                          "OwnValue":  "166",
                                                                           "OpponentValue":  "70",
                                                                           "Result":  "win",
                                                                           "DisplayOnly":  false
@@ -3751,8 +3751,8 @@
                                                                       {
                                                                           "Name":  "Assist/Turnover Ratio",
                                                                           "Label":  "A/T",
-                                                                          "OwnValue":  "1.429",
-                                                                          "OpponentValue":  "1.500",
+                                                                          "OwnValue":  "1.43",
+                                                                          "OpponentValue":  "1.50",
                                                                           "Result":  "loss",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -3770,8 +3770,8 @@
                       "Budget":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -3791,8 +3791,8 @@
                       "Roster":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:46.5775458+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:46.5775458+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:14.6202282+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:14.6202282+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -3839,17 +3839,18 @@
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Tristan da Silva",
+                                                                      "Player":  "Jaylen Wells",
                                                                       "Position":  "SF",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
+                                                                                                "SG",
+                                                                                                "G",
                                                                                                 "SF",
-                                                                                                "PF",
                                                                                                 "F",
                                                                                                 "FC",
                                                                                                 "Util"
                                                                                             ],
-                                                                      "TeamCode":  "ORL",
+                                                                      "TeamCode":  "MEM",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
@@ -3998,8 +3999,8 @@
                       "Matchup":  {
                                       "Status":  "ok",
                                       "Source":  "Flaim Fantasy / Yahoo",
-                                      "CheckedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
-                                      "RetrievedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
+                                      "CheckedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
+                                      "RetrievedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
                                       "SourceUpdatedAtUtc":  null,
                                       "ErrorType":  null,
                                       "Data":  {
@@ -4024,8 +4025,8 @@
                                                                       {
                                                                           "Name":  "Minutes Played",
                                                                           "Label":  "MIN",
-                                                                          "OwnValue":  "140",
-                                                                          "OpponentValue":  "184",
+                                                                          "OwnValue":  "142",
+                                                                          "OpponentValue":  "187",
                                                                           "Result":  "loss",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -4128,8 +4129,8 @@
                                                                       {
                                                                           "Name":  "Assist/Turnover Ratio",
                                                                           "Label":  "A/T",
-                                                                          "OwnValue":  "2.444",
-                                                                          "OpponentValue":  "1.750",
+                                                                          "OwnValue":  "2.44",
+                                                                          "OpponentValue":  "1.75",
                                                                           "Result":  "win",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -4147,8 +4148,8 @@
                       "Budget":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -4168,24 +4169,23 @@
                       "Roster":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:10:03.9196956+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:10:03.9196956+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:30.9948565+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:30.9948565+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
                                                   "PlayerCount":  14,
                                                   "Players":  [
                                                                   {
-                                                                      "Player":  "Stephon Castle",
+                                                                      "Player":  "Scoot Henderson",
                                                                       "Position":  "PG",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
                                                                                                 "PG",
-                                                                                                "SG",
                                                                                                 "G",
                                                                                                 "Util"
                                                                                             ],
-                                                                      "TeamCode":  "SAS",
+                                                                      "TeamCode":  "POR",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
@@ -4218,7 +4218,7 @@
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Kyle Kuzma",
+                                                                      "Player":  "Matas Buzelis",
                                                                       "Position":  "SF",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
@@ -4228,7 +4228,51 @@
                                                                                                 "FC",
                                                                                                 "Util"
                                                                                             ],
+                                                                      "TeamCode":  "CHI",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Yaxel Lendeborg",
+                                                                      "Position":  "PF",
+                                                                      "Status":  null,
+                                                                      "EligiblePositions":  [
+                                                                                                "SF",
+                                                                                                "PF",
+                                                                                                "F",
+                                                                                                "FC",
+                                                                                                "Util"
+                                                                                            ],
+                                                                      "TeamCode":  "GSW",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Jaime Jaquez Jr.",
+                                                                      "Position":  "F",
+                                                                      "Status":  "O",
+                                                                      "EligiblePositions":  [
+                                                                                                "SG",
+                                                                                                "G",
+                                                                                                "SF",
+                                                                                                "PF",
+                                                                                                "F",
+                                                                                                "FC",
+                                                                                                "Util",
+                                                                                                "IL"
+                                                                                            ],
                                                                       "TeamCode":  "MIL",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Jalen Duren",
+                                                                      "Position":  "C",
+                                                                      "Status":  "O",
+                                                                      "EligiblePositions":  [
+                                                                                                "C",
+                                                                                                "FC",
+                                                                                                "Util",
+                                                                                                "IL"
+                                                                                            ],
+                                                                      "TeamCode":  "DET",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
@@ -4244,20 +4288,6 @@
                                                                                             ],
                                                                       "TeamCode":  "ATL",
                                                                       "IsUndroppable":  true
-                                                                  },
-                                                                  {
-                                                                      "Player":  "Yaxel Lendeborg",
-                                                                      "Position":  "Util",
-                                                                      "Status":  null,
-                                                                      "EligiblePositions":  [
-                                                                                                "SF",
-                                                                                                "PF",
-                                                                                                "F",
-                                                                                                "FC",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "GSW",
-                                                                      "IsUndroppable":  false
                                                                   },
                                                                   {
                                                                       "Player":  "Deni Avdija",
@@ -4289,47 +4319,16 @@
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Matas Buzelis",
-                                                                      "Position":  "BN",
+                                                                      "Player":  "Stephon Castle",
+                                                                      "Position":  "Util",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
-                                                                                                "SF",
-                                                                                                "PF",
-                                                                                                "F",
-                                                                                                "FC",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "CHI",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
-                                                                      "Player":  "Jaime Jaquez Jr.",
-                                                                      "Position":  "BN",
-                                                                      "Status":  "O",
-                                                                      "EligiblePositions":  [
+                                                                                                "PG",
                                                                                                 "SG",
                                                                                                 "G",
-                                                                                                "SF",
-                                                                                                "PF",
-                                                                                                "F",
-                                                                                                "FC",
-                                                                                                "Util",
-                                                                                                "IL"
+                                                                                                "Util"
                                                                                             ],
-                                                                      "TeamCode":  "MIL",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
-                                                                      "Player":  "Jalen Duren",
-                                                                      "Position":  "BN",
-                                                                      "Status":  "O",
-                                                                      "EligiblePositions":  [
-                                                                                                "C",
-                                                                                                "FC",
-                                                                                                "Util",
-                                                                                                "IL"
-                                                                                            ],
-                                                                      "TeamCode":  "DET",
+                                                                      "TeamCode":  "SAS",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
@@ -4377,8 +4376,8 @@
                       "Matchup":  {
                                       "Status":  "ok",
                                       "Source":  "Flaim Fantasy / Yahoo",
-                                      "CheckedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
-                                      "RetrievedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
+                                      "CheckedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
+                                      "RetrievedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
                                       "SourceUpdatedAtUtc":  null,
                                       "ErrorType":  null,
                                       "Data":  {
@@ -4403,8 +4402,8 @@
                                                                       {
                                                                           "Name":  "Minutes Played",
                                                                           "Label":  "MIN",
-                                                                          "OwnValue":  "124",
-                                                                          "OpponentValue":  "132",
+                                                                          "OwnValue":  "125",
+                                                                          "OpponentValue":  "134",
                                                                           "Result":  "loss",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -4507,8 +4506,8 @@
                                                                       {
                                                                           "Name":  "Assist/Turnover Ratio",
                                                                           "Label":  "A/T",
-                                                                          "OwnValue":  "1.923",
-                                                                          "OpponentValue":  "3.750",
+                                                                          "OwnValue":  "1.92",
+                                                                          "OpponentValue":  "3.75",
                                                                           "Result":  "loss",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -4526,8 +4525,8 @@
                       "Budget":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -4547,8 +4546,8 @@
                       "Roster":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:10:04.7135574+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:10:04.7135574+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:31.7702941+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:31.7702941+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -4762,8 +4761,8 @@
                       "Matchup":  {
                                       "Status":  "ok",
                                       "Source":  "Flaim Fantasy / Yahoo",
-                                      "CheckedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
-                                      "RetrievedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
+                                      "CheckedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
+                                      "RetrievedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
                                       "SourceUpdatedAtUtc":  null,
                                       "ErrorType":  null,
                                       "Data":  {
@@ -4788,8 +4787,8 @@
                                                                       {
                                                                           "Name":  "Minutes Played",
                                                                           "Label":  "MIN",
-                                                                          "OwnValue":  "109",
-                                                                          "OpponentValue":  "86",
+                                                                          "OwnValue":  "112",
+                                                                          "OpponentValue":  "89",
                                                                           "Result":  "win",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -4892,8 +4891,8 @@
                                                                       {
                                                                           "Name":  "Assist/Turnover Ratio",
                                                                           "Label":  "A/T",
-                                                                          "OwnValue":  "0.889",
-                                                                          "OpponentValue":  "5.000",
+                                                                          "OwnValue":  ".89",
+                                                                          "OpponentValue":  "5.00",
                                                                           "Result":  "loss",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -4911,8 +4910,8 @@
                       "Budget":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -4932,8 +4931,8 @@
                       "Roster":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:10:05.4958682+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:10:05.4958682+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:32.5212457+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:32.5212457+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -5136,8 +5135,8 @@
                       "Matchup":  {
                                       "Status":  "ok",
                                       "Source":  "Flaim Fantasy / Yahoo",
-                                      "CheckedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
-                                      "RetrievedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
+                                      "CheckedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
+                                      "RetrievedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
                                       "SourceUpdatedAtUtc":  null,
                                       "ErrorType":  null,
                                       "Data":  {
@@ -5157,13 +5156,13 @@
                                                                          "Ties":  1
                                                                      },
                                                    "OwnGamesRemaining":  42,
-                                                   "OpponentGamesRemaining":  42,
+                                                   "OpponentGamesRemaining":  43,
                                                    "Categories":  [
                                                                       {
                                                                           "Name":  "Minutes Played",
                                                                           "Label":  "MIN",
-                                                                          "OwnValue":  "230",
-                                                                          "OpponentValue":  "183",
+                                                                          "OwnValue":  "233",
+                                                                          "OpponentValue":  "186",
                                                                           "Result":  "win",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -5266,8 +5265,8 @@
                                                                       {
                                                                           "Name":  "Assist/Turnover Ratio",
                                                                           "Label":  "A/T",
-                                                                          "OwnValue":  "1.318",
-                                                                          "OpponentValue":  "1.769",
+                                                                          "OwnValue":  "1.32",
+                                                                          "OpponentValue":  "1.77",
                                                                           "Result":  "loss",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -5285,8 +5284,8 @@
                       "Budget":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -5306,8 +5305,8 @@
                       "Roster":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:10:06.4451648+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:10:06.4451648+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:33.3103649+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:33.3103649+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -5409,19 +5408,15 @@
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Trey Murphy III",
+                                                                      "Player":  "Joel Embiid",
                                                                       "Position":  "FC",
-                                                                      "Status":  "O",
+                                                                      "Status":  null,
                                                                       "EligiblePositions":  [
-                                                                                                "SG",
-                                                                                                "G",
-                                                                                                "SF",
-                                                                                                "F",
+                                                                                                "C",
                                                                                                 "FC",
-                                                                                                "Util",
-                                                                                                "IL"
+                                                                                                "Util"
                                                                                             ],
-                                                                      "TeamCode":  "NOP",
+                                                                      "TeamCode":  "PHI",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
@@ -5440,21 +5435,6 @@
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Aaron Gordon",
-                                                                      "Position":  "Util",
-                                                                      "Status":  "O",
-                                                                      "EligiblePositions":  [
-                                                                                                "PF",
-                                                                                                "F",
-                                                                                                "C",
-                                                                                                "FC",
-                                                                                                "Util",
-                                                                                                "IL"
-                                                                                            ],
-                                                                      "TeamCode":  "DEN",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
                                                                       "Player":  "Collin Gillespie",
                                                                       "Position":  "Util",
                                                                       "Status":  null,
@@ -5468,20 +5448,8 @@
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
-                                                                      "Player":  "Joel Embiid",
-                                                                      "Position":  "IL",
-                                                                      "Status":  null,
-                                                                      "EligiblePositions":  [
-                                                                                                "C",
-                                                                                                "FC",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "PHI",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
                                                                       "Player":  "OG Anunoby",
-                                                                      "Position":  "IL",
+                                                                      "Position":  "Util",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
                                                                                                 "SF",
@@ -5491,6 +5459,37 @@
                                                                                                 "Util"
                                                                                             ],
                                                                       "TeamCode":  "NYK",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Trey Murphy III",
+                                                                      "Position":  "IL",
+                                                                      "Status":  "O",
+                                                                      "EligiblePositions":  [
+                                                                                                "SG",
+                                                                                                "G",
+                                                                                                "SF",
+                                                                                                "F",
+                                                                                                "FC",
+                                                                                                "Util",
+                                                                                                "IL"
+                                                                                            ],
+                                                                      "TeamCode":  "NOP",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Aaron Gordon",
+                                                                      "Position":  "IL",
+                                                                      "Status":  "O",
+                                                                      "EligiblePositions":  [
+                                                                                                "PF",
+                                                                                                "F",
+                                                                                                "C",
+                                                                                                "FC",
+                                                                                                "Util",
+                                                                                                "IL"
+                                                                                            ],
+                                                                      "TeamCode":  "DEN",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
@@ -5514,8 +5513,8 @@
                       "Matchup":  {
                                       "Status":  "ok",
                                       "Source":  "Flaim Fantasy / Yahoo",
-                                      "CheckedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
-                                      "RetrievedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
+                                      "CheckedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
+                                      "RetrievedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
                                       "SourceUpdatedAtUtc":  null,
                                       "ErrorType":  null,
                                       "Data":  {
@@ -5540,8 +5539,8 @@
                                                                       {
                                                                           "Name":  "Minutes Played",
                                                                           "Label":  "MIN",
-                                                                          "OwnValue":  "94",
-                                                                          "OpponentValue":  "161",
+                                                                          "OwnValue":  "97",
+                                                                          "OpponentValue":  "163",
                                                                           "Result":  "loss",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -5644,8 +5643,8 @@
                                                                       {
                                                                           "Name":  "Assist/Turnover Ratio",
                                                                           "Label":  "A/T",
-                                                                          "OwnValue":  "0.667",
-                                                                          "OpponentValue":  "3.900",
+                                                                          "OwnValue":  ".67",
+                                                                          "OpponentValue":  "3.90",
                                                                           "Result":  "loss",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -5663,8 +5662,8 @@
                       "Budget":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
@@ -5684,16 +5683,42 @@
                       "Roster":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:10:07.3307628+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:10:07.3307628+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:34.0799716+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:34.0799716+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
                                                   "PlayerCount":  14,
                                                   "Players":  [
                                                                   {
-                                                                      "Player":  "Cooper Flagg",
+                                                                      "Player":  "Ayo Dosunmu",
+                                                                      "Position":  "PG",
+                                                                      "Status":  null,
+                                                                      "EligiblePositions":  [
+                                                                                                "PG",
+                                                                                                "SG",
+                                                                                                "G",
+                                                                                                "Util"
+                                                                                            ],
+                                                                      "TeamCode":  "MIN",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Tre Jones",
                                                                       "Position":  "SG",
+                                                                      "Status":  null,
+                                                                      "EligiblePositions":  [
+                                                                                                "PG",
+                                                                                                "SG",
+                                                                                                "G",
+                                                                                                "Util"
+                                                                                            ],
+                                                                      "TeamCode":  "CHI",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Cooper Flagg",
+                                                                      "Position":  "G",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
                                                                                                 "SG",
@@ -5708,104 +5733,8 @@
                                                                       "IsUndroppable":  true
                                                                   },
                                                                   {
-                                                                      "Player":  "Mikel Brown Jr.",
-                                                                      "Position":  "G",
-                                                                      "Status":  null,
-                                                                      "EligiblePositions":  [
-                                                                                                "PG",
-                                                                                                "G",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "BKN",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
-                                                                      "Player":  "Michael Porter Jr.",
-                                                                      "Position":  "SF",
-                                                                      "Status":  null,
-                                                                      "EligiblePositions":  [
-                                                                                                "SF",
-                                                                                                "PF",
-                                                                                                "F",
-                                                                                                "FC",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "BKN",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
-                                                                      "Player":  "Jake LaRavia",
-                                                                      "Position":  "PF",
-                                                                      "Status":  null,
-                                                                      "EligiblePositions":  [
-                                                                                                "SF",
-                                                                                                "PF",
-                                                                                                "F",
-                                                                                                "FC",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "LAL",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
-                                                                      "Player":  "Zaccharie Risacher",
-                                                                      "Position":  "F",
-                                                                      "Status":  null,
-                                                                      "EligiblePositions":  [
-                                                                                                "SF",
-                                                                                                "PF",
-                                                                                                "F",
-                                                                                                "FC",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "DAL",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
-                                                                      "Player":  "Kevin Porter Jr.",
-                                                                      "Position":  "BN",
-                                                                      "Status":  "Q",
-                                                                      "EligiblePositions":  [
-                                                                                                "PG",
-                                                                                                "SG",
-                                                                                                "G",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "ORL",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
-                                                                      "Player":  "Anthony Black",
-                                                                      "Position":  "BN",
-                                                                      "Status":  null,
-                                                                      "EligiblePositions":  [
-                                                                                                "PG",
-                                                                                                "SG",
-                                                                                                "G",
-                                                                                                "SF",
-                                                                                                "F",
-                                                                                                "FC",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "ORL",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
-                                                                      "Player":  "Ayo Dosunmu",
-                                                                      "Position":  "BN",
-                                                                      "Status":  null,
-                                                                      "EligiblePositions":  [
-                                                                                                "PG",
-                                                                                                "SG",
-                                                                                                "G",
-                                                                                                "Util"
-                                                                                            ],
-                                                                      "TeamCode":  "MIN",
-                                                                      "IsUndroppable":  false
-                                                                  },
-                                                                  {
                                                                       "Player":  "Peyton Watson",
-                                                                      "Position":  "BN",
+                                                                      "Position":  "SF",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
                                                                                                 "SF",
@@ -5819,7 +5748,7 @@
                                                                   },
                                                                   {
                                                                       "Player":  "Mikal Bridges",
-                                                                      "Position":  "BN",
+                                                                      "Position":  "PF",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
                                                                                                 "SF",
@@ -5833,7 +5762,7 @@
                                                                   },
                                                                   {
                                                                       "Player":  "Rui Hachimura",
-                                                                      "Position":  "BN",
+                                                                      "Position":  "F",
                                                                       "Status":  null,
                                                                       "EligiblePositions":  [
                                                                                                 "SF",
@@ -5843,6 +5772,75 @@
                                                                                                 "Util"
                                                                                             ],
                                                                       "TeamCode":  "LAC",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Khaman Maluach",
+                                                                      "Position":  "C",
+                                                                      "Status":  null,
+                                                                      "EligiblePositions":  [
+                                                                                                "C",
+                                                                                                "FC",
+                                                                                                "Util"
+                                                                                            ],
+                                                                      "TeamCode":  "PHX",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Michael Porter Jr.",
+                                                                      "Position":  "FC",
+                                                                      "Status":  null,
+                                                                      "EligiblePositions":  [
+                                                                                                "SF",
+                                                                                                "PF",
+                                                                                                "F",
+                                                                                                "FC",
+                                                                                                "Util"
+                                                                                            ],
+                                                                      "TeamCode":  "BKN",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Jake LaRavia",
+                                                                      "Position":  "Util",
+                                                                      "Status":  null,
+                                                                      "EligiblePositions":  [
+                                                                                                "SF",
+                                                                                                "PF",
+                                                                                                "F",
+                                                                                                "FC",
+                                                                                                "Util"
+                                                                                            ],
+                                                                      "TeamCode":  "LAL",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Kevin Porter Jr.",
+                                                                      "Position":  "Util",
+                                                                      "Status":  "Q",
+                                                                      "EligiblePositions":  [
+                                                                                                "PG",
+                                                                                                "SG",
+                                                                                                "G",
+                                                                                                "Util"
+                                                                                            ],
+                                                                      "TeamCode":  "ORL",
+                                                                      "IsUndroppable":  false
+                                                                  },
+                                                                  {
+                                                                      "Player":  "Anthony Black",
+                                                                      "Position":  "Util",
+                                                                      "Status":  null,
+                                                                      "EligiblePositions":  [
+                                                                                                "PG",
+                                                                                                "SG",
+                                                                                                "G",
+                                                                                                "SF",
+                                                                                                "F",
+                                                                                                "FC",
+                                                                                                "Util"
+                                                                                            ],
+                                                                      "TeamCode":  "ORL",
                                                                       "IsUndroppable":  false
                                                                   },
                                                                   {
@@ -5893,8 +5891,8 @@
                       "Matchup":  {
                                       "Status":  "ok",
                                       "Source":  "Flaim Fantasy / Yahoo",
-                                      "CheckedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
-                                      "RetrievedAtUtc":  "2026-12-01T06:09:47.2859424+00:00",
+                                      "CheckedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
+                                      "RetrievedAtUtc":  "2026-12-01T09:33:15.3900396+00:00",
                                       "SourceUpdatedAtUtc":  null,
                                       "ErrorType":  null,
                                       "Data":  {
@@ -5913,14 +5911,14 @@
                                                                          "Losses":  3,
                                                                          "Ties":  1
                                                                      },
-                                                   "OwnGamesRemaining":  39,
+                                                   "OwnGamesRemaining":  47,
                                                    "OpponentGamesRemaining":  41,
                                                    "Categories":  [
                                                                       {
                                                                           "Name":  "Minutes Played",
                                                                           "Label":  "MIN",
-                                                                          "OwnValue":  "147",
-                                                                          "OpponentValue":  "188",
+                                                                          "OwnValue":  "150",
+                                                                          "OpponentValue":  "191",
                                                                           "Result":  "loss",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -6023,8 +6021,8 @@
                                                                       {
                                                                           "Name":  "Assist/Turnover Ratio",
                                                                           "Label":  "A/T",
-                                                                          "OwnValue":  "1.727",
-                                                                          "OpponentValue":  "2.625",
+                                                                          "OwnValue":  "1.73",
+                                                                          "OpponentValue":  "2.63",
                                                                           "Result":  "loss",
                                                                           "DisplayOnly":  false
                                                                       },
@@ -6042,8 +6040,8 @@
                       "Budget":  {
                                      "Status":  "ok",
                                      "Source":  "Flaim Fantasy / Yahoo",
-                                     "CheckedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
-                                     "RetrievedAtUtc":  "2026-12-01T06:09:48.4859198+00:00",
+                                     "CheckedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
+                                     "RetrievedAtUtc":  "2026-12-01T09:33:16.5512510+00:00",
                                      "SourceUpdatedAtUtc":  null,
                                      "ErrorType":  null,
                                      "Data":  {
