@@ -2,14 +2,14 @@
   "SchemaVersion": 1,
   "Status": "ok",
   "Source": "NBA official schedule",
-  "CheckedAtUtc": "2026-12-04T00:13:46.730Z",
-  "RetrievedAtUtc": "2026-12-04T00:13:46.730Z",
+  "CheckedAtUtc": "2026-12-04T05:07:12.472Z",
+  "RetrievedAtUtc": "2026-12-04T05:07:12.472Z",
   "SourceUpdatedAtUtc": null,
   "ErrorType": null,
   "PeriodBasis": "taipei_calendar",
   "PeriodLabel": "台灣日曆週（週一至週日；Yahoo 對戰週起訖未知）",
   "YahooWeekBoundsKnown": false,
-  "YahooWeek": 7,
+  "YahooWeek": null,
   "YahooWeekTimeZone": null,
   "RangeStartDateTaipei": "2026-11-30",
   "RangeEndDateTaipei": "2026-12-06",
@@ -251,14 +251,12 @@
       "TeamCode": "CHI",
       "Team": "Chicago Bulls",
       "TotalGames": 2,
-      "RemainingGames": 1,
+      "RemainingGames": 0,
       "DatesTaipei": [
         "2026-12-02",
         "2026-12-04"
       ],
-      "RemainingDatesTaipei": [
-        "2026-12-04"
-      ],
+      "RemainingDatesTaipei": [],
       "VerifiedGames": [
         {
           "StartAtTaipei": "2026-12-02T09:00:00+08:00",
@@ -278,15 +276,13 @@
       "TeamCode": "CLE",
       "Team": "Cleveland Cavaliers",
       "TotalGames": 3,
-      "RemainingGames": 1,
+      "RemainingGames": 0,
       "DatesTaipei": [
         "2026-11-30",
         "2026-12-02",
         "2026-12-04"
       ],
-      "RemainingDatesTaipei": [
-        "2026-12-04"
-      ],
+      "RemainingDatesTaipei": [],
       "VerifiedGames": [
         {
           "StartAtTaipei": "2026-11-30T04:30:00+08:00",
@@ -599,15 +595,13 @@
       "TeamCode": "MIA",
       "Team": "Miami Heat",
       "TotalGames": 3,
-      "RemainingGames": 1,
+      "RemainingGames": 0,
       "DatesTaipei": [
         "2026-11-30",
         "2026-12-02",
         "2026-12-04"
       ],
-      "RemainingDatesTaipei": [
-        "2026-12-04"
-      ],
+      "RemainingDatesTaipei": [],
       "VerifiedGames": [
         {
           "StartAtTaipei": "2026-11-30T04:30:00+08:00",
@@ -870,7 +864,7 @@
       "TeamCode": "POR",
       "Team": "Portland Trail Blazers",
       "TotalGames": 4,
-      "RemainingGames": 2,
+      "RemainingGames": 1,
       "DatesTaipei": [
         "2026-11-30",
         "2026-12-02",
@@ -878,7 +872,6 @@
         "2026-12-06"
       ],
       "RemainingDatesTaipei": [
-        "2026-12-04",
         "2026-12-06"
       ],
       "VerifiedGames": [
@@ -1017,15 +1010,13 @@
       "TeamCode": "UTA",
       "Team": "Utah Jazz",
       "TotalGames": 3,
-      "RemainingGames": 1,
+      "RemainingGames": 0,
       "DatesTaipei": [
         "2026-11-30",
         "2026-12-02",
         "2026-12-04"
       ],
-      "RemainingDatesTaipei": [
-        "2026-12-04"
-      ],
+      "RemainingDatesTaipei": [],
       "VerifiedGames": [
         {
           "StartAtTaipei": "2026-11-30T06:00:00+08:00",
@@ -1051,14 +1042,12 @@
       "TeamCode": "WAS",
       "Team": "Washington Wizards",
       "TotalGames": 2,
-      "RemainingGames": 1,
+      "RemainingGames": 0,
       "DatesTaipei": [
         "2026-12-01",
         "2026-12-04"
       ],
-      "RemainingDatesTaipei": [
-        "2026-12-04"
-      ],
+      "RemainingDatesTaipei": [],
       "VerifiedGames": [
         {
           "StartAtTaipei": "2026-12-01T08:00:00+08:00",
