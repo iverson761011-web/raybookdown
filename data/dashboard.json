@@ -4,13 +4,13 @@
   "Team": "RayBookDown",
   "Platform": "yahoo",
   "Season": 2026,
-  "GeneratedAtUtc": "2026-12-04T07:11:43.3263121+00:00",
+  "GeneratedAtUtc": "2026-12-04T09:03:25.2613908+00:00",
   "Sections": {
     "Rules": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-04T07:11:23.2225530+00:00",
-      "RetrievedAtUtc": "2026-12-04T07:11:23.2225530+00:00",
+      "CheckedAtUtc": "2026-12-04T09:03:07.8139733+00:00",
+      "RetrievedAtUtc": "2026-12-04T09:03:07.8139733+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -79,8 +79,8 @@
     "Roster": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-04T07:11:24.0641825+00:00",
-      "RetrievedAtUtc": "2026-12-04T07:11:24.0641825+00:00",
+      "CheckedAtUtc": "2026-12-04T09:03:08.5493841+00:00",
+      "RetrievedAtUtc": "2026-12-04T09:03:08.5493841+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -272,8 +272,8 @@
     "Matchup": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-04T07:11:24.6674437+00:00",
-      "RetrievedAtUtc": "2026-12-04T07:11:24.6674437+00:00",
+      "CheckedAtUtc": "2026-12-04T09:03:09.1275842+00:00",
+      "RetrievedAtUtc": "2026-12-04T09:03:09.1275842+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -421,7 +421,7 @@
     "Transactions": {
       "Status": "error",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-04T07:11:25.4574988+00:00",
+      "CheckedAtUtc": "2026-12-04T09:03:09.8076277+00:00",
       "RetrievedAtUtc": null,
       "SourceUpdatedAtUtc": null,
       "ErrorType": "TeamDataReadError",
@@ -430,8 +430,8 @@
     "Budget": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-04T07:11:25.7796743+00:00",
-      "RetrievedAtUtc": "2026-12-04T07:11:25.7796743+00:00",
+      "CheckedAtUtc": "2026-12-04T09:03:10.1362910+00:00",
+      "RetrievedAtUtc": "2026-12-04T09:03:10.1362910+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -445,8 +445,8 @@
     "Market": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-04T07:11:28.0500337+00:00",
-      "RetrievedAtUtc": "2026-12-04T07:11:28.0500337+00:00",
+      "CheckedAtUtc": "2026-12-04T09:03:12.2798084+00:00",
+      "RetrievedAtUtc": "2026-12-04T09:03:12.2798084+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -462,11 +462,19 @@
             "WaiverDate": null
           },
           {
+            "Player": "Jaime Jaquez Jr.",
+            "Position": "SG,SF,PF",
+            "TeamCode": "MIL",
+            "Availability": "waivers",
+            "PercentOwned": 63,
+            "WaiverDate": "2026-12-06"
+          },
+          {
             "Player": "Andrew Wiggins",
             "Position": "SG,SF,PF",
             "TeamCode": "MIA",
             "Availability": "free_agent",
-            "PercentOwned": 54,
+            "PercentOwned": 53,
             "WaiverDate": null
           },
           {
@@ -642,21 +650,21 @@
             "Position": "PG,SG",
             "TeamCode": "HOU",
             "Availability": "free_agent",
-            "PercentOwned": 18,
-            "WaiverDate": null
-          },
-          {
-            "Player": "Keaton Wagler",
-            "Position": "SG",
-            "TeamCode": "LAC",
-            "Availability": "free_agent",
-            "PercentOwned": 16,
+            "PercentOwned": 17,
             "WaiverDate": null
           },
           {
             "Player": "Zaccharie Risacher",
             "Position": "SF,PF",
             "TeamCode": "DAL",
+            "Availability": "free_agent",
+            "PercentOwned": 17,
+            "WaiverDate": null
+          },
+          {
+            "Player": "Keaton Wagler",
+            "Position": "SG",
+            "TeamCode": "LAC",
             "Availability": "free_agent",
             "PercentOwned": 16,
             "WaiverDate": null
@@ -710,6 +718,14 @@
             "WaiverDate": null
           },
           {
+            "Player": "Jaylon Tyson",
+            "Position": "SG,SF,PF",
+            "TeamCode": "CLE",
+            "Availability": "waivers",
+            "PercentOwned": 9,
+            "WaiverDate": "2026-12-06"
+          },
+          {
             "Player": "Kingston Flemings",
             "Position": "PG",
             "TeamCode": "ATL",
@@ -723,14 +739,6 @@
             "TeamCode": "IND",
             "Availability": "free_agent",
             "PercentOwned": 9,
-            "WaiverDate": null
-          },
-          {
-            "Player": "Herbert Jones",
-            "Position": "SG,SF",
-            "TeamCode": "NOP",
-            "Availability": "free_agent",
-            "PercentOwned": 8,
             "WaiverDate": null
           },
           {
@@ -769,6 +777,14 @@
             "Player": "Gui Santos",
             "Position": "SF,PF",
             "TeamCode": "GSW",
+            "Availability": "free_agent",
+            "PercentOwned": 7,
+            "WaiverDate": null
+          },
+          {
+            "Player": "Herbert Jones",
+            "Position": "SG,SF",
+            "TeamCode": "NOP",
             "Availability": "free_agent",
             "PercentOwned": 7,
             "WaiverDate": null
@@ -950,14 +966,6 @@
             "WaiverDate": null
           },
           {
-            "Player": "Kentavious Caldwell-Pope",
-            "Position": "SG,SF",
-            "TeamCode": "PHI",
-            "Availability": "free_agent",
-            "PercentOwned": 3,
-            "WaiverDate": null
-          },
-          {
             "Player": "Malik Monk",
             "Position": "PG,SG",
             "TeamCode": "SAC",
@@ -1118,14 +1126,6 @@
             "WaiverDate": null
           },
           {
-            "Player": "Gary Payton II",
-            "Position": "SG,SF",
-            "TeamCode": "GSW",
-            "Availability": "free_agent",
-            "PercentOwned": 1,
-            "WaiverDate": null
-          },
-          {
             "Player": "GG Jackson",
             "Position": "SF,PF,C",
             "TeamCode": "MEM",
@@ -1259,8 +1259,8 @@
     "Schedule": {
       "Status": "partial",
       "Source": "NBA official schedule",
-      "CheckedAtUtc": "2026-12-04T07:11:43.656Z",
-      "RetrievedAtUtc": "2026-12-04T07:11:43.656Z",
+      "CheckedAtUtc": "2026-12-04T09:03:25.402Z",
+      "RetrievedAtUtc": "2026-12-04T09:03:25.402Z",
       "SourceUpdatedAtUtc": null,
       "ErrorType": "ScheduleCoverageIncomplete",
       "Data": {
