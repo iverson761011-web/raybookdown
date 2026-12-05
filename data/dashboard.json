@@ -4,13 +4,13 @@
   "Team": "RayBookDown",
   "Platform": "yahoo",
   "Season": 2026,
-  "GeneratedAtUtc": "2026-12-05T07:11:20.9549746+00:00",
+  "GeneratedAtUtc": "2026-12-05T08:48:33.7008872+00:00",
   "Sections": {
     "Rules": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-05T07:11:06.5249210+00:00",
-      "RetrievedAtUtc": "2026-12-05T07:11:06.5249210+00:00",
+      "CheckedAtUtc": "2026-12-05T08:48:15.3123267+00:00",
+      "RetrievedAtUtc": "2026-12-05T08:48:15.3123267+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -79,8 +79,8 @@
     "Roster": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-05T07:11:07.4101928+00:00",
-      "RetrievedAtUtc": "2026-12-05T07:11:07.4101928+00:00",
+      "CheckedAtUtc": "2026-12-05T08:48:15.9977693+00:00",
+      "RetrievedAtUtc": "2026-12-05T08:48:15.9977693+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -155,34 +155,8 @@
             "IsUndroppable": false
           },
           {
-            "Player": "Julian Champagnie",
-            "Position": "F",
-            "Status": null,
-            "EligiblePositions": [
-              "SF",
-              "PF",
-              "F",
-              "FC",
-              "Util"
-            ],
-            "TeamCode": "SAS",
-            "IsUndroppable": false
-          },
-          {
-            "Player": "Brook Lopez",
-            "Position": "C",
-            "Status": null,
-            "EligiblePositions": [
-              "C",
-              "FC",
-              "Util"
-            ],
-            "TeamCode": "LAC",
-            "IsUndroppable": false
-          },
-          {
             "Player": "Kyshawn George",
-            "Position": "FC",
+            "Position": "F",
             "Status": null,
             "EligiblePositions": [
               "SG",
@@ -194,6 +168,30 @@
               "Util"
             ],
             "TeamCode": "WAS",
+            "IsUndroppable": false
+          },
+          {
+            "Player": "Mitchell Robinson",
+            "Position": "C",
+            "Status": null,
+            "EligiblePositions": [
+              "C",
+              "FC",
+              "Util"
+            ],
+            "TeamCode": "BOS",
+            "IsUndroppable": false
+          },
+          {
+            "Player": "Brook Lopez",
+            "Position": "FC",
+            "Status": null,
+            "EligiblePositions": [
+              "C",
+              "FC",
+              "Util"
+            ],
+            "TeamCode": "LAC",
             "IsUndroppable": false
           },
           {
@@ -272,8 +270,8 @@
     "Matchup": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-05T07:11:07.9581549+00:00",
-      "RetrievedAtUtc": "2026-12-05T07:11:07.9581549+00:00",
+      "CheckedAtUtc": "2026-12-05T08:48:16.5932590+00:00",
+      "RetrievedAtUtc": "2026-12-05T08:48:16.5932590+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -421,7 +419,7 @@
     "Transactions": {
       "Status": "error",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-05T07:11:08.4232915+00:00",
+      "CheckedAtUtc": "2026-12-05T08:48:17.1585391+00:00",
       "RetrievedAtUtc": null,
       "SourceUpdatedAtUtc": null,
       "ErrorType": "TeamDataReadError",
@@ -430,8 +428,8 @@
     "Budget": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-05T07:11:08.7005396+00:00",
-      "RetrievedAtUtc": "2026-12-05T07:11:08.7005396+00:00",
+      "CheckedAtUtc": "2026-12-05T08:48:17.5810877+00:00",
+      "RetrievedAtUtc": "2026-12-05T08:48:17.5810877+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -445,8 +443,8 @@
     "Market": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-05T07:11:10.4405036+00:00",
-      "RetrievedAtUtc": "2026-12-05T07:11:10.4405036+00:00",
+      "CheckedAtUtc": "2026-12-05T08:48:19.8137936+00:00",
+      "RetrievedAtUtc": "2026-12-05T08:48:19.8137936+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -508,6 +506,14 @@
             "Availability": "free_agent",
             "PercentOwned": 41,
             "WaiverDate": null
+          },
+          {
+            "Player": "Julian Champagnie",
+            "Position": "SF,PF",
+            "TeamCode": "SAS",
+            "Availability": "waivers",
+            "PercentOwned": 37,
+            "WaiverDate": "2026-12-07"
           },
           {
             "Player": "Aaron Wiggins",
@@ -686,17 +692,17 @@
             "WaiverDate": null
           },
           {
-            "Player": "Anfernee Simons",
-            "Position": "PG,SG",
-            "TeamCode": "PHI",
+            "Player": "Kevin Huerter",
+            "Position": "SG,SF",
+            "TeamCode": "DET",
             "Availability": "free_agent",
             "PercentOwned": 11,
             "WaiverDate": null
           },
           {
-            "Player": "Kevin Huerter",
-            "Position": "SG,SF",
-            "TeamCode": "DET",
+            "Player": "Anfernee Simons",
+            "Position": "PG,SG",
+            "TeamCode": "PHI",
             "Availability": "free_agent",
             "PercentOwned": 10,
             "WaiverDate": null
@@ -705,14 +711,6 @@
             "Player": "Kingston Flemings",
             "Position": "PG",
             "TeamCode": "ATL",
-            "Availability": "free_agent",
-            "PercentOwned": 10,
-            "WaiverDate": null
-          },
-          {
-            "Player": "Mitchell Robinson",
-            "Position": "C",
-            "TeamCode": "BOS",
             "Availability": "free_agent",
             "PercentOwned": 10,
             "WaiverDate": null
@@ -830,14 +828,6 @@
             "WaiverDate": null
           },
           {
-            "Player": "Morez Johnson Jr.",
-            "Position": "PF",
-            "TeamCode": "DAL",
-            "Availability": "free_agent",
-            "PercentOwned": 6,
-            "WaiverDate": null
-          },
-          {
             "Player": "Noah Clowney",
             "Position": "PF,C",
             "TeamCode": "BKN",
@@ -868,6 +858,14 @@
             "Availability": "waivers",
             "PercentOwned": 5,
             "WaiverDate": "2026-12-05"
+          },
+          {
+            "Player": "Morez Johnson Jr.",
+            "Position": "PF",
+            "TeamCode": "DAL",
+            "Availability": "free_agent",
+            "PercentOwned": 5,
+            "WaiverDate": null
           },
           {
             "Player": "Nikola Vučević",
@@ -1259,8 +1257,8 @@
     "Schedule": {
       "Status": "partial",
       "Source": "NBA official schedule",
-      "CheckedAtUtc": "2026-12-05T07:11:21.111Z",
-      "RetrievedAtUtc": "2026-12-05T07:11:21.111Z",
+      "CheckedAtUtc": "2026-12-05T08:48:33.888Z",
+      "RetrievedAtUtc": "2026-12-05T08:48:33.888Z",
       "SourceUpdatedAtUtc": null,
       "ErrorType": "ScheduleCoverageIncomplete",
       "Data": {
