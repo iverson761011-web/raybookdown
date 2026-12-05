@@ -4,8 +4,8 @@
   "Platform": "yahoo",
   "Season": 2026,
   "Status": "ok",
-  "GeneratedAtUtc": "2026-12-04T23:23:14.625Z",
-  "RetrievedAtUtc": "2026-12-04T23:23:09.4483519+00:00",
+  "GeneratedAtUtc": "2026-12-05T04:58:27.168Z",
+  "RetrievedAtUtc": "2026-12-05T04:58:20.2504103+00:00",
   "SourceUpdatedAtUtc": null,
   "CurrentWeek": 7,
   "TeamCount": 14,
@@ -19,8 +19,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:59.9719780+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:59.9719780+00:00",
+        "CheckedAtUtc": "2026-12-05T04:58:10.0734408+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:58:10.0734408+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -40,8 +40,21 @@
               "IsUndroppable": false
             },
             {
-              "Player": "Ryan Conwell",
+              "Player": "Bones Hyland",
               "Position": "SG",
+              "Status": null,
+              "EligiblePositions": [
+                "PG",
+                "SG",
+                "G",
+                "Util"
+              ],
+              "TeamCode": "MIN",
+              "IsUndroppable": false
+            },
+            {
+              "Player": "Ryan Conwell",
+              "Position": "G",
               "Status": null,
               "EligiblePositions": [
                 "SG",
@@ -49,18 +62,6 @@
                 "Util"
               ],
               "TeamCode": "MIA",
-              "IsUndroppable": false
-            },
-            {
-              "Player": "Payton Pritchard",
-              "Position": "G",
-              "Status": null,
-              "EligiblePositions": [
-                "PG",
-                "G",
-                "Util"
-              ],
-              "TeamCode": "BOS",
               "IsUndroppable": false
             },
             {
@@ -159,16 +160,15 @@
               "IsUndroppable": false
             },
             {
-              "Player": "Bones Hyland",
+              "Player": "Payton Pritchard",
               "Position": "BN",
               "Status": null,
               "EligiblePositions": [
                 "PG",
-                "SG",
                 "G",
                 "Util"
               ],
-              "TeamCode": "MIN",
+              "TeamCode": "BOS",
               "IsUndroppable": false
             },
             {
@@ -223,8 +223,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -234,111 +234,111 @@
           "Status": "in_progress",
           "Opponent": "北川瞳鈴眼",
           "OwnScore": {
-            "Wins": 6,
-            "Losses": 7,
+            "Wins": 5,
+            "Losses": 8,
             "Ties": 0
           },
           "OpponentScore": {
-            "Wins": 7,
-            "Losses": 6,
+            "Wins": 8,
+            "Losses": 5,
             "Ties": 0
           },
-          "OwnGamesRemaining": 29,
-          "OpponentGamesRemaining": 29,
+          "OwnGamesRemaining": 28,
+          "OpponentGamesRemaining": 27,
           "Categories": [
             {
               "Name": "Minutes Played",
               "Label": "MIN",
-              "OwnValue": "657",
-              "OpponentValue": "672",
+              "OwnValue": "692",
+              "OpponentValue": "746",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Field Goals Made / Field Goals Attempted",
               "Label": "FGM/A",
-              "OwnValue": "112/259",
-              "OpponentValue": "125/293",
+              "OwnValue": "118/275",
+              "OpponentValue": "137/328",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Field Goal Percentage",
               "Label": "FG%",
-              "OwnValue": ".432",
-              "OpponentValue": ".427",
+              "OwnValue": ".429",
+              "OpponentValue": ".418",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Free Throws Made / Free Throws Attempted",
               "Label": "FTM/A",
-              "OwnValue": "54/76",
-              "OpponentValue": "81/98",
+              "OwnValue": "55/78",
+              "OpponentValue": "94/113",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Free Throw Percentage",
               "Label": "FT%",
-              "OwnValue": ".711",
-              "OpponentValue": ".827",
+              "OwnValue": ".705",
+              "OpponentValue": ".832",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "3-point Shots Made",
               "Label": "3PTM",
-              "OwnValue": "51",
-              "OpponentValue": "42",
+              "OwnValue": "53",
+              "OpponentValue": "44",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Points Scored",
               "Label": "PTS",
-              "OwnValue": "329",
-              "OpponentValue": "373",
+              "OwnValue": "344",
+              "OpponentValue": "412",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Offensive Rebounds",
               "Label": "OREB",
-              "OwnValue": "21",
-              "OpponentValue": "22",
+              "OwnValue": "23",
+              "OpponentValue": "24",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Defensive Rebounds",
               "Label": "DREB",
-              "OwnValue": "80",
-              "OpponentValue": "88",
+              "OwnValue": "84",
+              "OpponentValue": "97",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Assists",
               "Label": "AST",
-              "OwnValue": "118",
-              "OpponentValue": "68",
+              "OwnValue": "124",
+              "OpponentValue": "81",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Steals",
               "Label": "ST",
-              "OwnValue": "28",
-              "OpponentValue": "26",
-              "Result": "win",
+              "OwnValue": "29",
+              "OpponentValue": "32",
+              "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Blocked Shots",
               "Label": "BLK",
               "OwnValue": "8",
-              "OpponentValue": "13",
+              "OpponentValue": "15",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -346,15 +346,15 @@
               "Name": "Turnovers",
               "Label": "TO",
               "OwnValue": "44",
-              "OpponentValue": "38",
+              "OpponentValue": "42",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Assist/Turnover Ratio",
               "Label": "A/T",
-              "OwnValue": "2.68",
-              "OpponentValue": "1.79",
+              "OwnValue": "2.818",
+              "OpponentValue": "1.929",
               "Result": "win",
               "DisplayOnly": false
             },
@@ -372,8 +372,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -387,25 +387,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo PPPPPPPPP Baskets 陣容",
-          "RetrievedAtUtc": "2026-12-04T23:22:59.9719780+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:10.0734408+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo PPPPPPPPP Baskets 當週比分",
-          "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo PPPPPPPPP Baskets 取得額度",
-          "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-12-04T23:22:55.0307378+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:03.2099899+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -414,20 +414,20 @@
         "3PTM：本週累計在已取得的14隊中並列第2；較高較佳。",
         "A/T：本週累計在已取得的14隊中並列第1；較高較佳。",
         "AST：本週累計在已取得的14隊中並列第1；較高較佳。",
-        "DD：本週累計在已取得的14隊中並列第3；較高較佳。",
-        "ST：本週累計在已取得的14隊中並列第3；較高較佳。"
+        "DD：本週累計在已取得的14隊中並列第4；較高較佳。",
+        "ST：本週累計在已取得的14隊中並列第4；較高較佳。"
       ],
       "Weaknesses": [
         "BLK：本週累計在已取得的14隊中並列第14，可列補強觀察。",
         "DREB：本週累計在已取得的14隊中並列第11，可列補強觀察。",
         "FG%：本週累計在已取得的14隊中並列第11，可列補強觀察。",
-        "FT%：本週累計在已取得的14隊中並列第11，可列補強觀察。",
+        "FT%：本週累計在已取得的14隊中並列第13，可列補強觀察。",
         "OREB：本週累計在已取得的14隊中並列第13，可列補強觀察。"
       ],
       "Categories": [
         {
           "Label": "3PTM",
-          "OwnValue": 51,
+          "OwnValue": 53,
           "Rank": 2,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -436,7 +436,7 @@
         },
         {
           "Label": "A/T",
-          "OwnValue": 2.68,
+          "OwnValue": 2.818,
           "Rank": 1,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -445,7 +445,7 @@
         },
         {
           "Label": "AST",
-          "OwnValue": 118,
+          "OwnValue": 124,
           "Rank": 1,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -464,7 +464,7 @@
         {
           "Label": "DD",
           "OwnValue": 4,
-          "Rank": 3,
+          "Rank": 4,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -472,7 +472,7 @@
         },
         {
           "Label": "DREB",
-          "OwnValue": 80,
+          "OwnValue": 84,
           "Rank": 11,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
@@ -481,7 +481,7 @@
         },
         {
           "Label": "FG%",
-          "OwnValue": 0.432,
+          "OwnValue": 0.429,
           "Rank": 11,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
@@ -490,8 +490,8 @@
         },
         {
           "Label": "FT%",
-          "OwnValue": 0.711,
-          "Rank": 11,
+          "OwnValue": 0.705,
+          "Rank": 13,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "higher",
@@ -499,8 +499,8 @@
         },
         {
           "Label": "MIN",
-          "OwnValue": 657,
-          "Rank": 6,
+          "OwnValue": 692,
+          "Rank": 7,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -508,7 +508,7 @@
         },
         {
           "Label": "OREB",
-          "OwnValue": 21,
+          "OwnValue": 23,
           "Rank": 13,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
@@ -517,8 +517,8 @@
         },
         {
           "Label": "PTS",
-          "OwnValue": 329,
-          "Rank": 5,
+          "OwnValue": 344,
+          "Rank": 8,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -526,8 +526,8 @@
         },
         {
           "Label": "ST",
-          "OwnValue": 28,
-          "Rank": 3,
+          "OwnValue": 29,
+          "Rank": 4,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -755,21 +755,21 @@
         "Sources": [
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Roster",
-            "RetrievedAtUtc": "2026-12-04T23:22:59.971Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:10.073Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Market",
-            "RetrievedAtUtc": "2026-12-04T23:22:55.030Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:03.209Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次NBA官方傷勢候選現況核對",
-            "RetrievedAtUtc": "2026-12-04T23:22:39.556Z",
-            "SourceUpdatedAtUtc": "2026-12-04T23:15:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_15PM.pdf"
+            "RetrievedAtUtc": "2026-12-05T04:57:42.495Z",
+            "SourceUpdatedAtUtc": "2026-12-05T04:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_11_45PM.pdf"
           },
           {
             "Name": "Flaim / Yahoo Roster",
@@ -832,8 +832,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:23:00.7855734+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:23:00.7855734+00:00",
+        "CheckedAtUtc": "2026-12-05T04:58:11.1898239+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:58:11.1898239+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -1035,8 +1035,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -1046,55 +1046,55 @@
           "Status": "in_progress",
           "Opponent": "Project BAO",
           "OwnScore": {
-            "Wins": 7,
-            "Losses": 5,
-            "Ties": 1
+            "Wins": 5,
+            "Losses": 6,
+            "Ties": 2
           },
           "OpponentScore": {
-            "Wins": 5,
-            "Losses": 7,
-            "Ties": 1
+            "Wins": 6,
+            "Losses": 5,
+            "Ties": 2
           },
-          "OwnGamesRemaining": 28,
-          "OpponentGamesRemaining": 27,
+          "OwnGamesRemaining": 26,
+          "OpponentGamesRemaining": 24,
           "Categories": [
             {
               "Name": "Minutes Played",
               "Label": "MIN",
-              "OwnValue": "618",
-              "OpponentValue": "565",
+              "OwnValue": "655",
+              "OpponentValue": "654",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Field Goals Made / Field Goals Attempted",
               "Label": "FGM/A",
-              "OwnValue": "109/259",
-              "OpponentValue": "114/245",
+              "OwnValue": "113/266",
+              "OpponentValue": "133/280",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Field Goal Percentage",
               "Label": "FG%",
-              "OwnValue": ".421",
-              "OpponentValue": ".465",
+              "OwnValue": ".425",
+              "OpponentValue": ".475",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Free Throws Made / Free Throws Attempted",
               "Label": "FTM/A",
-              "OwnValue": "53/66",
-              "OpponentValue": "59/80",
+              "OwnValue": "57/70",
+              "OpponentValue": "72/100",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Free Throw Percentage",
               "Label": "FT%",
-              "OwnValue": ".803",
-              "OpponentValue": ".738",
+              "OwnValue": ".814",
+              "OpponentValue": ".720",
               "Result": "win",
               "DisplayOnly": false
             },
@@ -1102,31 +1102,31 @@
               "Name": "3-point Shots Made",
               "Label": "3PTM",
               "OwnValue": "36",
-              "OpponentValue": "32",
-              "Result": "win",
+              "OpponentValue": "36",
+              "Result": "tie",
               "DisplayOnly": false
             },
             {
               "Name": "Points Scored",
               "Label": "PTS",
-              "OwnValue": "307",
-              "OpponentValue": "319",
+              "OwnValue": "319",
+              "OpponentValue": "374",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Offensive Rebounds",
               "Label": "OREB",
-              "OwnValue": "25",
-              "OpponentValue": "31",
+              "OwnValue": "28",
+              "OpponentValue": "38",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Defensive Rebounds",
               "Label": "DREB",
-              "OwnValue": "72",
-              "OpponentValue": "85",
+              "OwnValue": "78",
+              "OpponentValue": "101",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -1134,23 +1134,23 @@
               "Name": "Assists",
               "Label": "AST",
               "OwnValue": "88",
-              "OpponentValue": "83",
-              "Result": "win",
+              "OpponentValue": "98",
+              "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Steals",
               "Label": "ST",
               "OwnValue": "22",
-              "OpponentValue": "13",
+              "OpponentValue": "17",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Blocked Shots",
               "Label": "BLK",
-              "OwnValue": "10",
-              "OpponentValue": "16",
+              "OwnValue": "12",
+              "OpponentValue": "18",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -1158,15 +1158,15 @@
               "Name": "Turnovers",
               "Label": "TO",
               "OwnValue": "33",
-              "OpponentValue": "50",
+              "OpponentValue": "56",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Assist/Turnover Ratio",
               "Label": "A/T",
-              "OwnValue": "2.67",
-              "OpponentValue": "1.66",
+              "OwnValue": "2.667",
+              "OpponentValue": "1.750",
               "Result": "win",
               "DisplayOnly": false
             },
@@ -1184,8 +1184,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -1199,44 +1199,43 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo BenKidd's Brilliant Team 陣容",
-          "RetrievedAtUtc": "2026-12-04T23:23:00.7855734+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:11.1898239+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo BenKidd's Brilliant Team 當週比分",
-          "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo BenKidd's Brilliant Team 取得額度",
-          "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-12-04T23:22:55.0307378+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:03.2099899+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
       ],
       "Strengths": [
         "A/T：本週累計在已取得的14隊中並列第2；較高較佳。",
-        "AST：本週累計在已取得的14隊中並列第4；較高較佳。",
         "TO：本週累計在已取得的14隊中並列第3；較低較佳。"
       ],
       "Weaknesses": [
-        "BLK：本週累計在已取得的14隊中並列第11，可列補強觀察。",
         "DREB：本週累計在已取得的14隊中並列第13，可列補強觀察。",
-        "FG%：本週累計在已取得的14隊中並列第13，可列補強觀察。"
+        "FG%：本週累計在已取得的14隊中並列第12，可列補強觀察。",
+        "PTS：本週累計在已取得的14隊中並列第12，可列補強觀察。"
       ],
       "Categories": [
         {
           "Label": "3PTM",
           "OwnValue": 36,
-          "Rank": 6,
+          "Rank": 8,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -1244,7 +1243,7 @@
         },
         {
           "Label": "A/T",
-          "OwnValue": 2.67,
+          "OwnValue": 2.667,
           "Rank": 2,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -1254,18 +1253,18 @@
         {
           "Label": "AST",
           "OwnValue": 88,
-          "Rank": 4,
+          "Rank": 6,
           "ComparedTeamCount": 14,
-          "Assessment": "strength",
+          "Assessment": "balanced",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "BLK",
-          "OwnValue": 10,
-          "Rank": 11,
+          "OwnValue": 12,
+          "Rank": 10,
           "ComparedTeamCount": 14,
-          "Assessment": "weakness",
+          "Assessment": "balanced",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
@@ -1280,7 +1279,7 @@
         },
         {
           "Label": "DREB",
-          "OwnValue": 72,
+          "OwnValue": 78,
           "Rank": 13,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
@@ -1289,8 +1288,8 @@
         },
         {
           "Label": "FG%",
-          "OwnValue": 0.421,
-          "Rank": 13,
+          "OwnValue": 0.425,
+          "Rank": 12,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "higher",
@@ -1298,7 +1297,7 @@
         },
         {
           "Label": "FT%",
-          "OwnValue": 0.803,
+          "OwnValue": 0.814,
           "Rank": 6,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
@@ -1307,7 +1306,7 @@
         },
         {
           "Label": "MIN",
-          "OwnValue": 618,
+          "OwnValue": 655,
           "Rank": 10,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
@@ -1316,8 +1315,8 @@
         },
         {
           "Label": "OREB",
-          "OwnValue": 25,
-          "Rank": 9,
+          "OwnValue": 28,
+          "Rank": 8,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -1325,10 +1324,10 @@
         },
         {
           "Label": "PTS",
-          "OwnValue": 307,
-          "Rank": 10,
+          "OwnValue": 319,
+          "Rank": 12,
           "ComparedTeamCount": 14,
-          "Assessment": "balanced",
+          "Assessment": "weakness",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
@@ -1586,21 +1585,21 @@
         "Sources": [
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Roster",
-            "RetrievedAtUtc": "2026-12-04T23:23:00.785Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:11.189Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Market",
-            "RetrievedAtUtc": "2026-12-04T23:22:55.030Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:03.209Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次NBA官方傷勢候選現況核對",
-            "RetrievedAtUtc": "2026-12-04T23:22:39.556Z",
-            "SourceUpdatedAtUtc": "2026-12-04T23:15:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_15PM.pdf"
+            "RetrievedAtUtc": "2026-12-05T04:57:42.495Z",
+            "SourceUpdatedAtUtc": "2026-12-05T04:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_11_45PM.pdf"
           },
           {
             "Name": "Flaim / Yahoo Roster",
@@ -1663,8 +1662,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:23:01.4796228+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:23:01.4796228+00:00",
+        "CheckedAtUtc": "2026-12-05T04:58:11.9783572+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:58:11.9783572+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -1865,8 +1864,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -1876,39 +1875,39 @@
           "Status": "in_progress",
           "Opponent": "RayBookDown",
           "OwnScore": {
-            "Wins": 8,
-            "Losses": 5,
+            "Wins": 7,
+            "Losses": 6,
             "Ties": 0
           },
           "OpponentScore": {
-            "Wins": 5,
-            "Losses": 8,
+            "Wins": 6,
+            "Losses": 7,
             "Ties": 0
           },
-          "OwnGamesRemaining": 29,
-          "OpponentGamesRemaining": 32,
+          "OwnGamesRemaining": 28,
+          "OpponentGamesRemaining": 31,
           "Categories": [
             {
               "Name": "Minutes Played",
               "Label": "MIN",
-              "OwnValue": "696",
-              "OpponentValue": "655",
+              "OwnValue": "722",
+              "OpponentValue": "675",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Field Goals Made / Field Goals Attempted",
               "Label": "FGM/A",
-              "OwnValue": "117/218",
-              "OpponentValue": "138/262",
+              "OwnValue": "120/227",
+              "OpponentValue": "140/267",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Field Goal Percentage",
               "Label": "FG%",
-              "OwnValue": ".537",
-              "OpponentValue": ".527",
+              "OwnValue": ".529",
+              "OpponentValue": ".524",
               "Result": "win",
               "DisplayOnly": false
             },
@@ -1931,16 +1930,16 @@
             {
               "Name": "3-point Shots Made",
               "Label": "3PTM",
-              "OwnValue": "27",
-              "OpponentValue": "41",
+              "OwnValue": "28",
+              "OpponentValue": "43",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Points Scored",
               "Label": "PTS",
-              "OwnValue": "315",
-              "OpponentValue": "377",
+              "OwnValue": "322",
+              "OpponentValue": "383",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -1955,24 +1954,24 @@
             {
               "Name": "Defensive Rebounds",
               "Label": "DREB",
-              "OwnValue": "99",
-              "OpponentValue": "87",
+              "OwnValue": "100",
+              "OpponentValue": "89",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Assists",
               "Label": "AST",
-              "OwnValue": "71",
-              "OpponentValue": "81",
+              "OwnValue": "73",
+              "OpponentValue": "83",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Steals",
               "Label": "ST",
-              "OwnValue": "30",
-              "OpponentValue": "17",
+              "OwnValue": "31",
+              "OpponentValue": "20",
               "Result": "win",
               "DisplayOnly": false
             },
@@ -1980,23 +1979,23 @@
               "Name": "Blocked Shots",
               "Label": "BLK",
               "OwnValue": "16",
-              "OpponentValue": "15",
-              "Result": "win",
+              "OpponentValue": "18",
+              "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Turnovers",
               "Label": "TO",
               "OwnValue": "45",
-              "OpponentValue": "35",
+              "OpponentValue": "36",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Assist/Turnover Ratio",
               "Label": "A/T",
-              "OwnValue": "1.58",
-              "OpponentValue": "2.31",
+              "OwnValue": "1.622",
+              "OpponentValue": "2.306",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -2014,8 +2013,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -2029,46 +2028,46 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo Derek's Boss Team 陣容",
-          "RetrievedAtUtc": "2026-12-04T23:23:01.4796228+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:11.9783572+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Derek's Boss Team 當週比分",
-          "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Derek's Boss Team 取得額度",
-          "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-12-04T23:22:55.0307378+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:03.2099899+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
       ],
       "Strengths": [
-        "BLK：本週累計在已取得的14隊中並列第3；較高較佳。",
-        "DD：本週累計在已取得的14隊中並列第1；較高較佳。",
-        "DREB：本週累計在已取得的14隊中並列第2；較高較佳。",
+        "DD：本週累計在已取得的14隊中並列第2；較高較佳。",
+        "DREB：本週累計在已取得的14隊中並列第4；較高較佳。",
         "FG%：本週累計在已取得的14隊中並列第3；較高較佳。",
-        "MIN：本週累計在已取得的14隊中並列第2；較高較佳。",
-        "ST：本週累計在已取得的14隊中並列第1；較高較佳。"
+        "MIN：本週累計在已取得的14隊中並列第4；較高較佳。",
+        "ST：本週累計在已取得的14隊中並列第2；較高較佳。"
       ],
       "Weaknesses": [
-        "3PTM：本週累計在已取得的14隊中並列第12，可列補強觀察。",
-        "A/T：本週累計在已取得的14隊中並列第13，可列補強觀察。"
+        "3PTM：本週累計在已取得的14隊中並列第13，可列補強觀察。",
+        "A/T：本週累計在已取得的14隊中並列第13，可列補強觀察。",
+        "AST：本週累計在已取得的14隊中並列第13，可列補強觀察。"
       ],
       "Categories": [
         {
           "Label": "3PTM",
-          "OwnValue": 27,
-          "Rank": 12,
+          "OwnValue": 28,
+          "Rank": 13,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "higher",
@@ -2076,7 +2075,7 @@
         },
         {
           "Label": "A/T",
-          "OwnValue": 1.58,
+          "OwnValue": 1.622,
           "Rank": 13,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
@@ -2085,34 +2084,25 @@
         },
         {
           "Label": "AST",
-          "OwnValue": 71,
-          "Rank": 9,
+          "OwnValue": 73,
+          "Rank": 13,
           "ComparedTeamCount": 14,
-          "Assessment": "balanced",
+          "Assessment": "weakness",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "BLK",
           "OwnValue": 16,
-          "Rank": 3,
+          "Rank": 5,
           "ComparedTeamCount": 14,
-          "Assessment": "strength",
+          "Assessment": "balanced",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "DD",
           "OwnValue": 5,
-          "Rank": 1,
-          "ComparedTeamCount": 14,
-          "Assessment": "strength",
-          "Direction": "higher",
-          "CompleteLeagueCoverage": true
-        },
-        {
-          "Label": "DREB",
-          "OwnValue": 99,
           "Rank": 2,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -2120,8 +2110,17 @@
           "CompleteLeagueCoverage": true
         },
         {
+          "Label": "DREB",
+          "OwnValue": 100,
+          "Rank": 4,
+          "ComparedTeamCount": 14,
+          "Assessment": "strength",
+          "Direction": "higher",
+          "CompleteLeagueCoverage": true
+        },
+        {
           "Label": "FG%",
-          "OwnValue": 0.537,
+          "OwnValue": 0.529,
           "Rank": 3,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -2139,8 +2138,8 @@
         },
         {
           "Label": "MIN",
-          "OwnValue": 696,
-          "Rank": 2,
+          "OwnValue": 722,
+          "Rank": 4,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -2149,7 +2148,7 @@
         {
           "Label": "OREB",
           "OwnValue": 33,
-          "Rank": 5,
+          "Rank": 6,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -2157,8 +2156,8 @@
         },
         {
           "Label": "PTS",
-          "OwnValue": 315,
-          "Rank": 9,
+          "OwnValue": 322,
+          "Rank": 10,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -2166,8 +2165,8 @@
         },
         {
           "Label": "ST",
-          "OwnValue": 30,
-          "Rank": 1,
+          "OwnValue": 31,
+          "Rank": 2,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -2388,21 +2387,21 @@
         "Sources": [
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Roster",
-            "RetrievedAtUtc": "2026-12-04T23:23:01.479Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:11.978Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Market",
-            "RetrievedAtUtc": "2026-12-04T23:22:55.030Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:03.209Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次NBA官方傷勢候選現況核對",
-            "RetrievedAtUtc": "2026-12-04T23:22:39.556Z",
-            "SourceUpdatedAtUtc": "2026-12-04T23:15:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_15PM.pdf"
+            "RetrievedAtUtc": "2026-12-05T04:57:42.495Z",
+            "SourceUpdatedAtUtc": "2026-12-05T04:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_11_45PM.pdf"
           },
           {
             "Name": "Flaim / Yahoo Roster",
@@ -2465,8 +2464,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:23:02.1715672+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:23:02.1715672+00:00",
+        "CheckedAtUtc": "2026-12-05T04:58:12.8067632+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:58:12.8067632+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -2632,8 +2631,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -2643,78 +2642,78 @@
           "Status": "in_progress",
           "Opponent": "元川楓",
           "OwnScore": {
-            "Wins": 8,
-            "Losses": 5,
-            "Ties": 0
+            "Wins": 6,
+            "Losses": 6,
+            "Ties": 1
           },
           "OpponentScore": {
-            "Wins": 5,
-            "Losses": 8,
-            "Ties": 0
+            "Wins": 6,
+            "Losses": 6,
+            "Ties": 1
           },
-          "OwnGamesRemaining": 28,
-          "OpponentGamesRemaining": 31,
+          "OwnGamesRemaining": 25,
+          "OpponentGamesRemaining": 30,
           "Categories": [
             {
               "Name": "Minutes Played",
               "Label": "MIN",
-              "OwnValue": "610",
-              "OpponentValue": "599",
+              "OwnValue": "693",
+              "OpponentValue": "634",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Field Goals Made / Field Goals Attempted",
               "Label": "FGM/A",
-              "OwnValue": "142/304",
-              "OpponentValue": "105/255",
+              "OwnValue": "161/335",
+              "OpponentValue": "117/275",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Field Goal Percentage",
               "Label": "FG%",
-              "OwnValue": ".467",
-              "OpponentValue": ".412",
+              "OwnValue": ".481",
+              "OpponentValue": ".425",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Free Throws Made / Free Throws Attempted",
               "Label": "FTM/A",
-              "OwnValue": "64/76",
-              "OpponentValue": "46/55",
+              "OwnValue": "66/78",
+              "OpponentValue": "54/63",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Free Throw Percentage",
               "Label": "FT%",
-              "OwnValue": ".842",
-              "OpponentValue": ".836",
-              "Result": "win",
+              "OwnValue": ".846",
+              "OpponentValue": ".857",
+              "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "3-point Shots Made",
               "Label": "3PTM",
-              "OwnValue": "37",
-              "OpponentValue": "29",
+              "OwnValue": "41",
+              "OpponentValue": "31",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Points Scored",
               "Label": "PTS",
-              "OwnValue": "385",
-              "OpponentValue": "285",
+              "OwnValue": "429",
+              "OpponentValue": "319",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Offensive Rebounds",
               "Label": "OREB",
-              "OwnValue": "23",
+              "OwnValue": "26",
               "OpponentValue": "27",
               "Result": "loss",
               "DisplayOnly": false
@@ -2722,17 +2721,17 @@
             {
               "Name": "Defensive Rebounds",
               "Label": "DREB",
-              "OwnValue": "100",
-              "OpponentValue": "78",
+              "OwnValue": "111",
+              "OpponentValue": "83",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Assists",
               "Label": "AST",
-              "OwnValue": "71",
-              "OpponentValue": "69",
-              "Result": "win",
+              "OwnValue": "76",
+              "OpponentValue": "76",
+              "Result": "tie",
               "DisplayOnly": false
             },
             {
@@ -2746,7 +2745,7 @@
             {
               "Name": "Blocked Shots",
               "Label": "BLK",
-              "OwnValue": "9",
+              "OwnValue": "10",
               "OpponentValue": "12",
               "Result": "loss",
               "DisplayOnly": false
@@ -2754,16 +2753,16 @@
             {
               "Name": "Turnovers",
               "Label": "TO",
-              "OwnValue": "34",
-              "OpponentValue": "28",
+              "OwnValue": "37",
+              "OpponentValue": "31",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Assist/Turnover Ratio",
               "Label": "A/T",
-              "OwnValue": "2.09",
-              "OpponentValue": "2.46",
+              "OwnValue": "2.054",
+              "OpponentValue": "2.452",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -2781,8 +2780,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -2796,46 +2795,43 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo HanK's Agreeable Team 陣容",
-          "RetrievedAtUtc": "2026-12-04T23:23:02.1715672+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:12.8067632+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo HanK's Agreeable Team 當週比分",
-          "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo HanK's Agreeable Team 取得額度",
-          "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-12-04T23:22:55.0307378+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:03.2099899+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
       ],
       "Strengths": [
-        "DD：本週累計在已取得的14隊中並列第3；較高較佳。",
+        "DD：本週累計在已取得的14隊中並列第4；較高較佳。",
         "DREB：本週累計在已取得的14隊中並列第1；較高較佳。",
-        "FT%：本週累計在已取得的14隊中並列第2；較高較佳。",
-        "PTS：本週累計在已取得的14隊中並列第2；較高較佳。",
-        "TO：本週累計在已取得的14隊中並列第4；較低較佳。"
+        "FT%：本週累計在已取得的14隊中並列第3；較高較佳。",
+        "PTS：本週累計在已取得的14隊中並列第1；較高較佳。"
       ],
       "Weaknesses": [
         "BLK：本週累計在已取得的14隊中並列第12，可列補強觀察。",
-        "MIN：本週累計在已取得的14隊中並列第11，可列補強觀察。",
-        "OREB：本週累計在已取得的14隊中並列第11，可列補強觀察。",
-        "ST：本週累計在已取得的14隊中並列第12，可列補強觀察。"
+        "ST：本週累計在已取得的14隊中並列第13，可列補強觀察。"
       ],
       "Categories": [
         {
           "Label": "3PTM",
-          "OwnValue": 37,
+          "OwnValue": 41,
           "Rank": 5,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
@@ -2844,7 +2840,7 @@
         },
         {
           "Label": "A/T",
-          "OwnValue": 2.09,
+          "OwnValue": 2.054,
           "Rank": 7,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
@@ -2853,8 +2849,8 @@
         },
         {
           "Label": "AST",
-          "OwnValue": 71,
-          "Rank": 9,
+          "OwnValue": 76,
+          "Rank": 10,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -2862,7 +2858,7 @@
         },
         {
           "Label": "BLK",
-          "OwnValue": 9,
+          "OwnValue": 10,
           "Rank": 12,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
@@ -2872,7 +2868,7 @@
         {
           "Label": "DD",
           "OwnValue": 4,
-          "Rank": 3,
+          "Rank": 4,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -2880,7 +2876,7 @@
         },
         {
           "Label": "DREB",
-          "OwnValue": 100,
+          "OwnValue": 111,
           "Rank": 1,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -2889,8 +2885,8 @@
         },
         {
           "Label": "FG%",
-          "OwnValue": 0.467,
-          "Rank": 6,
+          "OwnValue": 0.481,
+          "Rank": 5,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -2898,8 +2894,8 @@
         },
         {
           "Label": "FT%",
-          "OwnValue": 0.842,
-          "Rank": 2,
+          "OwnValue": 0.846,
+          "Rank": 3,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -2907,26 +2903,26 @@
         },
         {
           "Label": "MIN",
-          "OwnValue": 610,
-          "Rank": 11,
+          "OwnValue": 693,
+          "Rank": 6,
           "ComparedTeamCount": 14,
-          "Assessment": "weakness",
+          "Assessment": "balanced",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "OREB",
-          "OwnValue": 23,
-          "Rank": 11,
+          "OwnValue": 26,
+          "Rank": 10,
           "ComparedTeamCount": 14,
-          "Assessment": "weakness",
+          "Assessment": "balanced",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "PTS",
-          "OwnValue": 385,
-          "Rank": 2,
+          "OwnValue": 429,
+          "Rank": 1,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -2935,7 +2931,7 @@
         {
           "Label": "ST",
           "OwnValue": 17,
-          "Rank": 12,
+          "Rank": 13,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "higher",
@@ -2943,10 +2939,10 @@
         },
         {
           "Label": "TO",
-          "OwnValue": 34,
-          "Rank": 4,
+          "OwnValue": 37,
+          "Rank": 5,
           "ComparedTeamCount": 14,
-          "Assessment": "strength",
+          "Assessment": "balanced",
           "Direction": "lower",
           "CompleteLeagueCoverage": true
         }
@@ -3117,21 +3113,21 @@
         "Sources": [
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Roster",
-            "RetrievedAtUtc": "2026-12-04T23:23:02.171Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:12.806Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Market",
-            "RetrievedAtUtc": "2026-12-04T23:22:55.030Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:03.209Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次NBA官方傷勢候選現況核對",
-            "RetrievedAtUtc": "2026-12-04T23:22:39.556Z",
-            "SourceUpdatedAtUtc": "2026-12-04T23:15:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_15PM.pdf"
+            "RetrievedAtUtc": "2026-12-05T04:57:42.495Z",
+            "SourceUpdatedAtUtc": "2026-12-05T04:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_11_45PM.pdf"
           },
           {
             "Name": "Flaim / Yahoo Roster",
@@ -3194,8 +3190,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:23:02.8931628+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:23:02.8931628+00:00",
+        "CheckedAtUtc": "2026-12-05T04:58:13.5887512+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:58:13.5887512+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -3270,14 +3266,15 @@
             {
               "Player": "Luguentz Dort",
               "Position": "F",
-              "Status": null,
+              "Status": "O",
               "EligiblePositions": [
                 "SG",
                 "G",
                 "SF",
                 "F",
                 "FC",
-                "Util"
+                "Util",
+                "IL"
               ],
               "TeamCode": "ATL",
               "IsUndroppable": false
@@ -3402,8 +3399,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -3422,30 +3419,30 @@
             "Losses": 6,
             "Ties": 0
           },
-          "OwnGamesRemaining": 30,
-          "OpponentGamesRemaining": 25,
+          "OwnGamesRemaining": 28,
+          "OpponentGamesRemaining": 24,
           "Categories": [
             {
               "Name": "Minutes Played",
               "Label": "MIN",
-              "OwnValue": "633",
-              "OpponentValue": "683",
+              "OwnValue": "637",
+              "OpponentValue": "709",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Field Goals Made / Field Goals Attempted",
               "Label": "FGM/A",
-              "OwnValue": "103/237",
-              "OpponentValue": "138/284",
+              "OwnValue": "104/238",
+              "OpponentValue": "144/301",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Field Goal Percentage",
               "Label": "FG%",
-              "OwnValue": ".435",
-              "OpponentValue": ".486",
+              "OwnValue": ".437",
+              "OpponentValue": ".478",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -3453,7 +3450,7 @@
               "Name": "Free Throws Made / Free Throws Attempted",
               "Label": "FTM/A",
               "OwnValue": "53/68",
-              "OpponentValue": "61/71",
+              "OpponentValue": "63/73",
               "Result": null,
               "DisplayOnly": true
             },
@@ -3461,23 +3458,23 @@
               "Name": "Free Throw Percentage",
               "Label": "FT%",
               "OwnValue": ".779",
-              "OpponentValue": ".859",
+              "OpponentValue": ".863",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "3-point Shots Made",
               "Label": "3PTM",
-              "OwnValue": "29",
-              "OpponentValue": "52",
+              "OwnValue": "30",
+              "OpponentValue": "54",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Points Scored",
               "Label": "PTS",
-              "OwnValue": "288",
-              "OpponentValue": "389",
+              "OwnValue": "291",
+              "OpponentValue": "405",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -3493,7 +3490,7 @@
               "Name": "Defensive Rebounds",
               "Label": "DREB",
               "OwnValue": "96",
-              "OpponentValue": "89",
+              "OpponentValue": "93",
               "Result": "win",
               "DisplayOnly": false
             },
@@ -3501,7 +3498,7 @@
               "Name": "Assists",
               "Label": "AST",
               "OwnValue": "90",
-              "OpponentValue": "104",
+              "OpponentValue": "111",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -3532,8 +3529,8 @@
             {
               "Name": "Assist/Turnover Ratio",
               "Label": "A/T",
-              "OwnValue": "1.76",
-              "OpponentValue": "1.89",
+              "OwnValue": "1.765",
+              "OpponentValue": "2.018",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -3551,8 +3548,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -3566,54 +3563,52 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo Jie 陣容",
-          "RetrievedAtUtc": "2026-12-04T23:23:02.8931628+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:13.5887512+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Jie 當週比分",
-          "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Jie 取得額度",
-          "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-12-04T23:22:55.0307378+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:03.2099899+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
       ],
       "Strengths": [
-        "AST：本週累計在已取得的14隊中並列第3；較高較佳。",
-        "DD：本週累計在已取得的14隊中並列第3；較高較佳。",
-        "DREB：本週累計在已取得的14隊中並列第3；較高較佳。",
-        "OREB：本週累計在已取得的14隊中並列第4；較高較佳。",
-        "ST：本週累計在已取得的14隊中並列第4；較高較佳。"
+        "DD：本週累計在已取得的14隊中並列第4；較高較佳。"
       ],
       "Weaknesses": [
+        "3PTM：本週累計在已取得的14隊中並列第12，可列補強觀察。",
         "A/T：本週累計在已取得的14隊中並列第11，可列補強觀察。",
-        "PTS：本週累計在已取得的14隊中並列第13，可列補強觀察。",
-        "TO：本週累計在已取得的14隊中並列第13，可列補強觀察。"
+        "MIN：本週累計在已取得的14隊中並列第12，可列補強觀察。",
+        "PTS：本週累計在已取得的14隊中並列第14，可列補強觀察。",
+        "TO：本週累計在已取得的14隊中並列第12，可列補強觀察。"
       ],
       "Categories": [
         {
           "Label": "3PTM",
-          "OwnValue": 29,
-          "Rank": 10,
+          "OwnValue": 30,
+          "Rank": 12,
           "ComparedTeamCount": 14,
-          "Assessment": "balanced",
+          "Assessment": "weakness",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "A/T",
-          "OwnValue": 1.76,
+          "OwnValue": 1.765,
           "Rank": 11,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
@@ -3623,16 +3618,16 @@
         {
           "Label": "AST",
           "OwnValue": 90,
-          "Rank": 3,
+          "Rank": 5,
           "ComparedTeamCount": 14,
-          "Assessment": "strength",
+          "Assessment": "balanced",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "BLK",
           "OwnValue": 15,
-          "Rank": 5,
+          "Rank": 6,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -3641,7 +3636,7 @@
         {
           "Label": "DD",
           "OwnValue": 4,
-          "Rank": 3,
+          "Rank": 4,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -3650,15 +3645,15 @@
         {
           "Label": "DREB",
           "OwnValue": 96,
-          "Rank": 3,
+          "Rank": 7,
           "ComparedTeamCount": 14,
-          "Assessment": "strength",
+          "Assessment": "balanced",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "FG%",
-          "OwnValue": 0.435,
+          "OwnValue": 0.437,
           "Rank": 10,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
@@ -3676,26 +3671,26 @@
         },
         {
           "Label": "MIN",
-          "OwnValue": 633,
-          "Rank": 8,
+          "OwnValue": 637,
+          "Rank": 12,
           "ComparedTeamCount": 14,
-          "Assessment": "balanced",
+          "Assessment": "weakness",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "OREB",
           "OwnValue": 35,
-          "Rank": 4,
+          "Rank": 5,
           "ComparedTeamCount": 14,
-          "Assessment": "strength",
+          "Assessment": "balanced",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "PTS",
-          "OwnValue": 288,
-          "Rank": 13,
+          "OwnValue": 291,
+          "Rank": 14,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "higher",
@@ -3704,16 +3699,16 @@
         {
           "Label": "ST",
           "OwnValue": 27,
-          "Rank": 4,
+          "Rank": 5,
           "ComparedTeamCount": 14,
-          "Assessment": "strength",
+          "Assessment": "balanced",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "TO",
           "OwnValue": 51,
-          "Rank": 13,
+          "Rank": 12,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "lower",
@@ -3927,21 +3922,21 @@
         "Sources": [
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Roster",
-            "RetrievedAtUtc": "2026-12-04T23:23:02.893Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:13.588Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Market",
-            "RetrievedAtUtc": "2026-12-04T23:22:55.030Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:03.209Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次NBA官方傷勢候選現況核對",
-            "RetrievedAtUtc": "2026-12-04T23:22:39.556Z",
-            "SourceUpdatedAtUtc": "2026-12-04T23:15:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_15PM.pdf"
+            "RetrievedAtUtc": "2026-12-05T04:57:42.495Z",
+            "SourceUpdatedAtUtc": "2026-12-05T04:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_11_45PM.pdf"
           },
           {
             "Name": "Flaim / Yahoo Roster",
@@ -4004,12 +3999,12 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:23:03.5821011+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:23:03.5821011+00:00",
+        "CheckedAtUtc": "2026-12-05T04:58:14.3880510+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:58:14.3880510+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
-          "PlayerCount": 12,
+          "PlayerCount": 13,
           "Players": [
             {
               "Player": "De'Aaron Fox",
@@ -4170,6 +4165,20 @@
               ],
               "TeamCode": "OKC",
               "IsUndroppable": true
+            },
+            {
+              "Player": "Tobias Harris",
+              "Position": "IL",
+              "Status": "O",
+              "EligiblePositions": [
+                "PF",
+                "F",
+                "FC",
+                "Util",
+                "IL"
+              ],
+              "TeamCode": "SAS",
+              "IsUndroppable": false
             }
           ]
         }
@@ -4177,8 +4186,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -4188,46 +4197,46 @@
           "Status": "in_progress",
           "Opponent": "SLAM DUNK",
           "OwnScore": {
-            "Wins": 6,
-            "Losses": 7,
+            "Wins": 9,
+            "Losses": 4,
             "Ties": 0
           },
           "OpponentScore": {
-            "Wins": 7,
-            "Losses": 6,
+            "Wins": 4,
+            "Losses": 9,
             "Ties": 0
           },
-          "OwnGamesRemaining": 20,
-          "OpponentGamesRemaining": 1,
+          "OwnGamesRemaining": 17,
+          "OpponentGamesRemaining": 3,
           "Categories": [
             {
               "Name": "Minutes Played",
               "Label": "MIN",
-              "OwnValue": "681",
-              "OpponentValue": "715",
-              "Result": "loss",
+              "OwnValue": "768",
+              "OpponentValue": "753",
+              "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Field Goals Made / Field Goals Attempted",
               "Label": "FGM/A",
-              "OwnValue": "117/253",
-              "OpponentValue": "110/242",
+              "OwnValue": "134/284",
+              "OpponentValue": "118/252",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Field Goal Percentage",
               "Label": "FG%",
-              "OwnValue": ".462",
-              "OpponentValue": ".455",
+              "OwnValue": ".472",
+              "OpponentValue": ".468",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Free Throws Made / Free Throws Attempted",
               "Label": "FTM/A",
-              "OwnValue": "45/64",
+              "OwnValue": "54/74",
               "OpponentValue": "62/79",
               "Result": null,
               "DisplayOnly": true
@@ -4235,7 +4244,7 @@
             {
               "Name": "Free Throw Percentage",
               "Label": "FT%",
-              "OwnValue": ".703",
+              "OwnValue": ".730",
               "OpponentValue": ".785",
               "Result": "loss",
               "DisplayOnly": false
@@ -4243,41 +4252,41 @@
             {
               "Name": "3-point Shots Made",
               "Label": "3PTM",
-              "OwnValue": "27",
-              "OpponentValue": "36",
+              "OwnValue": "31",
+              "OpponentValue": "37",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Points Scored",
               "Label": "PTS",
-              "OwnValue": "306",
-              "OpponentValue": "318",
-              "Result": "loss",
+              "OwnValue": "353",
+              "OpponentValue": "335",
+              "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Offensive Rebounds",
               "Label": "OREB",
-              "OwnValue": "30",
-              "OpponentValue": "42",
+              "OwnValue": "33",
+              "OpponentValue": "44",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Defensive Rebounds",
               "Label": "DREB",
-              "OwnValue": "94",
-              "OpponentValue": "92",
+              "OwnValue": "107",
+              "OpponentValue": "100",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Assists",
               "Label": "AST",
-              "OwnValue": "76",
-              "OpponentValue": "83",
-              "Result": "loss",
+              "OwnValue": "91",
+              "OpponentValue": "86",
+              "Result": "win",
               "DisplayOnly": false
             },
             {
@@ -4291,7 +4300,7 @@
             {
               "Name": "Blocked Shots",
               "Label": "BLK",
-              "OwnValue": "20",
+              "OwnValue": "23",
               "OpponentValue": "9",
               "Result": "win",
               "DisplayOnly": false
@@ -4299,24 +4308,24 @@
             {
               "Name": "Turnovers",
               "Label": "TO",
-              "OwnValue": "36",
-              "OpponentValue": "45",
+              "OwnValue": "40",
+              "OpponentValue": "48",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Assist/Turnover Ratio",
               "Label": "A/T",
-              "OwnValue": "2.11",
-              "OpponentValue": "1.84",
+              "OwnValue": "2.275",
+              "OpponentValue": "1.792",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Double-Doubles",
               "Label": "DD",
-              "OwnValue": "5",
-              "OpponentValue": "4",
+              "OwnValue": "6",
+              "OpponentValue": "5",
               "Result": "win",
               "DisplayOnly": false
             }
@@ -4326,8 +4335,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -4341,53 +4350,52 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo 新店皮霸 陣容",
-          "RetrievedAtUtc": "2026-12-04T23:23:03.5821011+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:14.3880510+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 新店皮霸 當週比分",
-          "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 新店皮霸 取得額度",
-          "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-12-04T23:22:55.0307378+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:03.2099899+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
       ],
       "Strengths": [
+        "AST：本週累計在已取得的14隊中並列第4；較高較佳。",
         "BLK：本週累計在已取得的14隊中並列第1；較高較佳。",
         "DD：本週累計在已取得的14隊中並列第1；較高較佳。",
-        "DREB：本週累計在已取得的14隊中並列第4；較高較佳。",
-        "MIN：本週累計在已取得的14隊中並列第4；較高較佳。"
+        "DREB：本週累計在已取得的14隊中並列第2；較高較佳。",
+        "MIN：本週累計在已取得的14隊中並列第1；較高較佳。"
       ],
       "Weaknesses": [
-        "3PTM：本週累計在已取得的14隊中並列第12，可列補強觀察。",
-        "FT%：本週累計在已取得的14隊中並列第13，可列補強觀察。",
-        "PTS：本週累計在已取得的14隊中並列第11，可列補強觀察。"
+        "FT%：本週累計在已取得的14隊中並列第11，可列補強觀察。"
       ],
       "Categories": [
         {
           "Label": "3PTM",
-          "OwnValue": 27,
-          "Rank": 12,
+          "OwnValue": 31,
+          "Rank": 10,
           "ComparedTeamCount": 14,
-          "Assessment": "weakness",
+          "Assessment": "balanced",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "A/T",
-          "OwnValue": 2.11,
+          "OwnValue": 2.275,
           "Rank": 6,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
@@ -4396,16 +4404,16 @@
         },
         {
           "Label": "AST",
-          "OwnValue": 76,
-          "Rank": 8,
+          "OwnValue": 91,
+          "Rank": 4,
           "ComparedTeamCount": 14,
-          "Assessment": "balanced",
+          "Assessment": "strength",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "BLK",
-          "OwnValue": 20,
+          "OwnValue": 23,
           "Rank": 1,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -4414,7 +4422,7 @@
         },
         {
           "Label": "DD",
-          "OwnValue": 5,
+          "OwnValue": 6,
           "Rank": 1,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -4423,8 +4431,8 @@
         },
         {
           "Label": "DREB",
-          "OwnValue": 94,
-          "Rank": 4,
+          "OwnValue": 107,
+          "Rank": 2,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -4432,7 +4440,7 @@
         },
         {
           "Label": "FG%",
-          "OwnValue": 0.462,
+          "OwnValue": 0.472,
           "Rank": 8,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
@@ -4441,8 +4449,8 @@
         },
         {
           "Label": "FT%",
-          "OwnValue": 0.703,
-          "Rank": 13,
+          "OwnValue": 0.73,
+          "Rank": 11,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "higher",
@@ -4450,8 +4458,8 @@
         },
         {
           "Label": "MIN",
-          "OwnValue": 681,
-          "Rank": 4,
+          "OwnValue": 768,
+          "Rank": 1,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -4459,8 +4467,8 @@
         },
         {
           "Label": "OREB",
-          "OwnValue": 30,
-          "Rank": 7,
+          "OwnValue": 33,
+          "Rank": 6,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -4468,10 +4476,10 @@
         },
         {
           "Label": "PTS",
-          "OwnValue": 306,
-          "Rank": 11,
+          "OwnValue": 353,
+          "Rank": 7,
           "ComparedTeamCount": 14,
-          "Assessment": "weakness",
+          "Assessment": "balanced",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
@@ -4486,7 +4494,7 @@
         },
         {
           "Label": "TO",
-          "OwnValue": 36,
+          "OwnValue": 40,
           "Rank": 6,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
@@ -4675,21 +4683,21 @@
         "Sources": [
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Roster",
-            "RetrievedAtUtc": "2026-12-04T23:23:03.582Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:14.388Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Market",
-            "RetrievedAtUtc": "2026-12-04T23:22:55.030Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:03.209Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次NBA官方傷勢候選現況核對",
-            "RetrievedAtUtc": "2026-12-04T23:22:39.556Z",
-            "SourceUpdatedAtUtc": "2026-12-04T23:15:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_15PM.pdf"
+            "RetrievedAtUtc": "2026-12-05T04:57:42.495Z",
+            "SourceUpdatedAtUtc": "2026-12-05T04:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_11_45PM.pdf"
           },
           {
             "Name": "Flaim / Yahoo Roster",
@@ -4752,8 +4760,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:23:04.4763800+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:23:04.4763800+00:00",
+        "CheckedAtUtc": "2026-12-05T04:58:15.0318436+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:58:15.0318436+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -4941,8 +4949,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -4952,71 +4960,71 @@
           "Status": "in_progress",
           "Opponent": "Gemini TEAM",
           "OwnScore": {
-            "Wins": 9,
-            "Losses": 4,
+            "Wins": 8,
+            "Losses": 5,
             "Ties": 0
           },
           "OpponentScore": {
-            "Wins": 4,
-            "Losses": 9,
+            "Wins": 5,
+            "Losses": 8,
             "Ties": 0
           },
-          "OwnGamesRemaining": 30,
-          "OpponentGamesRemaining": 31,
+          "OwnGamesRemaining": 28,
+          "OpponentGamesRemaining": 27,
           "Categories": [
             {
               "Name": "Minutes Played",
               "Label": "MIN",
-              "OwnValue": "559",
-              "OpponentValue": "633",
+              "OwnValue": "607",
+              "OpponentValue": "668",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Field Goals Made / Field Goals Attempted",
               "Label": "FGM/A",
-              "OwnValue": "111/196",
-              "OpponentValue": "121/214",
+              "OwnValue": "121/214",
+              "OpponentValue": "133/234",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Field Goal Percentage",
               "Label": "FG%",
-              "OwnValue": ".566",
-              "OpponentValue": ".565",
-              "Result": "win",
+              "OwnValue": ".565",
+              "OpponentValue": ".568",
+              "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Free Throws Made / Free Throws Attempted",
               "Label": "FTM/A",
-              "OwnValue": "47/65",
-              "OpponentValue": "50/71",
+              "OwnValue": "50/68",
+              "OpponentValue": "60/82",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Free Throw Percentage",
               "Label": "FT%",
-              "OwnValue": ".723",
-              "OpponentValue": ".704",
+              "OwnValue": ".735",
+              "OpponentValue": ".732",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "3-point Shots Made",
               "Label": "3PTM",
-              "OwnValue": "23",
-              "OpponentValue": "36",
+              "OwnValue": "28",
+              "OpponentValue": "38",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Points Scored",
               "Label": "PTS",
-              "OwnValue": "292",
-              "OpponentValue": "328",
+              "OwnValue": "320",
+              "OpponentValue": "364",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -5031,23 +5039,23 @@
             {
               "Name": "Defensive Rebounds",
               "Label": "DREB",
-              "OwnValue": "89",
-              "OpponentValue": "69",
+              "OwnValue": "93",
+              "OpponentValue": "77",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Assists",
               "Label": "AST",
-              "OwnValue": "70",
-              "OpponentValue": "43",
+              "OwnValue": "74",
+              "OpponentValue": "44",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Steals",
               "Label": "ST",
-              "OwnValue": "18",
+              "OwnValue": "20",
               "OpponentValue": "23",
               "Result": "loss",
               "DisplayOnly": false
@@ -5056,23 +5064,23 @@
               "Name": "Blocked Shots",
               "Label": "BLK",
               "OwnValue": "18",
-              "OpponentValue": "13",
+              "OpponentValue": "14",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Turnovers",
               "Label": "TO",
-              "OwnValue": "30",
-              "OpponentValue": "40",
+              "OwnValue": "31",
+              "OpponentValue": "42",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Assist/Turnover Ratio",
               "Label": "A/T",
-              "OwnValue": "2.33",
-              "OpponentValue": "1.08",
+              "OwnValue": "2.387",
+              "OpponentValue": "1.048",
               "Result": "win",
               "DisplayOnly": false
             },
@@ -5090,8 +5098,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -5105,25 +5113,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo Mamba 陣容",
-          "RetrievedAtUtc": "2026-12-04T23:23:04.4763800+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:15.0318436+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Mamba 當週比分",
-          "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Mamba 取得額度",
-          "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-12-04T23:22:55.0307378+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:03.2099899+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -5131,23 +5139,23 @@
       "Strengths": [
         "A/T：本週累計在已取得的14隊中並列第4；較高較佳。",
         "BLK：本週累計在已取得的14隊中並列第2；較高較佳。",
-        "DD：本週累計在已取得的14隊中並列第3；較高較佳。",
-        "FG%：本週累計在已取得的14隊中並列第1；較高較佳。",
+        "DD：本週累計在已取得的14隊中並列第4；較高較佳。",
+        "FG%：本週累計在已取得的14隊中並列第2；較高較佳。",
         "OREB：本週累計在已取得的14隊中並列第2；較高較佳。",
-        "TO：本週累計在已取得的14隊中並列第2；較低較佳。"
+        "TO：本週累計在已取得的14隊中並列第1；較低較佳。"
       ],
       "Weaknesses": [
-        "3PTM：本週累計在已取得的14隊中並列第14，可列補強觀察。",
-        "AST：本週累計在已取得的14隊中並列第11，可列補強觀察。",
+        "3PTM：本週累計在已取得的14隊中並列第13，可列補強觀察。",
+        "AST：本週累計在已取得的14隊中並列第12，可列補強觀察。",
         "MIN：本週累計在已取得的14隊中並列第14，可列補強觀察。",
-        "PTS：本週累計在已取得的14隊中並列第12，可列補強觀察。",
+        "PTS：本週累計在已取得的14隊中並列第11，可列補強觀察。",
         "ST：本週累計在已取得的14隊中並列第11，可列補強觀察。"
       ],
       "Categories": [
         {
           "Label": "3PTM",
-          "OwnValue": 23,
-          "Rank": 14,
+          "OwnValue": 28,
+          "Rank": 13,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "higher",
@@ -5155,7 +5163,7 @@
         },
         {
           "Label": "A/T",
-          "OwnValue": 2.33,
+          "OwnValue": 2.387,
           "Rank": 4,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -5164,8 +5172,8 @@
         },
         {
           "Label": "AST",
-          "OwnValue": 70,
-          "Rank": 11,
+          "OwnValue": 74,
+          "Rank": 12,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "higher",
@@ -5183,7 +5191,7 @@
         {
           "Label": "DD",
           "OwnValue": 4,
-          "Rank": 3,
+          "Rank": 4,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -5191,8 +5199,8 @@
         },
         {
           "Label": "DREB",
-          "OwnValue": 89,
-          "Rank": 6,
+          "OwnValue": 93,
+          "Rank": 8,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -5200,8 +5208,8 @@
         },
         {
           "Label": "FG%",
-          "OwnValue": 0.566,
-          "Rank": 1,
+          "OwnValue": 0.565,
+          "Rank": 2,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -5209,8 +5217,8 @@
         },
         {
           "Label": "FT%",
-          "OwnValue": 0.723,
-          "Rank": 10,
+          "OwnValue": 0.735,
+          "Rank": 9,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -5218,7 +5226,7 @@
         },
         {
           "Label": "MIN",
-          "OwnValue": 559,
+          "OwnValue": 607,
           "Rank": 14,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
@@ -5236,8 +5244,8 @@
         },
         {
           "Label": "PTS",
-          "OwnValue": 292,
-          "Rank": 12,
+          "OwnValue": 320,
+          "Rank": 11,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "higher",
@@ -5245,7 +5253,7 @@
         },
         {
           "Label": "ST",
-          "OwnValue": 18,
+          "OwnValue": 20,
           "Rank": 11,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
@@ -5254,8 +5262,8 @@
         },
         {
           "Label": "TO",
-          "OwnValue": 30,
-          "Rank": 2,
+          "OwnValue": 31,
+          "Rank": 1,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "lower",
@@ -5454,21 +5462,21 @@
         "Sources": [
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Roster",
-            "RetrievedAtUtc": "2026-12-04T23:23:04.476Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:15.031Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Market",
-            "RetrievedAtUtc": "2026-12-04T23:22:55.030Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:03.209Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次NBA官方傷勢候選現況核對",
-            "RetrievedAtUtc": "2026-12-04T23:22:39.556Z",
-            "SourceUpdatedAtUtc": "2026-12-04T23:15:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_15PM.pdf"
+            "RetrievedAtUtc": "2026-12-05T04:57:42.495Z",
+            "SourceUpdatedAtUtc": "2026-12-05T04:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_11_45PM.pdf"
           },
           {
             "Name": "Flaim / Yahoo Roster",
@@ -5531,8 +5539,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:23:05.6378136+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:23:05.6378136+00:00",
+        "CheckedAtUtc": "2026-12-05T04:58:16.0527884+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:58:16.0527884+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -5597,7 +5605,7 @@
             {
               "Player": "Jrue Holiday",
               "Position": "BN",
-              "Status": null,
+              "Status": "Q",
               "EligiblePositions": [
                 "PG",
                 "SG",
@@ -5724,8 +5732,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -5735,39 +5743,39 @@
           "Status": "in_progress",
           "Opponent": "新店皮霸",
           "OwnScore": {
-            "Wins": 7,
-            "Losses": 6,
+            "Wins": 4,
+            "Losses": 9,
             "Ties": 0
           },
           "OpponentScore": {
-            "Wins": 6,
-            "Losses": 7,
+            "Wins": 9,
+            "Losses": 4,
             "Ties": 0
           },
-          "OwnGamesRemaining": 1,
-          "OpponentGamesRemaining": 20,
+          "OwnGamesRemaining": 3,
+          "OpponentGamesRemaining": 17,
           "Categories": [
             {
               "Name": "Minutes Played",
               "Label": "MIN",
-              "OwnValue": "715",
-              "OpponentValue": "681",
-              "Result": "win",
+              "OwnValue": "753",
+              "OpponentValue": "768",
+              "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Field Goals Made / Field Goals Attempted",
               "Label": "FGM/A",
-              "OwnValue": "110/242",
-              "OpponentValue": "117/253",
+              "OwnValue": "118/252",
+              "OpponentValue": "134/284",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Field Goal Percentage",
               "Label": "FG%",
-              "OwnValue": ".455",
-              "OpponentValue": ".462",
+              "OwnValue": ".468",
+              "OpponentValue": ".472",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -5775,7 +5783,7 @@
               "Name": "Free Throws Made / Free Throws Attempted",
               "Label": "FTM/A",
               "OwnValue": "62/79",
-              "OpponentValue": "45/64",
+              "OpponentValue": "54/74",
               "Result": null,
               "DisplayOnly": true
             },
@@ -5783,48 +5791,48 @@
               "Name": "Free Throw Percentage",
               "Label": "FT%",
               "OwnValue": ".785",
-              "OpponentValue": ".703",
+              "OpponentValue": ".730",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "3-point Shots Made",
               "Label": "3PTM",
-              "OwnValue": "36",
-              "OpponentValue": "27",
+              "OwnValue": "37",
+              "OpponentValue": "31",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Points Scored",
               "Label": "PTS",
-              "OwnValue": "318",
-              "OpponentValue": "306",
-              "Result": "win",
+              "OwnValue": "335",
+              "OpponentValue": "353",
+              "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Offensive Rebounds",
               "Label": "OREB",
-              "OwnValue": "42",
-              "OpponentValue": "30",
+              "OwnValue": "44",
+              "OpponentValue": "33",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Defensive Rebounds",
               "Label": "DREB",
-              "OwnValue": "92",
-              "OpponentValue": "94",
+              "OwnValue": "100",
+              "OpponentValue": "107",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Assists",
               "Label": "AST",
-              "OwnValue": "83",
-              "OpponentValue": "76",
-              "Result": "win",
+              "OwnValue": "86",
+              "OpponentValue": "91",
+              "Result": "loss",
               "DisplayOnly": false
             },
             {
@@ -5839,31 +5847,31 @@
               "Name": "Blocked Shots",
               "Label": "BLK",
               "OwnValue": "9",
-              "OpponentValue": "20",
+              "OpponentValue": "23",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Turnovers",
               "Label": "TO",
-              "OwnValue": "45",
-              "OpponentValue": "36",
+              "OwnValue": "48",
+              "OpponentValue": "40",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Assist/Turnover Ratio",
               "Label": "A/T",
-              "OwnValue": "1.84",
-              "OpponentValue": "2.11",
+              "OwnValue": "1.792",
+              "OpponentValue": "2.275",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Double-Doubles",
               "Label": "DD",
-              "OwnValue": "4",
-              "OpponentValue": "5",
+              "OwnValue": "5",
+              "OpponentValue": "6",
               "Result": "loss",
               "DisplayOnly": false
             }
@@ -5873,8 +5881,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -5888,43 +5896,45 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo SLAM DUNK 陣容",
-          "RetrievedAtUtc": "2026-12-04T23:23:05.6378136+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:16.0527884+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo SLAM DUNK 當週比分",
-          "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo SLAM DUNK 取得額度",
-          "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-12-04T23:22:55.0307378+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:03.2099899+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
       ],
       "Strengths": [
-        "DD：本週累計在已取得的14隊中並列第3；較高較佳。",
-        "MIN：本週累計在已取得的14隊中並列第1；較高較佳。",
+        "DD：本週累計在已取得的14隊中並列第2；較高較佳。",
+        "DREB：本週累計在已取得的14隊中並列第4；較高較佳。",
+        "MIN：本週累計在已取得的14隊中並列第2；較高較佳。",
         "OREB：本週累計在已取得的14隊中並列第1；較高較佳。",
-        "ST：本週累計在已取得的14隊中並列第1；較高較佳。"
+        "ST：本週累計在已取得的14隊中並列第3；較高較佳。"
       ],
       "Weaknesses": [
-        "BLK：本週累計在已取得的14隊中並列第12，可列補強觀察。"
+        "BLK：本週累計在已取得的14隊中並列第13，可列補強觀察。",
+        "TO：本週累計在已取得的14隊中並列第11，可列補強觀察。"
       ],
       "Categories": [
         {
           "Label": "3PTM",
-          "OwnValue": 36,
-          "Rank": 6,
+          "OwnValue": 37,
+          "Rank": 7,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -5932,8 +5942,8 @@
         },
         {
           "Label": "A/T",
-          "OwnValue": 1.84,
-          "Rank": 9,
+          "OwnValue": 1.792,
+          "Rank": 10,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -5941,8 +5951,8 @@
         },
         {
           "Label": "AST",
-          "OwnValue": 83,
-          "Rank": 5,
+          "OwnValue": 86,
+          "Rank": 7,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -5951,7 +5961,7 @@
         {
           "Label": "BLK",
           "OwnValue": 9,
-          "Rank": 12,
+          "Rank": 13,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "higher",
@@ -5959,8 +5969,8 @@
         },
         {
           "Label": "DD",
-          "OwnValue": 4,
-          "Rank": 3,
+          "OwnValue": 5,
+          "Rank": 2,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -5968,16 +5978,16 @@
         },
         {
           "Label": "DREB",
-          "OwnValue": 92,
-          "Rank": 5,
+          "OwnValue": 100,
+          "Rank": 4,
           "ComparedTeamCount": 14,
-          "Assessment": "balanced",
+          "Assessment": "strength",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "FG%",
-          "OwnValue": 0.455,
+          "OwnValue": 0.468,
           "Rank": 9,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
@@ -5995,8 +6005,8 @@
         },
         {
           "Label": "MIN",
-          "OwnValue": 715,
-          "Rank": 1,
+          "OwnValue": 753,
+          "Rank": 2,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -6004,7 +6014,7 @@
         },
         {
           "Label": "OREB",
-          "OwnValue": 42,
+          "OwnValue": 44,
           "Rank": 1,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -6013,8 +6023,8 @@
         },
         {
           "Label": "PTS",
-          "OwnValue": 318,
-          "Rank": 8,
+          "OwnValue": 335,
+          "Rank": 9,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -6023,7 +6033,7 @@
         {
           "Label": "ST",
           "OwnValue": 30,
-          "Rank": 1,
+          "Rank": 3,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -6031,10 +6041,10 @@
         },
         {
           "Label": "TO",
-          "OwnValue": 45,
-          "Rank": 10,
+          "OwnValue": 48,
+          "Rank": 11,
           "ComparedTeamCount": 14,
-          "Assessment": "balanced",
+          "Assessment": "weakness",
           "Direction": "lower",
           "CompleteLeagueCoverage": true
         }
@@ -6229,21 +6239,21 @@
         "Sources": [
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Roster",
-            "RetrievedAtUtc": "2026-12-04T23:23:05.637Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:16.052Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Market",
-            "RetrievedAtUtc": "2026-12-04T23:22:55.030Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:03.209Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次NBA官方傷勢候選現況核對",
-            "RetrievedAtUtc": "2026-12-04T23:22:39.556Z",
-            "SourceUpdatedAtUtc": "2026-12-04T23:15:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_15PM.pdf"
+            "RetrievedAtUtc": "2026-12-05T04:57:42.495Z",
+            "SourceUpdatedAtUtc": "2026-12-05T04:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_11_45PM.pdf"
           },
           {
             "Name": "Flaim / Yahoo Roster",
@@ -6306,8 +6316,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:50.9100661+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:50.9100661+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:55.6461975+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:55.6461975+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -6499,8 +6509,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -6510,39 +6520,39 @@
           "Status": "in_progress",
           "Opponent": "Derek's Boss Team",
           "OwnScore": {
-            "Wins": 5,
-            "Losses": 8,
+            "Wins": 6,
+            "Losses": 7,
             "Ties": 0
           },
           "OpponentScore": {
-            "Wins": 8,
-            "Losses": 5,
+            "Wins": 7,
+            "Losses": 6,
             "Ties": 0
           },
-          "OwnGamesRemaining": 32,
-          "OpponentGamesRemaining": 29,
+          "OwnGamesRemaining": 31,
+          "OpponentGamesRemaining": 28,
           "Categories": [
             {
               "Name": "Minutes Played",
               "Label": "MIN",
-              "OwnValue": "655",
-              "OpponentValue": "696",
+              "OwnValue": "675",
+              "OpponentValue": "722",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Field Goals Made / Field Goals Attempted",
               "Label": "FGM/A",
-              "OwnValue": "138/262",
-              "OpponentValue": "117/218",
+              "OwnValue": "140/267",
+              "OpponentValue": "120/227",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Field Goal Percentage",
               "Label": "FG%",
-              "OwnValue": ".527",
-              "OpponentValue": ".537",
+              "OwnValue": ".524",
+              "OpponentValue": ".529",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -6565,16 +6575,16 @@
             {
               "Name": "3-point Shots Made",
               "Label": "3PTM",
-              "OwnValue": "41",
-              "OpponentValue": "27",
+              "OwnValue": "43",
+              "OpponentValue": "28",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Points Scored",
               "Label": "PTS",
-              "OwnValue": "377",
-              "OpponentValue": "315",
+              "OwnValue": "383",
+              "OpponentValue": "322",
               "Result": "win",
               "DisplayOnly": false
             },
@@ -6589,39 +6599,39 @@
             {
               "Name": "Defensive Rebounds",
               "Label": "DREB",
-              "OwnValue": "87",
-              "OpponentValue": "99",
+              "OwnValue": "89",
+              "OpponentValue": "100",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Assists",
               "Label": "AST",
-              "OwnValue": "81",
-              "OpponentValue": "71",
+              "OwnValue": "83",
+              "OpponentValue": "73",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Steals",
               "Label": "ST",
-              "OwnValue": "17",
-              "OpponentValue": "30",
+              "OwnValue": "20",
+              "OpponentValue": "31",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Blocked Shots",
               "Label": "BLK",
-              "OwnValue": "15",
+              "OwnValue": "18",
               "OpponentValue": "16",
-              "Result": "loss",
+              "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Turnovers",
               "Label": "TO",
-              "OwnValue": "35",
+              "OwnValue": "36",
               "OpponentValue": "45",
               "Result": "win",
               "DisplayOnly": false
@@ -6629,8 +6639,8 @@
             {
               "Name": "Assist/Turnover Ratio",
               "Label": "A/T",
-              "OwnValue": "2.31",
-              "OpponentValue": "1.58",
+              "OwnValue": "2.306",
+              "OpponentValue": "1.622",
               "Result": "win",
               "DisplayOnly": false
             },
@@ -6648,8 +6658,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -6663,42 +6673,45 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo RayBookDown 陣容",
-          "RetrievedAtUtc": "2026-12-04T23:22:50.9100661+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:55.6461975+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo RayBookDown 當週比分",
-          "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo RayBookDown 取得額度",
-          "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-12-04T23:22:55.0307378+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:03.2099899+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
       ],
       "Strengths": [
         "3PTM：本週累計在已取得的14隊中並列第4；較高較佳。",
+        "BLK：本週累計在已取得的14隊中並列第2；較高較佳。",
         "FG%：本週累計在已取得的14隊中並列第4；較高較佳。",
-        "PTS：本週累計在已取得的14隊中並列第3；較高較佳。"
+        "PTS：本週累計在已取得的14隊中並列第4；較高較佳。",
+        "TO：本週累計在已取得的14隊中並列第4；較低較佳。"
       ],
       "Weaknesses": [
         "FT%：本週累計在已取得的14隊中並列第14，可列補強觀察。",
-        "ST：本週累計在已取得的14隊中並列第12，可列補強觀察。"
+        "OREB：本週累計在已取得的14隊中並列第11，可列補強觀察。",
+        "ST：本週累計在已取得的14隊中並列第11，可列補強觀察。"
       ],
       "Categories": [
         {
           "Label": "3PTM",
-          "OwnValue": 41,
+          "OwnValue": 43,
           "Rank": 4,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -6707,7 +6720,7 @@
         },
         {
           "Label": "A/T",
-          "OwnValue": 2.31,
+          "OwnValue": 2.306,
           "Rank": 5,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
@@ -6716,8 +6729,8 @@
         },
         {
           "Label": "AST",
-          "OwnValue": 81,
-          "Rank": 7,
+          "OwnValue": 83,
+          "Rank": 8,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -6725,10 +6738,10 @@
         },
         {
           "Label": "BLK",
-          "OwnValue": 15,
-          "Rank": 5,
+          "OwnValue": 18,
+          "Rank": 2,
           "ComparedTeamCount": 14,
-          "Assessment": "balanced",
+          "Assessment": "strength",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
@@ -6743,8 +6756,8 @@
         },
         {
           "Label": "DREB",
-          "OwnValue": 87,
-          "Rank": 9,
+          "OwnValue": 89,
+          "Rank": 10,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -6752,7 +6765,7 @@
         },
         {
           "Label": "FG%",
-          "OwnValue": 0.527,
+          "OwnValue": 0.524,
           "Rank": 4,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -6770,8 +6783,8 @@
         },
         {
           "Label": "MIN",
-          "OwnValue": 655,
-          "Rank": 7,
+          "OwnValue": 675,
+          "Rank": 8,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -6780,16 +6793,16 @@
         {
           "Label": "OREB",
           "OwnValue": 25,
-          "Rank": 9,
+          "Rank": 11,
           "ComparedTeamCount": 14,
-          "Assessment": "balanced",
+          "Assessment": "weakness",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "PTS",
-          "OwnValue": 377,
-          "Rank": 3,
+          "OwnValue": 383,
+          "Rank": 4,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -6797,8 +6810,8 @@
         },
         {
           "Label": "ST",
-          "OwnValue": 17,
-          "Rank": 12,
+          "OwnValue": 20,
+          "Rank": 11,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "higher",
@@ -6806,10 +6819,10 @@
         },
         {
           "Label": "TO",
-          "OwnValue": 35,
-          "Rank": 5,
+          "OwnValue": 36,
+          "Rank": 4,
           "ComparedTeamCount": 14,
-          "Assessment": "balanced",
+          "Assessment": "strength",
           "Direction": "lower",
           "CompleteLeagueCoverage": true
         }
@@ -7006,21 +7019,21 @@
         "Sources": [
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Roster",
-            "RetrievedAtUtc": "2026-12-04T23:22:50.910Z",
+            "RetrievedAtUtc": "2026-12-05T04:57:55.646Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Market",
-            "RetrievedAtUtc": "2026-12-04T23:22:55.030Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:03.209Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次NBA官方傷勢候選現況核對",
-            "RetrievedAtUtc": "2026-12-04T23:22:39.556Z",
-            "SourceUpdatedAtUtc": "2026-12-04T23:15:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_15PM.pdf"
+            "RetrievedAtUtc": "2026-12-05T04:57:42.495Z",
+            "SourceUpdatedAtUtc": "2026-12-05T04:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_11_45PM.pdf"
           },
           {
             "Name": "Flaim / Yahoo Roster",
@@ -7083,8 +7096,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:23:06.5359200+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:23:06.5359200+00:00",
+        "CheckedAtUtc": "2026-12-05T04:58:16.9732069+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:58:16.9732069+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -7271,8 +7284,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -7282,102 +7295,102 @@
           "Status": "in_progress",
           "Opponent": "BenKidd's Brilliant Team",
           "OwnScore": {
-            "Wins": 5,
-            "Losses": 7,
-            "Ties": 1
+            "Wins": 6,
+            "Losses": 5,
+            "Ties": 2
           },
           "OpponentScore": {
-            "Wins": 7,
-            "Losses": 5,
-            "Ties": 1
+            "Wins": 5,
+            "Losses": 6,
+            "Ties": 2
           },
-          "OwnGamesRemaining": 27,
-          "OpponentGamesRemaining": 28,
+          "OwnGamesRemaining": 24,
+          "OpponentGamesRemaining": 26,
           "Categories": [
             {
               "Name": "Minutes Played",
               "Label": "MIN",
-              "OwnValue": "565",
-              "OpponentValue": "618",
+              "OwnValue": "654",
+              "OpponentValue": "655",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Field Goals Made / Field Goals Attempted",
               "Label": "FGM/A",
-              "OwnValue": "114/245",
-              "OpponentValue": "109/259",
+              "OwnValue": "133/280",
+              "OpponentValue": "113/266",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Field Goal Percentage",
               "Label": "FG%",
-              "OwnValue": ".465",
-              "OpponentValue": ".421",
+              "OwnValue": ".475",
+              "OpponentValue": ".425",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Free Throws Made / Free Throws Attempted",
               "Label": "FTM/A",
-              "OwnValue": "59/80",
-              "OpponentValue": "53/66",
+              "OwnValue": "72/100",
+              "OpponentValue": "57/70",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Free Throw Percentage",
               "Label": "FT%",
-              "OwnValue": ".738",
-              "OpponentValue": ".803",
+              "OwnValue": ".720",
+              "OpponentValue": ".814",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "3-point Shots Made",
               "Label": "3PTM",
-              "OwnValue": "32",
+              "OwnValue": "36",
               "OpponentValue": "36",
-              "Result": "loss",
+              "Result": "tie",
               "DisplayOnly": false
             },
             {
               "Name": "Points Scored",
               "Label": "PTS",
-              "OwnValue": "319",
-              "OpponentValue": "307",
+              "OwnValue": "374",
+              "OpponentValue": "319",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Offensive Rebounds",
               "Label": "OREB",
-              "OwnValue": "31",
-              "OpponentValue": "25",
+              "OwnValue": "38",
+              "OpponentValue": "28",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Defensive Rebounds",
               "Label": "DREB",
-              "OwnValue": "85",
-              "OpponentValue": "72",
+              "OwnValue": "101",
+              "OpponentValue": "78",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Assists",
               "Label": "AST",
-              "OwnValue": "83",
+              "OwnValue": "98",
               "OpponentValue": "88",
-              "Result": "loss",
+              "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Steals",
               "Label": "ST",
-              "OwnValue": "13",
+              "OwnValue": "17",
               "OpponentValue": "22",
               "Result": "loss",
               "DisplayOnly": false
@@ -7385,15 +7398,15 @@
             {
               "Name": "Blocked Shots",
               "Label": "BLK",
-              "OwnValue": "16",
-              "OpponentValue": "10",
+              "OwnValue": "18",
+              "OpponentValue": "12",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Turnovers",
               "Label": "TO",
-              "OwnValue": "50",
+              "OwnValue": "56",
               "OpponentValue": "33",
               "Result": "loss",
               "DisplayOnly": false
@@ -7401,8 +7414,8 @@
             {
               "Name": "Assist/Turnover Ratio",
               "Label": "A/T",
-              "OwnValue": "1.66",
-              "OpponentValue": "2.67",
+              "OwnValue": "1.750",
+              "OpponentValue": "2.667",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -7420,8 +7433,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -7435,43 +7448,47 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo Project BAO 陣容",
-          "RetrievedAtUtc": "2026-12-04T23:23:06.5359200+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:16.9732069+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Project BAO 當週比分",
-          "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Project BAO 取得額度",
-          "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-12-04T23:22:55.0307378+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:03.2099899+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
       ],
       "Strengths": [
-        "BLK：本週累計在已取得的14隊中並列第3；較高較佳。"
+        "AST：本週累計在已取得的14隊中並列第3；較高較佳。",
+        "BLK：本週累計在已取得的14隊中並列第2；較高較佳。",
+        "DREB：本週累計在已取得的14隊中並列第3；較高較佳。",
+        "OREB：本週累計在已取得的14隊中並列第3；較高較佳。"
       ],
       "Weaknesses": [
         "A/T：本週累計在已取得的14隊中並列第12，可列補強觀察。",
-        "MIN：本週累計在已取得的14隊中並列第13，可列補強觀察。",
-        "ST：本週累計在已取得的14隊中並列第14，可列補強觀察。",
-        "TO：本週累計在已取得的14隊中並列第12，可列補強觀察。"
+        "FT%：本週累計在已取得的14隊中並列第12，可列補強觀察。",
+        "MIN：本週累計在已取得的14隊中並列第11，可列補強觀察。",
+        "ST：本週累計在已取得的14隊中並列第13，可列補強觀察。",
+        "TO：本週累計在已取得的14隊中並列第14，可列補強觀察。"
       ],
       "Categories": [
         {
           "Label": "3PTM",
-          "OwnValue": 32,
-          "Rank": 9,
+          "OwnValue": 36,
+          "Rank": 8,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -7479,7 +7496,7 @@
         },
         {
           "Label": "A/T",
-          "OwnValue": 1.66,
+          "OwnValue": 1.75,
           "Rank": 12,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
@@ -7488,17 +7505,17 @@
         },
         {
           "Label": "AST",
-          "OwnValue": 83,
-          "Rank": 5,
+          "OwnValue": 98,
+          "Rank": 3,
           "ComparedTeamCount": 14,
-          "Assessment": "balanced",
+          "Assessment": "strength",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "BLK",
-          "OwnValue": 16,
-          "Rank": 3,
+          "OwnValue": 18,
+          "Rank": 2,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -7515,16 +7532,16 @@
         },
         {
           "Label": "DREB",
-          "OwnValue": 85,
-          "Rank": 10,
+          "OwnValue": 101,
+          "Rank": 3,
           "ComparedTeamCount": 14,
-          "Assessment": "balanced",
+          "Assessment": "strength",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "FG%",
-          "OwnValue": 0.465,
+          "OwnValue": 0.475,
           "Rank": 7,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
@@ -7533,17 +7550,17 @@
         },
         {
           "Label": "FT%",
-          "OwnValue": 0.738,
-          "Rank": 9,
+          "OwnValue": 0.72,
+          "Rank": 12,
           "ComparedTeamCount": 14,
-          "Assessment": "balanced",
+          "Assessment": "weakness",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "MIN",
-          "OwnValue": 565,
-          "Rank": 13,
+          "OwnValue": 654,
+          "Rank": 11,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "higher",
@@ -7551,17 +7568,17 @@
         },
         {
           "Label": "OREB",
-          "OwnValue": 31,
-          "Rank": 6,
+          "OwnValue": 38,
+          "Rank": 3,
           "ComparedTeamCount": 14,
-          "Assessment": "balanced",
+          "Assessment": "strength",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "PTS",
-          "OwnValue": 319,
-          "Rank": 7,
+          "OwnValue": 374,
+          "Rank": 5,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -7569,8 +7586,8 @@
         },
         {
           "Label": "ST",
-          "OwnValue": 13,
-          "Rank": 14,
+          "OwnValue": 17,
+          "Rank": 13,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "higher",
@@ -7578,8 +7595,8 @@
         },
         {
           "Label": "TO",
-          "OwnValue": 50,
-          "Rank": 12,
+          "OwnValue": 56,
+          "Rank": 14,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "lower",
@@ -7780,21 +7797,21 @@
         "Sources": [
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Roster",
-            "RetrievedAtUtc": "2026-12-04T23:23:06.535Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:16.973Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Market",
-            "RetrievedAtUtc": "2026-12-04T23:22:55.030Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:03.209Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次NBA官方傷勢候選現況核對",
-            "RetrievedAtUtc": "2026-12-04T23:22:39.556Z",
-            "SourceUpdatedAtUtc": "2026-12-04T23:15:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_15PM.pdf"
+            "RetrievedAtUtc": "2026-12-05T04:57:42.495Z",
+            "SourceUpdatedAtUtc": "2026-12-05T04:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_11_45PM.pdf"
           },
           {
             "Name": "Flaim / Yahoo Roster",
@@ -7857,8 +7874,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:23:07.2630180+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:23:07.2630180+00:00",
+        "CheckedAtUtc": "2026-12-05T04:58:17.9643739+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:58:17.9643739+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -7881,18 +7898,19 @@
               "IsUndroppable": false
             },
             {
-              "Player": "Pelle Larsson",
+              "Player": "Naji Marshall",
               "Position": "SG",
-              "Status": "Q",
+              "Status": null,
               "EligiblePositions": [
                 "SG",
                 "G",
                 "SF",
+                "PF",
                 "F",
                 "FC",
                 "Util"
               ],
-              "TeamCode": "MIA",
+              "TeamCode": "DAL",
               "IsUndroppable": false
             },
             {
@@ -8067,8 +8085,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -8078,71 +8096,71 @@
           "Status": "in_progress",
           "Opponent": "Mamba",
           "OwnScore": {
-            "Wins": 4,
-            "Losses": 9,
+            "Wins": 5,
+            "Losses": 8,
             "Ties": 0
           },
           "OpponentScore": {
-            "Wins": 9,
-            "Losses": 4,
+            "Wins": 8,
+            "Losses": 5,
             "Ties": 0
           },
-          "OwnGamesRemaining": 31,
-          "OpponentGamesRemaining": 30,
+          "OwnGamesRemaining": 27,
+          "OpponentGamesRemaining": 28,
           "Categories": [
             {
               "Name": "Minutes Played",
               "Label": "MIN",
-              "OwnValue": "633",
-              "OpponentValue": "559",
+              "OwnValue": "668",
+              "OpponentValue": "607",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Field Goals Made / Field Goals Attempted",
               "Label": "FGM/A",
-              "OwnValue": "121/214",
-              "OpponentValue": "111/196",
+              "OwnValue": "133/234",
+              "OpponentValue": "121/214",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Field Goal Percentage",
               "Label": "FG%",
-              "OwnValue": ".565",
-              "OpponentValue": ".566",
-              "Result": "loss",
+              "OwnValue": ".568",
+              "OpponentValue": ".565",
+              "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Free Throws Made / Free Throws Attempted",
               "Label": "FTM/A",
-              "OwnValue": "50/71",
-              "OpponentValue": "47/65",
+              "OwnValue": "60/82",
+              "OpponentValue": "50/68",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Free Throw Percentage",
               "Label": "FT%",
-              "OwnValue": ".704",
-              "OpponentValue": ".723",
+              "OwnValue": ".732",
+              "OpponentValue": ".735",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "3-point Shots Made",
               "Label": "3PTM",
-              "OwnValue": "36",
-              "OpponentValue": "23",
+              "OwnValue": "38",
+              "OpponentValue": "28",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Points Scored",
               "Label": "PTS",
-              "OwnValue": "328",
-              "OpponentValue": "292",
+              "OwnValue": "364",
+              "OpponentValue": "320",
               "Result": "win",
               "DisplayOnly": false
             },
@@ -8157,16 +8175,16 @@
             {
               "Name": "Defensive Rebounds",
               "Label": "DREB",
-              "OwnValue": "69",
-              "OpponentValue": "89",
+              "OwnValue": "77",
+              "OpponentValue": "93",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Assists",
               "Label": "AST",
-              "OwnValue": "43",
-              "OpponentValue": "70",
+              "OwnValue": "44",
+              "OpponentValue": "74",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -8174,14 +8192,14 @@
               "Name": "Steals",
               "Label": "ST",
               "OwnValue": "23",
-              "OpponentValue": "18",
+              "OpponentValue": "20",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Blocked Shots",
               "Label": "BLK",
-              "OwnValue": "13",
+              "OwnValue": "14",
               "OpponentValue": "18",
               "Result": "loss",
               "DisplayOnly": false
@@ -8189,16 +8207,16 @@
             {
               "Name": "Turnovers",
               "Label": "TO",
-              "OwnValue": "40",
-              "OpponentValue": "30",
+              "OwnValue": "42",
+              "OpponentValue": "31",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Assist/Turnover Ratio",
               "Label": "A/T",
-              "OwnValue": "1.08",
-              "OpponentValue": "2.33",
+              "OwnValue": "1.048",
+              "OpponentValue": "2.387",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -8216,8 +8234,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -8231,44 +8249,43 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo Gemini TEAM 陣容",
-          "RetrievedAtUtc": "2026-12-04T23:23:07.2630180+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:17.9643739+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Gemini TEAM 當週比分",
-          "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo Gemini TEAM 取得額度",
-          "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-12-04T23:22:55.0307378+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:03.2099899+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
       ],
       "Strengths": [
-        "FG%：本週累計在已取得的14隊中並列第2；較高較佳。",
-        "OREB：本週累計在已取得的14隊中並列第3；較高較佳。"
+        "FG%：本週累計在已取得的14隊中並列第1；較高較佳。",
+        "OREB：本週累計在已取得的14隊中並列第4；較高較佳。"
       ],
       "Weaknesses": [
         "A/T：本週累計在已取得的14隊中並列第14，可列補強觀察。",
         "AST：本週累計在已取得的14隊中並列第14，可列補強觀察。",
         "DD：本週累計在已取得的14隊中並列第13，可列補強觀察。",
-        "DREB：本週累計在已取得的14隊中並列第14，可列補強觀察。",
-        "FT%：本週累計在已取得的14隊中並列第12，可列補強觀察。"
+        "DREB：本週累計在已取得的14隊中並列第14，可列補強觀察。"
       ],
       "Categories": [
         {
           "Label": "3PTM",
-          "OwnValue": 36,
+          "OwnValue": 38,
           "Rank": 6,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
@@ -8277,7 +8294,7 @@
         },
         {
           "Label": "A/T",
-          "OwnValue": 1.08,
+          "OwnValue": 1.048,
           "Rank": 14,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
@@ -8286,7 +8303,7 @@
         },
         {
           "Label": "AST",
-          "OwnValue": 43,
+          "OwnValue": 44,
           "Rank": 14,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
@@ -8295,8 +8312,8 @@
         },
         {
           "Label": "BLK",
-          "OwnValue": 13,
-          "Rank": 7,
+          "OwnValue": 14,
+          "Rank": 8,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -8313,7 +8330,7 @@
         },
         {
           "Label": "DREB",
-          "OwnValue": 69,
+          "OwnValue": 77,
           "Rank": 14,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
@@ -8322,8 +8339,8 @@
         },
         {
           "Label": "FG%",
-          "OwnValue": 0.565,
-          "Rank": 2,
+          "OwnValue": 0.568,
+          "Rank": 1,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -8331,17 +8348,17 @@
         },
         {
           "Label": "FT%",
-          "OwnValue": 0.704,
-          "Rank": 12,
+          "OwnValue": 0.732,
+          "Rank": 10,
           "ComparedTeamCount": 14,
-          "Assessment": "weakness",
+          "Assessment": "balanced",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "MIN",
-          "OwnValue": 633,
-          "Rank": 8,
+          "OwnValue": 668,
+          "Rank": 9,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -8350,7 +8367,7 @@
         {
           "Label": "OREB",
           "OwnValue": 36,
-          "Rank": 3,
+          "Rank": 4,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -8358,7 +8375,7 @@
         },
         {
           "Label": "PTS",
-          "OwnValue": 328,
+          "OwnValue": 364,
           "Rank": 6,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
@@ -8376,8 +8393,8 @@
         },
         {
           "Label": "TO",
-          "OwnValue": 40,
-          "Rank": 8,
+          "OwnValue": 42,
+          "Rank": 7,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "lower",
@@ -8417,12 +8434,13 @@
             "SampleGames7": 4,
             "SampleGames14": 6,
             "RemainingGames": 0,
-            "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+            "Review": "觀察舊報告：目前持有狀態或保護欄位未知，不能視為可移除。",
             "Reasons": [
               "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+              "沒有足夠的前7/14日基準，不以一場低迷判定該移除。",
+              "目前陣容／不可丟棄欄位未核實；舊保護標記不作為現在的移除依據。"
             ],
-            "Protected": false
+            "Protected": null
           },
           {
             "Player": "Isaac Okoro",
@@ -8589,21 +8607,21 @@
         "Sources": [
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Roster",
-            "RetrievedAtUtc": "2026-12-04T23:23:07.263Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:17.964Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Market",
-            "RetrievedAtUtc": "2026-12-04T23:22:55.030Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:03.209Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次NBA官方傷勢候選現況核對",
-            "RetrievedAtUtc": "2026-12-04T23:22:39.556Z",
-            "SourceUpdatedAtUtc": "2026-12-04T23:15:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_15PM.pdf"
+            "RetrievedAtUtc": "2026-12-05T04:57:42.495Z",
+            "SourceUpdatedAtUtc": "2026-12-05T04:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_11_45PM.pdf"
           },
           {
             "Name": "Flaim / Yahoo Roster",
@@ -8666,8 +8684,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:23:07.9379288+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:23:07.9379288+00:00",
+        "CheckedAtUtc": "2026-12-05T04:58:18.5308310+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:58:18.5308310+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -8838,8 +8856,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -8858,37 +8876,37 @@
             "Losses": 7,
             "Ties": 0
           },
-          "OwnGamesRemaining": 25,
-          "OpponentGamesRemaining": 30,
+          "OwnGamesRemaining": 24,
+          "OpponentGamesRemaining": 28,
           "Categories": [
             {
               "Name": "Minutes Played",
               "Label": "MIN",
-              "OwnValue": "683",
-              "OpponentValue": "633",
+              "OwnValue": "709",
+              "OpponentValue": "637",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Field Goals Made / Field Goals Attempted",
               "Label": "FGM/A",
-              "OwnValue": "138/284",
-              "OpponentValue": "103/237",
+              "OwnValue": "144/301",
+              "OpponentValue": "104/238",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Field Goal Percentage",
               "Label": "FG%",
-              "OwnValue": ".486",
-              "OpponentValue": ".435",
+              "OwnValue": ".478",
+              "OpponentValue": ".437",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Free Throws Made / Free Throws Attempted",
               "Label": "FTM/A",
-              "OwnValue": "61/71",
+              "OwnValue": "63/73",
               "OpponentValue": "53/68",
               "Result": null,
               "DisplayOnly": true
@@ -8896,7 +8914,7 @@
             {
               "Name": "Free Throw Percentage",
               "Label": "FT%",
-              "OwnValue": ".859",
+              "OwnValue": ".863",
               "OpponentValue": ".779",
               "Result": "win",
               "DisplayOnly": false
@@ -8904,16 +8922,16 @@
             {
               "Name": "3-point Shots Made",
               "Label": "3PTM",
-              "OwnValue": "52",
-              "OpponentValue": "29",
+              "OwnValue": "54",
+              "OpponentValue": "30",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Points Scored",
               "Label": "PTS",
-              "OwnValue": "389",
-              "OpponentValue": "288",
+              "OwnValue": "405",
+              "OpponentValue": "291",
               "Result": "win",
               "DisplayOnly": false
             },
@@ -8928,7 +8946,7 @@
             {
               "Name": "Defensive Rebounds",
               "Label": "DREB",
-              "OwnValue": "89",
+              "OwnValue": "93",
               "OpponentValue": "96",
               "Result": "loss",
               "DisplayOnly": false
@@ -8936,7 +8954,7 @@
             {
               "Name": "Assists",
               "Label": "AST",
-              "OwnValue": "104",
+              "OwnValue": "111",
               "OpponentValue": "90",
               "Result": "win",
               "DisplayOnly": false
@@ -8968,8 +8986,8 @@
             {
               "Name": "Assist/Turnover Ratio",
               "Label": "A/T",
-              "OwnValue": "1.89",
-              "OpponentValue": "1.76",
+              "OwnValue": "2.018",
+              "OpponentValue": "1.765",
               "Result": "win",
               "DisplayOnly": false
             },
@@ -8987,8 +9005,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -9002,25 +9020,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo 閃電五連鞭 (JoeDub) 陣容",
-          "RetrievedAtUtc": "2026-12-04T23:23:07.9379288+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:18.5308310+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 閃電五連鞭 (JoeDub) 當週比分",
-          "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 閃電五連鞭 (JoeDub) 取得額度",
-          "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-12-04T23:22:55.0307378+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:03.2099899+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -9029,17 +9047,16 @@
         "3PTM：本週累計在已取得的14隊中並列第1；較高較佳。",
         "AST：本週累計在已取得的14隊中並列第2；較高較佳。",
         "FT%：本週累計在已取得的14隊中並列第1；較高較佳。",
-        "MIN：本週累計在已取得的14隊中並列第3；較高較佳。",
-        "PTS：本週累計在已取得的14隊中並列第1；較高較佳。"
+        "PTS：本週累計在已取得的14隊中並列第3；較高較佳。"
       ],
       "Weaknesses": [
         "OREB：本週累計在已取得的14隊中並列第14，可列補強觀察。",
-        "TO：本週累計在已取得的14隊中並列第14，可列補強觀察。"
+        "TO：本週累計在已取得的14隊中並列第13，可列補強觀察。"
       ],
       "Categories": [
         {
           "Label": "3PTM",
-          "OwnValue": 52,
+          "OwnValue": 54,
           "Rank": 1,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -9048,7 +9065,7 @@
         },
         {
           "Label": "A/T",
-          "OwnValue": 1.89,
+          "OwnValue": 2.018,
           "Rank": 8,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
@@ -9057,7 +9074,7 @@
         },
         {
           "Label": "AST",
-          "OwnValue": 104,
+          "OwnValue": 111,
           "Rank": 2,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -9067,7 +9084,7 @@
         {
           "Label": "BLK",
           "OwnValue": 13,
-          "Rank": 7,
+          "Rank": 9,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -9084,8 +9101,8 @@
         },
         {
           "Label": "DREB",
-          "OwnValue": 89,
-          "Rank": 6,
+          "OwnValue": 93,
+          "Rank": 8,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -9093,8 +9110,8 @@
         },
         {
           "Label": "FG%",
-          "OwnValue": 0.486,
-          "Rank": 5,
+          "OwnValue": 0.478,
+          "Rank": 6,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -9102,7 +9119,7 @@
         },
         {
           "Label": "FT%",
-          "OwnValue": 0.859,
+          "OwnValue": 0.863,
           "Rank": 1,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -9111,10 +9128,10 @@
         },
         {
           "Label": "MIN",
-          "OwnValue": 683,
-          "Rank": 3,
+          "OwnValue": 709,
+          "Rank": 5,
           "ComparedTeamCount": 14,
-          "Assessment": "strength",
+          "Assessment": "balanced",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
@@ -9129,8 +9146,8 @@
         },
         {
           "Label": "PTS",
-          "OwnValue": 389,
-          "Rank": 1,
+          "OwnValue": 405,
+          "Rank": 3,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -9139,7 +9156,7 @@
         {
           "Label": "ST",
           "OwnValue": 26,
-          "Rank": 5,
+          "Rank": 6,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -9148,7 +9165,7 @@
         {
           "Label": "TO",
           "OwnValue": 55,
-          "Rank": 14,
+          "Rank": 13,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "lower",
@@ -9335,21 +9352,21 @@
         "Sources": [
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Roster",
-            "RetrievedAtUtc": "2026-12-04T23:23:07.937Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:18.530Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Market",
-            "RetrievedAtUtc": "2026-12-04T23:22:55.030Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:03.209Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次NBA官方傷勢候選現況核對",
-            "RetrievedAtUtc": "2026-12-04T23:22:39.556Z",
-            "SourceUpdatedAtUtc": "2026-12-04T23:15:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_15PM.pdf"
+            "RetrievedAtUtc": "2026-12-05T04:57:42.495Z",
+            "SourceUpdatedAtUtc": "2026-12-05T04:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_11_45PM.pdf"
           },
           {
             "Name": "Flaim / Yahoo Roster",
@@ -9412,8 +9429,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:23:08.6759686+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:23:08.6759686+00:00",
+        "CheckedAtUtc": "2026-12-05T04:58:19.2680443+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:58:19.2680443+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -9605,8 +9622,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -9616,110 +9633,110 @@
           "Status": "in_progress",
           "Opponent": "PPPPPPPPP Baskets",
           "OwnScore": {
-            "Wins": 7,
-            "Losses": 6,
+            "Wins": 8,
+            "Losses": 5,
             "Ties": 0
           },
           "OpponentScore": {
-            "Wins": 6,
-            "Losses": 7,
+            "Wins": 5,
+            "Losses": 8,
             "Ties": 0
           },
-          "OwnGamesRemaining": 29,
-          "OpponentGamesRemaining": 29,
+          "OwnGamesRemaining": 27,
+          "OpponentGamesRemaining": 28,
           "Categories": [
             {
               "Name": "Minutes Played",
               "Label": "MIN",
-              "OwnValue": "672",
-              "OpponentValue": "657",
+              "OwnValue": "746",
+              "OpponentValue": "692",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Field Goals Made / Field Goals Attempted",
               "Label": "FGM/A",
-              "OwnValue": "125/293",
-              "OpponentValue": "112/259",
+              "OwnValue": "137/328",
+              "OpponentValue": "118/275",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Field Goal Percentage",
               "Label": "FG%",
-              "OwnValue": ".427",
-              "OpponentValue": ".432",
+              "OwnValue": ".418",
+              "OpponentValue": ".429",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Free Throws Made / Free Throws Attempted",
               "Label": "FTM/A",
-              "OwnValue": "81/98",
-              "OpponentValue": "54/76",
+              "OwnValue": "94/113",
+              "OpponentValue": "55/78",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Free Throw Percentage",
               "Label": "FT%",
-              "OwnValue": ".827",
-              "OpponentValue": ".711",
+              "OwnValue": ".832",
+              "OpponentValue": ".705",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "3-point Shots Made",
               "Label": "3PTM",
-              "OwnValue": "42",
-              "OpponentValue": "51",
+              "OwnValue": "44",
+              "OpponentValue": "53",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Points Scored",
               "Label": "PTS",
-              "OwnValue": "373",
-              "OpponentValue": "329",
+              "OwnValue": "412",
+              "OpponentValue": "344",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Offensive Rebounds",
               "Label": "OREB",
-              "OwnValue": "22",
-              "OpponentValue": "21",
+              "OwnValue": "24",
+              "OpponentValue": "23",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Defensive Rebounds",
               "Label": "DREB",
-              "OwnValue": "88",
-              "OpponentValue": "80",
+              "OwnValue": "97",
+              "OpponentValue": "84",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Assists",
               "Label": "AST",
-              "OwnValue": "68",
-              "OpponentValue": "118",
+              "OwnValue": "81",
+              "OpponentValue": "124",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Steals",
               "Label": "ST",
-              "OwnValue": "26",
-              "OpponentValue": "28",
-              "Result": "loss",
+              "OwnValue": "32",
+              "OpponentValue": "29",
+              "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Blocked Shots",
               "Label": "BLK",
-              "OwnValue": "13",
+              "OwnValue": "15",
               "OpponentValue": "8",
               "Result": "win",
               "DisplayOnly": false
@@ -9727,7 +9744,7 @@
             {
               "Name": "Turnovers",
               "Label": "TO",
-              "OwnValue": "38",
+              "OwnValue": "42",
               "OpponentValue": "44",
               "Result": "win",
               "DisplayOnly": false
@@ -9735,8 +9752,8 @@
             {
               "Name": "Assist/Turnover Ratio",
               "Label": "A/T",
-              "OwnValue": "1.79",
-              "OpponentValue": "2.68",
+              "OwnValue": "1.929",
+              "OpponentValue": "2.818",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -9754,8 +9771,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -9769,25 +9786,25 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo 北川瞳鈴眼 陣容",
-          "RetrievedAtUtc": "2026-12-04T23:23:08.6759686+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:19.2680443+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 北川瞳鈴眼 當週比分",
-          "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 北川瞳鈴眼 取得額度",
-          "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-12-04T23:22:55.0307378+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:03.2099899+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
@@ -9795,17 +9812,18 @@
       "Strengths": [
         "3PTM：本週累計在已取得的14隊中並列第3；較高較佳。",
         "FT%：本週累計在已取得的14隊中並列第4；較高較佳。",
-        "PTS：本週累計在已取得的14隊中並列第4；較高較佳。"
+        "MIN：本週累計在已取得的14隊中並列第3；較高較佳。",
+        "PTS：本週累計在已取得的14隊中並列第2；較高較佳。",
+        "ST：本週累計在已取得的14隊中並列第1；較高較佳。"
       ],
       "Weaknesses": [
-        "AST：本週累計在已取得的14隊中並列第13，可列補強觀察。",
-        "FG%：本週累計在已取得的14隊中並列第12，可列補強觀察。",
+        "FG%：本週累計在已取得的14隊中並列第14，可列補強觀察。",
         "OREB：本週累計在已取得的14隊中並列第12，可列補強觀察。"
       ],
       "Categories": [
         {
           "Label": "3PTM",
-          "OwnValue": 42,
+          "OwnValue": 44,
           "Rank": 3,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -9814,8 +9832,8 @@
         },
         {
           "Label": "A/T",
-          "OwnValue": 1.79,
-          "Rank": 10,
+          "OwnValue": 1.929,
+          "Rank": 9,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -9823,17 +9841,17 @@
         },
         {
           "Label": "AST",
-          "OwnValue": 68,
-          "Rank": 13,
+          "OwnValue": 81,
+          "Rank": 9,
           "ComparedTeamCount": 14,
-          "Assessment": "weakness",
+          "Assessment": "balanced",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "BLK",
-          "OwnValue": 13,
-          "Rank": 7,
+          "OwnValue": 15,
+          "Rank": 6,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -9850,8 +9868,8 @@
         },
         {
           "Label": "DREB",
-          "OwnValue": 88,
-          "Rank": 8,
+          "OwnValue": 97,
+          "Rank": 6,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -9859,8 +9877,8 @@
         },
         {
           "Label": "FG%",
-          "OwnValue": 0.427,
-          "Rank": 12,
+          "OwnValue": 0.418,
+          "Rank": 14,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "higher",
@@ -9868,7 +9886,7 @@
         },
         {
           "Label": "FT%",
-          "OwnValue": 0.827,
+          "OwnValue": 0.832,
           "Rank": 4,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -9877,16 +9895,16 @@
         },
         {
           "Label": "MIN",
-          "OwnValue": 672,
-          "Rank": 5,
+          "OwnValue": 746,
+          "Rank": 3,
           "ComparedTeamCount": 14,
-          "Assessment": "balanced",
+          "Assessment": "strength",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "OREB",
-          "OwnValue": 22,
+          "OwnValue": 24,
           "Rank": 12,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
@@ -9895,8 +9913,8 @@
         },
         {
           "Label": "PTS",
-          "OwnValue": 373,
-          "Rank": 4,
+          "OwnValue": 412,
+          "Rank": 2,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -9904,16 +9922,16 @@
         },
         {
           "Label": "ST",
-          "OwnValue": 26,
-          "Rank": 5,
+          "OwnValue": 32,
+          "Rank": 1,
           "ComparedTeamCount": 14,
-          "Assessment": "balanced",
+          "Assessment": "strength",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
         {
           "Label": "TO",
-          "OwnValue": 38,
+          "OwnValue": 42,
           "Rank": 7,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
@@ -10116,21 +10134,21 @@
         "Sources": [
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Roster",
-            "RetrievedAtUtc": "2026-12-04T23:23:08.675Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:19.268Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Market",
-            "RetrievedAtUtc": "2026-12-04T23:22:55.030Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:03.209Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次NBA官方傷勢候選現況核對",
-            "RetrievedAtUtc": "2026-12-04T23:22:39.556Z",
-            "SourceUpdatedAtUtc": "2026-12-04T23:15:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_15PM.pdf"
+            "RetrievedAtUtc": "2026-12-05T04:57:42.495Z",
+            "SourceUpdatedAtUtc": "2026-12-05T04:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_11_45PM.pdf"
           },
           {
             "Name": "Flaim / Yahoo Roster",
@@ -10193,8 +10211,8 @@
       "Roster": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:23:09.3858609+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:23:09.3858609+00:00",
+        "CheckedAtUtc": "2026-12-05T04:58:20.2347817+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:58:20.2347817+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -10401,8 +10419,8 @@
       "Matchup": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -10412,71 +10430,71 @@
           "Status": "in_progress",
           "Opponent": "HanK's Agreeable Team",
           "OwnScore": {
-            "Wins": 5,
-            "Losses": 8,
-            "Ties": 0
+            "Wins": 6,
+            "Losses": 6,
+            "Ties": 1
           },
           "OpponentScore": {
-            "Wins": 8,
-            "Losses": 5,
-            "Ties": 0
+            "Wins": 6,
+            "Losses": 6,
+            "Ties": 1
           },
-          "OwnGamesRemaining": 31,
-          "OpponentGamesRemaining": 28,
+          "OwnGamesRemaining": 30,
+          "OpponentGamesRemaining": 25,
           "Categories": [
             {
               "Name": "Minutes Played",
               "Label": "MIN",
-              "OwnValue": "599",
-              "OpponentValue": "610",
+              "OwnValue": "634",
+              "OpponentValue": "693",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Field Goals Made / Field Goals Attempted",
               "Label": "FGM/A",
-              "OwnValue": "105/255",
-              "OpponentValue": "142/304",
+              "OwnValue": "117/275",
+              "OpponentValue": "161/335",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Field Goal Percentage",
               "Label": "FG%",
-              "OwnValue": ".412",
-              "OpponentValue": ".467",
+              "OwnValue": ".425",
+              "OpponentValue": ".481",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Free Throws Made / Free Throws Attempted",
               "Label": "FTM/A",
-              "OwnValue": "46/55",
-              "OpponentValue": "64/76",
+              "OwnValue": "54/63",
+              "OpponentValue": "66/78",
               "Result": null,
               "DisplayOnly": true
             },
             {
               "Name": "Free Throw Percentage",
               "Label": "FT%",
-              "OwnValue": ".836",
-              "OpponentValue": ".842",
-              "Result": "loss",
+              "OwnValue": ".857",
+              "OpponentValue": ".846",
+              "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "3-point Shots Made",
               "Label": "3PTM",
-              "OwnValue": "29",
-              "OpponentValue": "37",
+              "OwnValue": "31",
+              "OpponentValue": "41",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Points Scored",
               "Label": "PTS",
-              "OwnValue": "285",
-              "OpponentValue": "385",
+              "OwnValue": "319",
+              "OpponentValue": "429",
               "Result": "loss",
               "DisplayOnly": false
             },
@@ -10484,24 +10502,24 @@
               "Name": "Offensive Rebounds",
               "Label": "OREB",
               "OwnValue": "27",
-              "OpponentValue": "23",
+              "OpponentValue": "26",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Defensive Rebounds",
               "Label": "DREB",
-              "OwnValue": "78",
-              "OpponentValue": "100",
+              "OwnValue": "83",
+              "OpponentValue": "111",
               "Result": "loss",
               "DisplayOnly": false
             },
             {
               "Name": "Assists",
               "Label": "AST",
-              "OwnValue": "69",
-              "OpponentValue": "71",
-              "Result": "loss",
+              "OwnValue": "76",
+              "OpponentValue": "76",
+              "Result": "tie",
               "DisplayOnly": false
             },
             {
@@ -10516,23 +10534,23 @@
               "Name": "Blocked Shots",
               "Label": "BLK",
               "OwnValue": "12",
-              "OpponentValue": "9",
+              "OpponentValue": "10",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Turnovers",
               "Label": "TO",
-              "OwnValue": "28",
-              "OpponentValue": "34",
+              "OwnValue": "31",
+              "OpponentValue": "37",
               "Result": "win",
               "DisplayOnly": false
             },
             {
               "Name": "Assist/Turnover Ratio",
               "Label": "A/T",
-              "OwnValue": "2.46",
-              "OpponentValue": "2.09",
+              "OwnValue": "2.452",
+              "OpponentValue": "2.054",
               "Result": "win",
               "DisplayOnly": false
             },
@@ -10550,8 +10568,8 @@
       "Budget": {
         "Status": "ok",
         "Source": "Flaim Fantasy / Yahoo",
-        "CheckedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
-        "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+        "CheckedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
+        "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
         "SourceUpdatedAtUtc": null,
         "ErrorType": null,
         "Data": {
@@ -10565,46 +10583,45 @@
       "Sources": [
         {
           "Name": "Flaim / Yahoo 元川楓 陣容",
-          "RetrievedAtUtc": "2026-12-04T23:23:09.3858609+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:20.2347817+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 元川楓 當週比分",
-          "RetrievedAtUtc": "2026-12-04T23:22:51.5676745+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:56.6579942+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 元川楓 取得額度",
-          "RetrievedAtUtc": "2026-12-04T23:22:52.6032193+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:57:58.8431641+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         },
         {
           "Name": "Flaim / Yahoo 聯盟市場",
-          "RetrievedAtUtc": "2026-12-04T23:22:55.0307378+00:00",
+          "RetrievedAtUtc": "2026-12-05T04:58:03.2099899+00:00",
           "SourceUpdatedAtUtc": null,
           "Url": null
         }
       ],
       "Strengths": [
         "A/T：本週累計在已取得的14隊中並列第3；較高較佳。",
-        "FT%：本週累計在已取得的14隊中並列第3；較高較佳。",
+        "FT%：本週累計在已取得的14隊中並列第2；較高較佳。",
         "TO：本週累計在已取得的14隊中並列第1；較低較佳。"
       ],
       "Weaknesses": [
-        "AST：本週累計在已取得的14隊中並列第12，可列補強觀察。",
         "DD：本週累計在已取得的14隊中並列第13，可列補強觀察。",
         "DREB：本週累計在已取得的14隊中並列第12，可列補強觀察。",
-        "FG%：本週累計在已取得的14隊中並列第14，可列補強觀察。",
-        "MIN：本週累計在已取得的14隊中並列第12，可列補強觀察。",
-        "PTS：本週累計在已取得的14隊中並列第14，可列補強觀察。"
+        "FG%：本週累計在已取得的14隊中並列第12，可列補強觀察。",
+        "MIN：本週累計在已取得的14隊中並列第13，可列補強觀察。",
+        "PTS：本週累計在已取得的14隊中並列第12，可列補強觀察。"
       ],
       "Categories": [
         {
           "Label": "3PTM",
-          "OwnValue": 29,
+          "OwnValue": 31,
           "Rank": 10,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
@@ -10613,7 +10630,7 @@
         },
         {
           "Label": "A/T",
-          "OwnValue": 2.46,
+          "OwnValue": 2.452,
           "Rank": 3,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -10622,10 +10639,10 @@
         },
         {
           "Label": "AST",
-          "OwnValue": 69,
-          "Rank": 12,
+          "OwnValue": 76,
+          "Rank": 10,
           "ComparedTeamCount": 14,
-          "Assessment": "weakness",
+          "Assessment": "balanced",
           "Direction": "higher",
           "CompleteLeagueCoverage": true
         },
@@ -10649,7 +10666,7 @@
         },
         {
           "Label": "DREB",
-          "OwnValue": 78,
+          "OwnValue": 83,
           "Rank": 12,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
@@ -10658,8 +10675,8 @@
         },
         {
           "Label": "FG%",
-          "OwnValue": 0.412,
-          "Rank": 14,
+          "OwnValue": 0.425,
+          "Rank": 12,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "higher",
@@ -10667,8 +10684,8 @@
         },
         {
           "Label": "FT%",
-          "OwnValue": 0.836,
-          "Rank": 3,
+          "OwnValue": 0.857,
+          "Rank": 2,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
           "Direction": "higher",
@@ -10676,8 +10693,8 @@
         },
         {
           "Label": "MIN",
-          "OwnValue": 599,
-          "Rank": 12,
+          "OwnValue": 634,
+          "Rank": 13,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "higher",
@@ -10686,7 +10703,7 @@
         {
           "Label": "OREB",
           "OwnValue": 27,
-          "Rank": 8,
+          "Rank": 9,
           "ComparedTeamCount": 14,
           "Assessment": "balanced",
           "Direction": "higher",
@@ -10694,8 +10711,8 @@
         },
         {
           "Label": "PTS",
-          "OwnValue": 285,
-          "Rank": 14,
+          "OwnValue": 319,
+          "Rank": 12,
           "ComparedTeamCount": 14,
           "Assessment": "weakness",
           "Direction": "higher",
@@ -10712,7 +10729,7 @@
         },
         {
           "Label": "TO",
-          "OwnValue": 28,
+          "OwnValue": 31,
           "Rank": 1,
           "ComparedTeamCount": 14,
           "Assessment": "strength",
@@ -10927,21 +10944,21 @@
         "Sources": [
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Roster",
-            "RetrievedAtUtc": "2026-12-04T23:23:09.385Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:20.234Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次Flaim / Yahoo候選現況核對 Market",
-            "RetrievedAtUtc": "2026-12-04T23:22:55.030Z",
+            "RetrievedAtUtc": "2026-12-05T04:58:03.209Z",
             "SourceUpdatedAtUtc": null,
             "Url": null
           },
           {
             "Name": "本次NBA官方傷勢候選現況核對",
-            "RetrievedAtUtc": "2026-12-04T23:22:39.556Z",
-            "SourceUpdatedAtUtc": "2026-12-04T23:15:00.000Z",
-            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_15PM.pdf"
+            "RetrievedAtUtc": "2026-12-05T04:57:42.495Z",
+            "SourceUpdatedAtUtc": "2026-12-05T04:45:00.000Z",
+            "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_11_45PM.pdf"
           },
           {
             "Name": "Flaim / Yahoo Roster",
