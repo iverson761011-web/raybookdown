@@ -1,7 +1,7 @@
 {
   "SchemaVersion": 1,
   "Status": "insufficient_data",
-  "GeneratedAtUtc": "2026-12-06T07:11:12.645Z",
+  "GeneratedAtUtc": "2026-12-06T08:48:01.551Z",
   "ReportDateET": "2026-12-05",
   "Strategy": "aggressive_week",
   "Reasons": [
@@ -65,18 +65,18 @@
       "Protected": false
     },
     {
-      "Player": "Zion Williamson",
-      "TeamCode": "NOP",
+      "Player": "Alperen Şengün",
+      "TeamCode": "HOU",
       "SampleGames7": 2,
-      "SampleGames14": 4,
+      "SampleGames14": 5,
       "RemainingGames": 0,
-      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+      "Review": "保留：Yahoo標示不可丟棄",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
         "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
-      "Protected": false
+      "Protected": true
     },
     {
       "Player": "Kyshawn George",
@@ -93,10 +93,10 @@
       "Protected": false
     },
     {
-      "Player": "Mitchell Robinson",
-      "TeamCode": "BOS",
-      "SampleGames7": 3,
-      "SampleGames14": 3,
+      "Player": "Aday Mara",
+      "TeamCode": "OKC",
+      "SampleGames7": 1,
+      "SampleGames14": 1,
       "RemainingGames": 0,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
@@ -120,24 +120,24 @@
       "Protected": false
     },
     {
-      "Player": "Alperen Şengün",
-      "TeamCode": "HOU",
+      "Player": "Goga Bitadze",
+      "TeamCode": "ORL",
       "SampleGames7": 2,
       "SampleGames14": 5,
       "RemainingGames": 0,
-      "Review": "保留：Yahoo標示不可丟棄",
+      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
-      "Protected": true
+      "Protected": false
     },
     {
-      "Player": "Ivica Zubac",
-      "TeamCode": "IND",
+      "Player": "Zion Williamson",
+      "TeamCode": "NOP",
       "SampleGames7": 2,
-      "SampleGames14": 6,
+      "SampleGames14": 4,
       "RemainingGames": 0,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
@@ -148,10 +148,10 @@
       "Protected": false
     },
     {
-      "Player": "Aday Mara",
-      "TeamCode": "OKC",
-      "SampleGames7": 1,
-      "SampleGames14": 1,
+      "Player": "Ivica Zubac",
+      "TeamCode": "IND",
+      "SampleGames7": 2,
+      "SampleGames14": 6,
       "RemainingGames": 0,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
@@ -193,25 +193,25 @@
   "Sources": [
     {
       "Name": "Flaim / Yahoo Roster",
-      "RetrievedAtUtc": "2026-12-06T07:10:53.903Z",
+      "RetrievedAtUtc": "2026-12-06T08:47:44.384Z",
       "SourceUpdatedAtUtc": null,
       "Url": null
     },
     {
       "Name": "Flaim / Yahoo Market",
-      "RetrievedAtUtc": "2026-12-06T07:10:56.970Z",
+      "RetrievedAtUtc": "2026-12-06T08:47:47.347Z",
       "SourceUpdatedAtUtc": null,
       "Url": null
     },
     {
       "Name": "Flaim / Yahoo Matchup",
-      "RetrievedAtUtc": "2026-12-06T07:10:54.465Z",
+      "RetrievedAtUtc": "2026-12-06T08:47:44.965Z",
       "SourceUpdatedAtUtc": null,
       "Url": null
     },
     {
       "Name": "Flaim / Yahoo Budget",
-      "RetrievedAtUtc": "2026-12-06T07:10:55.256Z",
+      "RetrievedAtUtc": "2026-12-06T08:47:45.711Z",
       "SourceUpdatedAtUtc": null,
       "Url": null
     },
@@ -223,19 +223,19 @@
     },
     {
       "Name": "NBA官方完整比賽日",
-      "RetrievedAtUtc": "2026-12-06T07:10:42.096Z",
+      "RetrievedAtUtc": "2026-12-06T08:47:32.568Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/games?date=2026-12-05"
     },
     {
       "Name": "NBA官方傷勢報告",
-      "RetrievedAtUtc": "2026-12-06T07:10:42.772Z",
-      "SourceUpdatedAtUtc": "2026-12-06T07:00:00.000Z",
-      "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_02_00AM.pdf"
+      "RetrievedAtUtc": "2026-12-06T08:47:33.797Z",
+      "SourceUpdatedAtUtc": "2026-12-06T08:30:00.000Z",
+      "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_03_30AM.pdf"
     },
     {
       "Name": "NBA官方週賽程",
-      "RetrievedAtUtc": "2026-12-06T07:11:10.707Z",
+      "RetrievedAtUtc": "2026-12-06T08:47:59.893Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/teams"
     },
@@ -271,7 +271,7 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-06T07:10:41.568Z",
+      "RetrievedAtUtc": "2026-12-06T08:47:32.439Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/was-vs-mia-0022600337/box-score"
     },
@@ -469,7 +469,7 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-06T07:10:40.973Z",
+      "RetrievedAtUtc": "2026-12-06T08:47:32.148Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/nop-vs-por-0022600309/box-score"
     },
@@ -577,7 +577,7 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-06T07:10:40.852Z",
+      "RetrievedAtUtc": "2026-12-06T08:47:31.846Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/den-vs-uta-0022600072/box-score"
     },
