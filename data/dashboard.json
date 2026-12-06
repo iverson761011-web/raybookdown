@@ -4,13 +4,13 @@
   "Team": "RayBookDown",
   "Platform": "yahoo",
   "Season": 2026,
-  "GeneratedAtUtc": "2026-12-06T04:59:47.5904079+00:00",
+  "GeneratedAtUtc": "2026-12-06T05:59:30.7653774+00:00",
   "Sections": {
     "Rules": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-06T04:59:28.4431546+00:00",
-      "RetrievedAtUtc": "2026-12-06T04:59:28.4431546+00:00",
+      "CheckedAtUtc": "2026-12-06T05:59:12.7898443+00:00",
+      "RetrievedAtUtc": "2026-12-06T05:59:12.7898443+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -79,8 +79,8 @@
     "Roster": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-06T04:59:29.1772742+00:00",
-      "RetrievedAtUtc": "2026-12-06T04:59:29.1772742+00:00",
+      "CheckedAtUtc": "2026-12-06T05:59:13.5236722+00:00",
+      "RetrievedAtUtc": "2026-12-06T05:59:13.5236722+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -270,8 +270,8 @@
     "Matchup": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-06T04:59:29.8405781+00:00",
-      "RetrievedAtUtc": "2026-12-06T04:59:29.8405781+00:00",
+      "CheckedAtUtc": "2026-12-06T05:59:14.1829356+00:00",
+      "RetrievedAtUtc": "2026-12-06T05:59:14.1829356+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -419,7 +419,7 @@
     "Transactions": {
       "Status": "error",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-06T04:59:30.4467951+00:00",
+      "CheckedAtUtc": "2026-12-06T05:59:14.8848100+00:00",
       "RetrievedAtUtc": null,
       "SourceUpdatedAtUtc": null,
       "ErrorType": "TeamDataReadError",
@@ -428,8 +428,8 @@
     "Budget": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-06T04:59:30.7755396+00:00",
-      "RetrievedAtUtc": "2026-12-06T04:59:30.7755396+00:00",
+      "CheckedAtUtc": "2026-12-06T05:59:15.2220054+00:00",
+      "RetrievedAtUtc": "2026-12-06T05:59:15.2220054+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -443,8 +443,8 @@
     "Market": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-06T04:59:32.8465810+00:00",
-      "RetrievedAtUtc": "2026-12-06T04:59:32.8465810+00:00",
+      "CheckedAtUtc": "2026-12-06T05:59:17.3601854+00:00",
+      "RetrievedAtUtc": "2026-12-06T05:59:17.3601854+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -1257,16 +1257,14 @@
     "Schedule": {
       "Status": "partial",
       "Source": "NBA official schedule",
-      "CheckedAtUtc": "2026-12-06T04:59:47.778Z",
-      "RetrievedAtUtc": "2026-12-06T04:59:47.778Z",
+      "CheckedAtUtc": "2026-12-06T05:59:31.015Z",
+      "RetrievedAtUtc": "2026-12-06T05:59:31.015Z",
       "SourceUpdatedAtUtc": null,
       "ErrorType": "ScheduleCoverageIncomplete",
       "Data": {
         "RangeStartDateTaipei": "2026-12-06",
         "RangeEndDateTaipei": "2026-12-12",
         "UnavailableDates": [
-          "2026-12-08",
-          "2026-12-09",
           "2026-12-11",
           "2026-12-12"
         ],
@@ -1376,6 +1374,22 @@
             "SourceUrl": "https://www.nba.com/game/0022601215"
           },
           {
+            "StartAtTaipei": "2026-12-09T08:00:00+08:00",
+            "Teams": [
+              "Celtics",
+              "Hawks"
+            ],
+            "SourceUrl": "https://www.nba.com/game/0022601229"
+          },
+          {
+            "StartAtTaipei": "2026-12-09T10:30:00+08:00",
+            "Teams": [
+              "Spurs",
+              "Grizzlies"
+            ],
+            "SourceUrl": "https://www.nba.com/game/0022601230"
+          },
+          {
             "StartAtTaipei": "2026-12-11T08:00:00+08:00",
             "Teams": [
               "Knicks",
@@ -1430,6 +1444,14 @@
               "Bucks"
             ],
             "SourceUrl": "https://www.nba.com/game/0022601221"
+          },
+          {
+            "StartAtTaipei": "2026-12-11T09:00:00+08:00",
+            "Teams": [
+              "Trail Blazers",
+              "Mavericks"
+            ],
+            "SourceUrl": "https://www.nba.com/game/0022601228"
           },
           {
             "StartAtTaipei": "2026-12-11T10:00:00+08:00",
