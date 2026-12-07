@@ -175,10 +175,10 @@ function ConvertFrom-FDDHistoryMatchup {
 function Get-FDDHistoricalPairs {
     param([object]$Data,[object]$Selected,[int]$Week)
     foreach ($pair in (Get-FDDArray (Get-FDDField $Data 'matchups'))) {
-        $home=Get-FDDField $pair 'home'
-        $id=Get-FDDField $home 'teamId'
-        if ($null -eq $id) {$id=Get-FDDField $home 'teamKey'}
-        $name=ConvertTo-FDDText (Get-FDDField $home 'teamName')
+        $pairHome=Get-FDDField $pair 'home'
+        $id=Get-FDDField $pairHome 'teamId'
+        if ($null -eq $id) {$id=Get-FDDField $pairHome 'teamKey'}
+        $name=ConvertTo-FDDText (Get-FDDField $pairHome 'teamName')
         if (-not $name -or $null -eq $id) {continue}
         $identity=@{teamId=$id;teamName=$name;leagueId=$Selected['leagueId']}
         $single=@{matchups=@($pair);matchupWeek=(Get-FDDField $Data 'matchupWeek')}

@@ -73,6 +73,13 @@ Test-HistoryCase 'History uses session identifiers and only provider start throu
     foreach ($q in $historyQueries) {Assert-HistoryTest ($q.Arguments.league_id -ceq '478.l.dynamic-history' -and $q.Arguments.season_year -eq 2026)}
     Assert-HistoryTest ($script:requests[1].Name -ceq 'get_league_info')
 }
+Test-HistoryCase 'History exports the category data for both teams in each known pair' {
+    $r=Invoke-HistoryTestExport;$h=Get-Content -Raw -LiteralPath $historyFile|ConvertFrom-Json
+    Assert-HistoryTest ($r.Exported -and $h.Weeks[0].Pairs.Count -eq 1)
+    $pair=$h.Weeks[0].Pairs[0]
+    Assert-HistoryTest ($pair.Home -ceq 'RayBookDown' -and $pair.Away -ceq 'Opponent 1')
+    Assert-HistoryTest ($pair.Categories[0].OwnValue -ceq '328' -and $pair.Categories[0].OpponentValue -ceq '293')
+}
 Test-HistoryCase 'Final provider winners map from either side and ties while current lead has no winner' {
     $h=Get-Content -Raw -LiteralPath $historyFile|ConvertFrom-Json
     Assert-HistoryTest ($h.Weeks[0].Winner -ceq 'own' -and $h.Weeks[1].Winner -ceq 'tie' -and $h.Weeks[2].Winner -ceq 'own')
