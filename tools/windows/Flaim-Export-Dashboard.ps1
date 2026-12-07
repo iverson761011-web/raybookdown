@@ -172,6 +172,23 @@ function ConvertFrom-FDDHistoryMatchup {
         RetrievedAtUtc=[DateTimeOffset]::UtcNow.ToString('o');SourceUpdatedAtUtc=$null
     }
 }
+function Get-FDDHistoricalPairs {
+    param([object]$Data,[object]$Selected,[int]$Week)
+    foreach ($pair in (Get-FDDArray (Get-FDDField $Data 'matchups'))) {
+        $home=Get-FDDField $pair 'home'
+        $id=Get-FDDField $home 'teamId'
+        if ($null -eq $id) {$id=Get-FDDField $home 'teamKey'}
+        $name=ConvertTo-FDDText (Get-FDDField $home 'teamName')
+        if (-not $name -or $null -eq $id) {continue}
+        $identity=@{teamId=$id;teamName=$name;leagueId=$Selected['leagueId']}
+        $single=@{matchups=@($pair);matchupWeek=(Get-FDDField $Data 'matchupWeek')}
+        try {$match=ConvertFrom-FDDHistoryMatchup $single $identity $Week}
+        catch {continue}
+        if ($match.Opponent) {
+            [ordered]@{Home=$name;Away=$match.Opponent;Categories=$match.Categories;Status=$match.Status}
+        }
+    }
+}
 function Read-FDDHistory {
     param([object]$Context,[Collections.IDictionary]$Tools,[Collections.IDictionary]$Base,[object]$Selected,[object]$Bounds,[string]$LeagueName,[string]$TeamName,[int]$SeasonYear)
     $checked=[DateTimeOffset]::UtcNow.ToString('o');$weeks=[Collections.Generic.List[object]]::new();$unavailable=[Collections.Generic.List[int]]::new()
@@ -186,7 +203,9 @@ function Read-FDDHistory {
             try {
                 Assert-FlaimTeamArguments $Tools 'get_matchups' $arguments
                 $data=Read-FlaimTeamToolData $Context 'get_matchups' $arguments
-                $weeks.Add((ConvertFrom-FDDHistoryMatchup $data $Selected $week))
+                $record=ConvertFrom-FDDHistoryMatchup $data $Selected $week
+                $record['Pairs']=@(Get-FDDHistoricalPairs $data $Selected $week)
+                $weeks.Add($record)
             }
             catch {$unavailable.Add($week)}
         }
@@ -499,7 +518,7 @@ function Invoke-FlaimDashboardExport {
         if ($script:FDDReadHistory) {
             if ($script:FDDHistory -isnot [Collections.IDictionary]) {Stop-FlaimDataFailure 'DashboardReadFailed'}
             Assert-FDDNoCredentials $Session $script:FDDHistory
-            $historyJson=ConvertTo-Json -InputObject $script:FDDHistory -Depth 16
+            $historyJson=ConvertTo-Json -InputObject $script:FDDHistory -Depth 16 -Compress
             if ([Text.Encoding]::UTF8.GetByteCount($historyJson) -gt 1048576) {Stop-FlaimDataFailure 'ResponseTooLarge'}
         }
         if ($script:FDDReadLeague) {

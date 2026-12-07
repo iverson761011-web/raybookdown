@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {buildWeekComparison} from '../matchup-compare.mjs';
+import {buildWeekComparison,compareHistoricalTeams} from '../matchup-compare.mjs';
 const stamp='2026-11-14T00:00:00Z',now=new Date('2026-11-14T01:00:00Z'),key=letter=>'team-'+letter.repeat(64);
 const section=Data=>({Status:'ok',Source:'Flaim Fantasy / Yahoo',CheckedAtUtc:stamp,RetrievedAtUtc:stamp,SourceUpdatedAtUtc:null,Data});
 const category=(Name,Label,OwnValue,extra={})=>({Name,Label,OwnValue,OpponentValue:'99999',DisplayOnly:false,Result:'win',...extra});
@@ -122,4 +122,18 @@ test('both selected sides contribute identical precision evidence after swapping
 test('a known wrong-week user read is withheld on either side and does not block two other selected teams',()=>{
  const f=pairFixture();f.league.Teams[0].Matchup=structuredClone(f.league.Teams[0].Matchup);f.dashboard.Sections.Matchup.Data.Week=3;
  const a=buildWeekComparison({...f,ownSelectionKey:key('a'),selectionKey:key('b')}),b=buildWeekComparison({...f,ownSelectionKey:key('b'),selectionKey:key('a')});assert.equal(a.comparisonScore,null);assert.equal(b.comparisonScore,null);assert.equal(a.status,'week_mismatch');assert.equal(b.status,'week_mismatch');assert.equal(buildWeekComparison({...f,ownSelectionKey:key('b'),selectionKey:key('c')}).status,'ready');
+});
+
+test('historical comparison uses only the selected week, including two away teams',()=>{
+ const pair=(home,away,turnovers,other)=>({Home:home,Away:away,Status:'final',Categories:[
+  category('Turnovers','TO',turnovers,{OpponentValue:other,Result:turnovers<other?'win':'loss'}),
+  category('Field Goals','FGM/A','4/7',{OpponentValue:'3/6',DisplayOnly:true,Result:null})
+ ]});
+ const run=(one,two)=>compareHistoricalTeams({Pairs:[pair('A','B',4,one),pair('C','D',10,two)],Categories:[]},'B','D','A');
+ assert.equal(run(8,6).score.Losses,1);
+ assert.equal(run(5,7).score.Wins,1);
+ assert.equal(run(8,6).score.ExcludedCategories,1);
+ assert.deepEqual(run(8,6).available.includes('B'),false);
+ const legacy=compareHistoricalTeams({Opponent:'B',Categories:[],Status:'final'},null,null,'A');
+ assert.deepEqual(legacy.names,['A','B']);
 });
