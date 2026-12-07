@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RayBookDown 選秀作戰室</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1323;--panel:#142137;--line:#314662;--text:#ecf4ff;--muted:#bdcce1;--accent:#9ae6d5}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,sans-serif}main{max-width:940px;margin:auto;padding:20px clamp(14px,4vw,34px) 60px}a{color:var(--accent)}h1{font-size:clamp(1.6rem,5vw,2.5rem);margin:.4em 0}h2{margin:.2em 0 .6em;font-size:1.24rem}h3{margin:.15em 0}.panel{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:14px;margin-top:14px}.muted{color:var(--muted);font-size:.94rem}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px}label{display:block;font-weight:650}input:not([type=checkbox]),textarea,button{font:inherit;border:1px solid #526a86;border-radius:8px;background:#0c1729;color:inherit;padding:8px 10px;min-height:44px}input:not([type=checkbox]),textarea{width:100%}textarea{display:block;min-height:110px;resize:vertical}button{cursor:pointer}button.primary{color:#071d20;background:var(--accent);font-weight:800;border-color:var(--accent)}button[disabled]{opacity:.5;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #ffe29b;outline-offset:2px}.warn{color:#ffd68d}.success{color:var(--accent)}details{margin-top:.8em}summary{cursor:pointer}code{overflow-wrap:anywhere}.rec{border-top:1px solid var(--line);padding:12px 0}.rec p{margin:.2em 0}.tag{display:inline-block;border:1px solid #526a86;border-radius:99px;padding:1px 8px;margin-right:5px}.roster{margin:.3em 0}.wide{overflow-wrap:anywhere}@media(max-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<script type="module" src="./draft.mjs"></script></head>
+<body><main>
+<a href="./">← RayBookDown 戰情中心</a>
+<h1>🏀 選秀作戰室</h1>
+<p>看你的下一個順位、已選陣容，以及還沒被選走的前三名。Yahoo 是最終選秀畫面，本頁不代選。</p>
+<section class="panel">
+<h2>1. 設定本場選秀</h2>
+<div class="grid">
+<label>球季起始年<input type="number" id="season" value="2027" min="2026" max="2100"></label>
+<label>聯盟隊數<input type="number" id="teams" min="2" max="30" value="14"></label>
+<label>你的首輪順位<input type="number" id="seat" min="1" max="30" value="13"></label>
+<label>選秀輪數<input type="number" id="rounds" min="1" max="30" value="11"></label>
+</div>
+<p class="muted">蛇形選秀。14 隊和第 13 順位是舊季參考值，開選前照新球季 Yahoo 設定修改。不支援競標、保留球員或交易過的選秀籤。</p>
+</section>
+<section class="panel">
+<h2>2. 載入當季排名／預測</h2>
+<label for="pool">貼上排名 CSV／TSV</label><textarea id="pool" spellcheck="false" placeholder="name,rank,position,adp"></textarea>
+<div class="tools"><button id="load">載入排名</button><label for="rankFile">或選擇檔案 <input id="rankFile" type="file" accept=".csv,.tsv,.txt,text/csv,text/plain"></label><button id="demo">載入模擬資料</button></div>
+<details><summary>欄位格式</summary><p><code>name,rank,position,adp,min,fgm,fga,ftm,fta,3ptm,pts,oreb,dreb,ast,st,blk,to,dd</code></p><p class="muted"><code>name</code>、<code>rank</code> 必填。加入 position（如 PF/C）和同一尺度的季前預測，才能評估陣容缺口；沒預測時只依排名和位置。ADP 是選秀平均順位，不是保證。</p></details>
+</section>
+<section class="panel">
+<h2>3. 更新 Yahoo 已選名單</h2>
+<p class="muted">目前是手動同步。把 Yahoo 已選名單依總順位貼上（每行一位），或逐筆加入。不要貼帳密、Cookie 或登入資料。</p>
+<label for="board">已選名單（從第 1 順位起）</label>
+<textarea id="board" spellcheck="false" placeholder="1. 第一位已選球員&#10;2. 第二位已選球員"></textarea>
+<label for="clock">Yahoo 畫面目前第幾順位（可選，用於防止漏貼）</label>
+<input id="clock" type="number" inputmode="numeric" min="1" placeholder="例如 13">
+<div class="tools">
+<label for="single">新被選走的球員</label><input id="single" list="availableNames" autocomplete="off" placeholder="輸入球員姓名"><datalist id="availableNames"></datalist>
+</div><div class="tools"><button id="add">追加一筆</button><button id="undo">撤回最後一筆</button><button id="refresh" class="primary">重算推薦</button></div>
+<label class="muted"><input id="outside" type="checkbox"> 我已核對：未比對到的名字確實不在排名檔，而不是拼字不同</label>
+<p id="notice" role="status" aria-live="polite" class="wide"></p>
+</section>
+<section class="panel" id="answer">
+<h2>本輪怎麼選</h2><p id="turn" aria-live="polite"></p><p id="summary" class="muted"></p><div id="results"></div>
+<h3>我已選的球員</h3><p id="mine" class="roster">尚無。</p>
+</section>
+<p class="muted">排名與選秀名單只儲存在這個瀏覽器，不寫回 Yahoo，也不上傳到戰情中心。手機和電腦不會互相同步。</p>
+</main></body></html>
