@@ -1,0 +1,88 @@
+import {analyzeDraft,parseBoard,parsePool,playerKey} from './draft-model.mjs';
+const q=id=>document.getElementById(id);
+const initial={season:'2027',teams:'14',seat:'13',rounds:'11',pool:'',board:'',clock:'',demo:false,poolStamp:null,boardStamp:null};
+const storage='raybookdown-draft-v1';
+let state={...initial};
+try{state={...initial,...JSON.parse(localStorage.getItem(storage)??'{}')};}catch{}
+const fields=['season','teams','seat','rounds','pool','board','clock'];
+for(const k of fields)q(k).value=state[k];
+let lastBoard=String(state.board??''),lastPool=String(state.pool??'');
+const ts=()=>new Date().toISOString();
+const format=t=>t&&Number.isFinite(Date.parse(t))?new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',dateStyle:'short',timeStyle:'short'}).format(new Date(t))+'（台灣）':'尚無';
+function el(tag,value,cls){const n=document.createElement(tag);if(value!==undefined)n.textContent=value;if(cls)n.className=cls;return n;}
+function notice(msg,cls='warn'){q('notice').textContent=msg;q('notice').className=cls+' wide';}
+function card(p,i){
+ const n=el('div',undefined,'rec');
+ n.append(el('h3',(i===0?'首選：':'備案 '+i+'：')+p.name+(p.position?' · '+p.position:'')));
+ n.append(el('p','來源排名 #'+p.rank+(p.adp?'｜ADP '+p.adp:'')));
+ if(p.plus.length||p.minus.length)n.append(el('p',(p.plus.length?'優勢 '+p.plus.join('、'):'')+(p.minus.length?(p.plus.length?'｜':'')+'代價 '+p.minus.join('、'):'')));
+ else if(!p.hasProjection)n.append(el('p','未提供完整數據預測，未推估類別變化。','muted'));
+ if(p.centerBonus)n.append(el('p','有中鋒資格，補目前陣容的位置缺口。','success'));
+ if(p.adpRisk)n.append(el('p','ADP 早於你下一籤，未必能等。','warn'));
+ return n;
+}
+function run({ack=false,persist=false}={}){
+ q('results').replaceChildren();q('turn').textContent='';q('summary').textContent='';q('mine').textContent='尚無。';
+ try{
+  const next=Object.fromEntries(fields.map(k=>[k,q(k).value]));
+  const {teams,seat,rounds,season}=Object.fromEntries(['teams','seat','rounds','season'].map(k=>[k,Number(next[k])]));
+  if(!Number.isInteger(season)||season<2026||season>2100||teams<2||teams>30)throw Error('請先填好球季、隊數、輪數與首輪順位。');
+  if(!next.pool.trim()){notice('先載入當季排名；現在可用模擬資料試操作。');return;}
+  const pool=parsePool(next.pool),board=parseBoard(next.board,pool),v=analyzeDraft({teams,seat,rounds,pool,board});
+  if(next.clock&&Number(next.clock)!==v.current)throw Error('Yahoo 畫面與已選名單差 '+Math.abs(Number(next.clock)-v.current)+' 順位；已暫停推薦，請先補齊或更正。');
+  if(next.pool!==lastPool){state.poolStamp=ts();lastPool=next.pool;}
+  if(next.board!==lastBoard){state.boardStamp=ts();lastBoard=next.board;}
+  if(persist){
+    state={...state,...next};
+    try{localStorage.setItem(storage,JSON.stringify(state));}catch{}
+  }
+  q('availableNames').replaceChildren(...v.ranked.map(p=>{const option=el('option');option.value=p.name;return option;}));
+  q('mine').textContent=v.mine.length?v.mine.map(p=>p.name).join('、'):'尚無。';
+  q('turn').textContent=v.myPick?(v.turn?'輪到你了':'目前是第 '+v.current+' 順位')+'。你的第 '+v.round+' 輪是總順位 #'+v.myPick+(v.nextPick?'，下一籤 #'+v.nextPick+'（中間 '+v.between+' 個選擇）。':'。'):'你在這場的籤已選完。';
+  q('summary').textContent=(state.demo?'模擬資料｜':'手動同步｜')+'球季 '+season+'–'+String(season+1).slice(-2)+'｜已記錄 '+board.length+' 選｜排名載入：'+format(state.poolStamp)+'｜選秀板更新：'+format(state.boardStamp)+'。'+(v.categories?'含 13 項預測。':'預測不足，僅依順位與位置。');
+  if(v.unmatched&&!q('outside').checked){notice('有 '+v.unmatched+' 位已選球員對不到排名。請確認拼字，或勾選「確實不在排名檔」，避免誤推已被選的人。');return;}
+  if(!state.demo&&!next.clock){notice('未填 Yahoo 目前順位，無法檢查是否漏選。使用建議前，以 Yahoo 當下的可選名單為準。');}
+  else notice(ack?(state.demo?'已更新模擬資料。':'已重算。可用性仍以 Yahoo 選秀房為準。'):'','success');
+  if(v.myPick)for(const [i,p] of v.ranked.slice(0,3).entries())q('results').append(card(p,i));
+  if(v.myPick&&!v.ranked.length)q('results').append(el('p','排名檔內沒有剩餘球員，請匯入更完整的排名。'));
+ }catch(e){notice(e.message);}
+}
+for(const k of ['season','teams','seat','rounds','clock','outside'])q(k).addEventListener('change',()=>run({persist:true}));
+function leaveDemo(){if(state.demo){state.demo=false;q('board').value='';q('clock').value='';q('outside').checked=false;state.boardStamp=null;}}
+q('pool').addEventListener('input',()=>{leaveDemo();q('results').replaceChildren();notice('排名已編輯，請重新載入。');});
+q('load').addEventListener('click',()=>run({ack:true,persist:true}));
+q('refresh').addEventListener('click',()=>run({ack:true,persist:true}));
+q('board').addEventListener('input',()=>{q('results').replaceChildren();notice('選秀板已編輯，請按「重算推薦」。');q('outside').checked=false;});
+q('rankFile').addEventListener('change',async()=>{
+ const f=q('rankFile').files?.[0];if(!f)return;
+ if(f.size>1000000){notice('排名檔案上限 1 MB。');return;}
+ try{const data=await f.text();leaveDemo();q('pool').value=data;run({ack:true,persist:true});}catch{notice('目前無法讀取檔案，可改成貼上。');}
+});
+function single(){
+ const name=q('single').value.trim();if(!name)return;
+ const names=q('board').value.split(/\r?\n/).filter(s=>s.trim());
+ try{
+  if(parseBoard(names.join('\n'),[]).some(p=>p.key===playerKey(name)))throw Error(name+' 已記在選秀板。');
+  q('board').value=[...names,name].join('\n');
+  q('single').value='';
+  q('clock').value=state.demo?String(names.length+2):'';
+  q('outside').checked=false;
+  run({ack:true,persist:true});
+ }catch(e){notice(e.message);}
+}
+q('single').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();single();}});
+q('add').addEventListener('click',single);
+q('undo').addEventListener('click',()=>{
+ const names=q('board').value.split(/\r?\n/).filter(s=>s.trim());names.pop();q('board').value=names.join('\n');
+ q('clock').value=state.demo?String(names.length+1):'';
+ q('outside').checked=false;run({ack:true,persist:true});
+});
+q('demo').addEventListener('click',()=>{
+ if(q('board').value.trim()&&!state.demo){notice('你已有真實選秀板，為保護紀錄，請不要載入模擬資料。');return;}
+ const rows=Array.from({length:42},(_,i)=>['模擬球員 '+(i+1),i+1,['PG','SG/SF','SF/PF','PF/C','C'][i%5],i+1,32-i%12,7-i%4,13-i%4,3-i%2,4-i%2,i%4,18-i%8,i%3,3+i%5,3+i%7,i%2,i%3,1+i%3,i%4].join(','));
+ q('pool').value='name,rank,position,adp,min,fgm,fga,ftm,fta,3ptm,pts,oreb,dreb,ast,st,blk,to,dd\n'+rows.join('\n');
+ q('teams').value='14';q('seat').value='13';q('rounds').value='11';
+ q('board').value=rows.slice(0,12).map((p,i)=>(i+1)+'. '+p.split(',')[0]).join('\n');
+ q('clock').value='13';state.demo=true;q('outside').checked=false;run({ack:true,persist:true});
+});
+run();
