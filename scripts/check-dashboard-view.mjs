@@ -167,4 +167,18 @@ league.Teams[2].Matchup.Data.Categories[2].OwnValue=null;await intervals.find(i=
 assert.equal(elements.comparisonScoreValue.textContent,'已確認 0 : 2');assert.match(elements.comparisonScoreDetail.textContent,/未確認 1 項/);assert.match(elements.comparisonScoreDetail.textContent,/不是完整總比分/);
 featureFailure=true;fixture=structuredClone(fixture);fixture.Sections.Budget.Data.FaabBalance=10;await intervals.find(i=>i.ms===300000).fn();await settled();assert.equal(elements.faabValue.textContent,'10');assert.equal(elements.historyRows.children.length,2);assert.match(elements.historyMeta.textContent,/保留上次資料與原時間/);assert.match(elements.weeklyScheduleMeta.textContent,/保留上次資料與原時間/);assert.match(elements.recommendationMeta.textContent,/保留上次報告/);
 assert.match(elements.comparisonState.textContent,/保留/);assert.match(elements.leagueMeta.textContent,/保留上次資料與原時間/);assert.match(elements.leagueTeamTitle.textContent,/Other Team/);
+// Select another league without replacing the current league's associated feed.
+elements.leagueYear.value='2027';elements.leagueCode.value='123456';elements.addLeague.click();
+assert.equal(elements.dashboardWorkspace.hidden,true);
+assert.equal(elements.leaguePick.value,'2027:123456');
+assert.match(elements.leagueHeader.textContent,/123456.*沒有本聯盟的補強建議/);
+await intervals.find(i=>i.ms===300000).fn();await settled();
+assert.match(elements.leagueHeader.textContent,/123456/);
+elements.leagueYear.value='2027';elements.leagueCode.value='https://invalid.example';elements.addLeague.click();
+assert.match(elements.leaguePickStatus.textContent,/純數字/);
+assert.equal(elements.dashboardWorkspace.hidden,true);
+elements.leaguePick.value='default';elements.leaguePick.events.change();
+assert.equal(elements.dashboardWorkspace.hidden,false);
+assert.doesNotMatch(elements.leagueHeader.textContent,/123456/);
+await settled();
 console.log('Dashboard runtime checks passed: nine tabs, isolated team selection and summary cards, current-week categories, separate qualified recommendations and team-specific watches, independent sources, preserved failures, safe text nodes, verified zero vs unknown.');

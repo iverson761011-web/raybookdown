@@ -65,3 +65,35 @@ test('mixed coverage is counted among remaining players and marked on each recom
  assert.match(ui.get('summary').textContent,/剩餘 9 人中 8 人使用 13 項預測/);
  assert.match(ui.get('results').children[0].children.map(x=>x.textContent).join(' '),/Rank only.*缺少完整 13 項預測/);
 });
+test('known league loads only published rules; different season and league codes never inherit them',async()=>{
+ const storage=new Map(), ui=await open(storage);
+ globalThis.location={href:'https://example.test/draft.html'};
+ const raw=readFileSync(new URL('../tests/fixtures/dashboard.json',import.meta.url),'utf8');
+ let resolve, requests=[];
+ globalThis.fetch=(url,options)=>{
+   requests.push([String(url),options]);
+   return new Promise(r=>{resolve=r;});
+ };
+ ui.get('leaguePick').value='default';
+ const pending=ui.event('leaguePick','change');
+ assert.equal(ui.get('draftWorkspace').hidden,true);
+ assert.deepEqual(requests.map(([url])=>url),['https://example.test/data/dashboard.json']);
+ assert.equal(requests[0][1].credentials,'omit');
+ ui.get('leagueYear').value='2027';
+ ui.get('leagueCode').value='123456';
+ ui.event('addLeague','click');
+ resolve({ok:true,text:async()=>raw});
+ await pending;
+ // A fetch started for a previous selection cannot overwrite the current one.
+ assert.match(ui.get('draftLeagueRules').textContent,/沒有可驗證的同步來源/);
+ assert.equal(ui.get('draftWorkspace').hidden,true);
+ assert.equal(requests.length,1);
+ const fresh=await open(storage);
+ assert.equal(fresh.get('leaguePick').value,'2027:123456');
+ assert.equal(fresh.get('draftWorkspace').hidden,true);
+ fresh.get('leagueYear').value='2026';fresh.get('leagueCode').value='123456';fresh.event('addLeague','click');
+ assert.deepEqual(fresh.get('leaguePick').children.map(o=>o.value),['practice','default','2027:123456','2026:123456']);
+ fresh.get('leaguePick').value='default';fresh.event('leaguePick','change');
+ resolve({ok:true,text:async()=>raw});await new Promise(r=>setImmediate(r));
+ assert.match(fresh.get('draftLeagueRules').textContent,/類別對戰.*沒有即時順位/);
+});

@@ -13,12 +13,23 @@
 .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}.analysis-box{padding:16px;border:1px solid #405775;border-radius:12px;background:#101c30}.analysis-box h3{margin:0 0 10px}.analysis-box p{line-height:1.8;margin:7px 0}.analysis-box ul{padding-left:20px;line-height:1.9}.league-select{min-width:min(100%,300px)}#leagueCategoryRows td:first-child{min-width:90px}#leagueRosterRows td:first-child{min-width:150px}@media(max-width:700px){.analysis-grid{grid-template-columns:1fr}.league-select{width:100%}}
 .watch-card{border-color:#79633c}
 </style>
-<script type="module" src="./dashboard.mjs"></script>
+<script type="module" src="./dashboard.mjs?v=3"></script>
 </head>
 <body>
 <header><div class="muted">YAHOO FANTASY BASKETBALL · 2026–27</div><h1>🏀 RayBookDown 戰情中心</h1><div class="muted" id="leagueHeader">Funny League 2026-27 · 正在讀取資料</div></header>
 <main class="wrap">
 <noscript>請啟用 JavaScript 以讀取公開資料；此頁不會登入 Yahoo 或接收登入憑證。</noscript>
+<section aria-label="聯盟切換">
+<div class="toolbar"><label for="leaguePick">選擇聯盟</label><select id="leaguePick"></select>
+<label for="leagueYear">球季起始年</label><input type="number" id="leagueYear" min="2026" max="2100" value="2026">
+<label for="leagueCode">Yahoo 聯盟代碼</label><input id="leagueCode" type="text" inputmode="numeric" maxlength="12" autocomplete="off" placeholder="輸入 League ID">
+<button class="btn" id="addLeague" type="button">新增／切換聯盟</button></div>
+<p id="leaguePickStatus" role="status" aria-live="polite"></p>
+<p>代碼只用來辨識聯盟，不會授權 Yahoo 存取。新增的代碼只存於這個瀏覽器；未連接的聯盟不顯示其他聯盟的建議。</p>
+<p class="section-note">已同步的聯盟可在下方「每日補強」查看建議；「球隊分析」切換的是同一聯盟內的球隊。</p>
+<p id="otherLeagueInfo" hidden><a href="./draft.html">前往選秀作戰室</a></p>
+</section>
+<div id="dashboardWorkspace">
 <div class="notice"><b>每日同步，各項資料分別標示時間。</b><br>雲端排定每日台灣時間 <b>06:30</b> 例行同步，另於 <b>12:00～18:00 每小時</b>檢查賽果。確認目標 NBA 比賽日全部完賽且資料足夠後，才更新補強推薦。排程可能延遲，實際時間請看各頁來源。網頁每 <b>5 分鐘</b> 檢查公開資料檔；「立即檢查」只讀取檔案，不會重新登入或啟動雲端工作。<div id="loadSummary" class="feed-state" aria-live="polite">正在檢查完整儀表板資料…</div></div>
 <div class="cards">
 <div class="card"><div class="muted" id="scoreLabel">當前週類別比分</div><div class="number" id="scoreValue">未知</div><small id="scoreDetail">對手與比分尚未取得</small></div>
@@ -43,6 +54,6 @@
 <section class="panel" id="settings" hidden>
 <div class="notice"><b>從來源刷新比分、數據與自由市場</b><p>這會使用既有的安全雲端同步。請開啟 GitHub，選擇 main 並按 Run workflow，再回到本站檢查結果。只開啟連結尚未啟動刷新。</p><div class="toolbar"><a class="btn primary" id="sourceRefreshOpen" href="https://github.com/iverson761011-web/raybookdown/actions/workflows/daily-update.yml" target="_blank" rel="noopener noreferrer">開啟雲端來源刷新 ↗</a><button class="btn" id="sourceRefreshCheck" disabled>檢查刷新結果</button><a id="sourceRefreshRun" href="https://github.com/iverson761011-web/raybookdown/actions/workflows/daily-update.yml" target="_blank" rel="noopener noreferrer">查看雲端同步頁 ↗</a></div><p id="sourceRefreshStatus" class="section-meta" role="status" aria-live="polite">尚未要求來源刷新。</p><table><thead><tr><th>來源</th><th>本次狀態</th><th>來源讀取時間（台灣）</th><th>來源最後更新（台灣）</th></tr></thead><tbody id="sourceRefreshRows"></tbody></table><p class="section-note">成功表示已重新讀取來源；上游可能延遲。來源最後更新未提供時仍標示未知。下方「立即檢查快照」只重讀公開檔案。</p></div>
 <h2>資料更新與計分規則</h2><p class="section-note">每日雲端同步會更新各項公開快照。網頁只讀取公開 JSON，不接收、保存或交換任何登入憑證。</p><div class="toolbar"><input id="feedUrl" class="feed-input" placeholder="data/dashboard.json" aria-label="公開儀表板 JSON 網址"><button class="btn primary" id="saveFeed">儲存網址</button><button class="btn" id="resetFeed">恢復預設</button><button class="btn" id="syncNow">立即檢查快照</button></div><p id="syncStatus" class="feed-state" aria-live="polite">準備檢查完整儀表板 JSON</p><div class="toolbar"><button class="btn" id="export">匯出公開資料</button><a href="https://github.com/iverson761011-web/raybookdown/actions/workflows/daily-update.yml" target="_blank" rel="noopener noreferrer">查看雲端同步紀錄 ↗</a></div><p id="actionStatus" class="readonly" aria-live="polite">此頁為只讀儀表板，不會修改 Yahoo 陣容。</p><h3>聯盟與計分規則</h3><div class="section-meta" id="rulesMeta">規則來源時間未知</div><div class="rule-grid"><table><thead><tr><th>規則</th><th>來源值</th></tr></thead><tbody id="ruleRows"></tbody></table><table><thead><tr><th>陣容欄位</th><th>數量</th></tr></thead><tbody id="slotRows"></tbody></table></div><p id="rawRules" class="section-note"></p><p class="section-note">未提供的完整類別設定、加權、獎勵門檻及 Keeper 成本均為未知。當週比分可顯示來源回傳的比較項目，但不據此補造規則。</p></section>
-</main>
-<footer>RayBookDown · Funny League 2026-27<br>Flaim／Yahoo 與 NBA 官方來源分別標時 · 所有缺失資料均為未知</footer>
+</div></main>
+<footer>RayBookDown 戰情中心<br>Flaim／Yahoo 與 NBA 官方來源分別標時 · 所有缺失資料均為未知</footer>
 </body></html>
