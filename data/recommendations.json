@@ -1,6 +1,6 @@
 {
   "SchemaVersion": 1,
-  "Status": "insufficient_data",
+  "Status": "waiting",
   "GeneratedAtUtc": "2026-12-07T15:38:16.408Z",
   "ReportDateET": "2026-12-06",
   "Strategy": "aggressive_week",
@@ -31,7 +31,7 @@
       "SampleGames7": 3,
       "SampleGames14": 6,
       "RemainingGames": null,
-      "Review": "保留：Yahoo標示不可丟棄",
+      "Review": "保留：目前Yahoo標示不可丟棄；原報告表現比較未重算。",
       "Reasons": [
         "本週剩餘排定場次尚未完整核實。",
         "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
@@ -147,7 +147,7 @@
       "SampleGames7": 3,
       "SampleGames14": 6,
       "RemainingGames": null,
-      "Review": "保留：Yahoo標示不可丟棄",
+      "Review": "保留：目前Yahoo標示不可丟棄；原報告表現比較未重算。",
       "Reasons": [
         "本週剩餘排定場次尚未完整核實。",
         "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
@@ -202,6 +202,24 @@
     }
   ],
   "Sources": [
+    {
+      "Name": "本次Flaim / Yahoo候選現況核對 Roster",
+      "RetrievedAtUtc": "2026-12-07T23:28:11.131Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": null
+    },
+    {
+      "Name": "本次Flaim / Yahoo候選現況核對 Market",
+      "RetrievedAtUtc": "2026-12-07T23:28:14.714Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": null
+    },
+    {
+      "Name": "本次NBA官方傷勢候選現況核對",
+      "RetrievedAtUtc": "2026-12-07T23:27:58.337Z",
+      "SourceUpdatedAtUtc": "2026-12-07T23:15:00.000Z",
+      "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_15PM.pdf"
+    },
     {
       "Name": "Flaim / Yahoo Roster",
       "RetrievedAtUtc": "2026-12-07T15:37:53.278Z",
@@ -645,6 +663,8 @@
     "以下為7/14日樣本與排定場次的情境估算，非實際出賽或類別勝率保證。",
     "對手後續增量、可用欄位、每週Add餘額與操作合法性仍需在Yahoo確認。",
     "本週剩餘Add未知或來源已過期；沒有從每週上限或觀察交易筆數推算可用額度。",
-    "Yahoo對戰週起訖與時區未核實；場次僅採標示的台灣日曆週，不宣稱等同Yahoo計次期間。"
+    "Yahoo對戰週起訖與時區未核實；場次僅採標示的台灣日曆週，不宣稱等同Yahoo計次期間。",
+    "目前目標美東2026-12-07尚未全部完賽；保留美東2026-12-06舊報告與原產生時間，未當作新完賽建議。",
+    "等待期間只另行核對目前持有／取得狀態、官方傷勢與保護標記；原GeneratedAtUtc、報告日期、樣本、剩餘場次及表現估算均未更新，也未產生新排序。"
   ]
 }
