@@ -314,7 +314,7 @@ function Read-FlaimTeamToolData {
 function Read-FlaimTeamContext {
     param(
         [object]$Context, [Collections.IDictionary]$Tools, [Collections.IDictionary]$Data,
-        [string]$LeagueName, [string]$TeamName, [int]$SeasonYear
+        [string]$LeagueName, [string]$TeamName, [int]$SeasonYear, [string]$ExpectedLeagueKey
     )
     $matches = [Collections.Generic.List[object]]::new()
     foreach ($league in $Data['allLeagues']) {
@@ -323,6 +323,7 @@ function Read-FlaimTeamContext {
             -not $league.ContainsKey('platform') -or $league['platform'] -cne 'yahoo' -or
             -not $league.ContainsKey('leagueName') -or $league['leagueName'] -cne $LeagueName -or
             -not $league.ContainsKey('seasonYear') -or [string]$league['seasonYear'] -cne [string]$SeasonYear) { continue }
+        if ($ExpectedLeagueKey -and (-not $league.ContainsKey('leagueId') -or $league['leagueId'] -cne $ExpectedLeagueKey)) { continue }
         $matches.Add($league)
     }
     if ($matches.Count -eq 0) { Stop-FlaimDataFailure 'LeagueNotFound' }
@@ -453,7 +454,7 @@ function Read-FlaimTeamContext {
 function Invoke-FlaimDataTest {
     param(
         [object]$Session, [int]$Seconds = 30, [switch]$ReadTeam,
-        [string]$LeagueName = 'Funny League 2026-27', [string]$TeamName = 'RayBookDown', [int]$SeasonYear = 2026
+        [string]$LeagueName = 'Funny League 2026-27', [string]$TeamName = 'RayBookDown', [int]$SeasonYear = 2026, [string]$ExpectedLeagueKey
     )
     $ErrorActionPreference = 'Stop'
     $VerbosePreference = 'SilentlyContinue'
@@ -582,7 +583,7 @@ function Invoke-FlaimDataTest {
             Stop-FlaimDataFailure 'SessionReadError'
         }
         if ($data['allLeagues'].Count -gt 1000) { Stop-FlaimDataFailure 'ResponseTooLarge' }
-        if ($ReadTeam) { return Read-FlaimTeamContext $context $tools $data $LeagueName $TeamName $SeasonYear }
+        if ($ReadTeam) { return Read-FlaimTeamContext $context $tools $data $LeagueName $TeamName $SeasonYear $ExpectedLeagueKey }
         $leagues = [Collections.Generic.List[object]]::new()
         foreach ($league in $data['allLeagues']) {
             if ($league -isnot [Collections.IDictionary] -or -not $league.ContainsKey('sport')) { continue }

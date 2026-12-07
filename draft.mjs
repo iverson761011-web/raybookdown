@@ -1,4 +1,6 @@
-import {initLeagueSwitch,DEFAULT_LEAGUE} from './league-switch.mjs?v=2';
+import {SECOND_BUNDLE} from './league-targets.mjs';
+import {normalizeSecondBundle} from './league-bundle.mjs';
+import {initLeagueSwitch,DEFAULT_LEAGUE} from './league-switch.mjs?v=3';
 import {normalizeDashboard} from './dashboard-model.mjs';
 import {analyzeDraft,parseBoard,parsePool,playerKey} from './draft-model.mjs?v=2';
 const q=id=>document.getElementById(id);
@@ -119,22 +121,23 @@ initLeagueSwitch({page:'draft',onSelect:async entry=>{
  const selected=++leagueGeneration;
  q('draftWorkspace').hidden=entry.key!=='practice';
  const leagueRules=q('draftLeagueRules');
- if(entry.code){
+ if(entry.code&&!entry.synced){
    leagueRules.textContent='這個聯盟還沒有可驗證的同步來源，不會沿用別的聯盟規則、順位或推薦。';
    return;
  }
- if(entry.key!==DEFAULT_LEAGUE.key){
+ if(entry.key!==DEFAULT_LEAGUE.key&&!entry.synced){
    leagueRules.textContent='此處可試跑；試跑資料與聯盟資料分開。';
    run();
    return;
  }
  leagueRules.textContent='正在讀取已同步的聯盟規則…';
  try{
-   const res=await fetch(new URL('./data/dashboard.json',location.href),{cache:'no-store',credentials:'omit',redirect:'error',referrerPolicy:'no-referrer'});
+   const res=await fetch(new URL(entry.synced?SECOND_BUNDLE:'./data/dashboard.json',location.href),{cache:'no-store',credentials:'omit',redirect:'error',referrerPolicy:'no-referrer'});
    if(!res.ok)throw Error('Unavailable');
    const text=await res.text();
    if(text.length>1048576)throw Error('Large response');
-   const snapshot=normalizeDashboard(JSON.parse(text));
+   const raw=JSON.parse(text);
+   const snapshot=entry.synced?normalizeSecondBundle(raw).dashboard:normalizeDashboard(raw);
    const rules=snapshot.Sections.Rules;
    if(!rules.Data||!['ok','partial'].includes(rules.Status))throw Error('Rules unavailable');
    if(selected!==leagueGeneration)return;

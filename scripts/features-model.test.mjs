@@ -36,3 +36,5 @@ test('league source errors cannot carry a false fresh read time or stale data ob
 import './draft-model.test.mjs';
 
 import './draft-view.test.mjs';
+
+import './second-league.test.mjs';

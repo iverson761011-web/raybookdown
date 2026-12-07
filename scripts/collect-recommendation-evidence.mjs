@@ -3,7 +3,7 @@ import path from 'node:path';
 import fs from 'node:fs/promises';
 import { spawn } from 'node:child_process';
 import { addDays, taipeiDate, officialNoGamesDay, visibleOfficialText } from './update-nba-schedule.mjs';
-import { normalizeDashboard } from '../dashboard-model.mjs';
+import { TARGET, normalizeDashboard } from '../dashboard-model.mjs';
 
 const HOSTS = new Set(['nba.com','www.nba.com','cdn.nba.com','official.nba.com','ak-static.cms.nba.com']);
 const MAX_BYTES = 12 * 1024 * 1024;
@@ -143,8 +143,8 @@ async function parallel(items,limit,operation) {
 }
 
 /** Limit the public feed to current observed full names, without inferring NBA teams or nicknames. */
-export function scopePlayerGames(rawDashboard, rows, {expectedTeam='RayBookDown'}={}) {
- const dashboard=normalizeDashboard(rawDashboard,{expectedTeam}),sections=dashboard.Sections;
+export function scopePlayerGames(rawDashboard, rows, {expectedTarget=TARGET,expectedTeam=expectedTarget.Team}={}) {
+ const dashboard=normalizeDashboard(rawDashboard,{expectedTarget,expectedTeam}),sections=dashboard.Sections;
  const names=[...new Set(['Roster','Market'].flatMap(key=>(sections[key]?.Data?.Players??[]).map(p=>p.Player)))];
  const selected=new Map(names.map(name=>[normalizePlayerName(name),name]));
  const candidates=new Map([...selected.keys()].map(key=>[key,[]]));

@@ -1,3 +1,4 @@
+import {SECOND_PROFILE} from './league-targets.mjs';
 // User-entered league codes stay in this browser; they are not authorization.
 const KEY='raybookdown:league-list:v1';
 export const DEFAULT_LEAGUE=Object.freeze({key:'default',name:'Funny League 2026–27',season:'2026'});
@@ -10,7 +11,7 @@ export function leagueEntry(season, code){
 export function initLeagueSwitch({page,onSelect,storage=globalThis.localStorage}){
  const get=id=>document.getElementById(id);
  const select=get('leaguePick'),status=get('leaguePickStatus');
- const builtin=page==='draft'?[PRACTICE,DEFAULT_LEAGUE]:[DEFAULT_LEAGUE];
+ const builtin=page==='draft'?[PRACTICE,DEFAULT_LEAGUE,SECOND_PROFILE]:[DEFAULT_LEAGUE,SECOND_PROFILE];
  const activeKey=KEY+':'+page, sharedKey=KEY+':active';
  const quick=get('leagueQuick'),dropdown=get('leagueDropdown'),addForm=get('newLeague');
  const chips=new Map();
@@ -21,7 +22,7 @@ export function initLeagueSwitch({page,onSelect,storage=globalThis.localStorage}
    saved=[...new Map(saved.map(e=>[e.key,e])).values()];
    active=storage.getItem(sharedKey)??storage.getItem(activeKey);
  }catch{}
- const entries=()=>[...builtin,...saved];
+ const entries=()=>[...builtin,...saved.filter(item=>!builtin.some(known=>known.key===item.key))];
  const initial=entries().find(e=>e.key===active)??builtin[0];
  function draw(entry){
    select.replaceChildren(...entries().map(item=>{
@@ -48,13 +49,15 @@ export function initLeagueSwitch({page,onSelect,storage=globalThis.localStorage}
        if(entry.key!==PRACTICE.key)storage.setItem(sharedKey,entry.key);
      }catch{}
    }
-   status.textContent=entry.code?'已儲存代碼，尚未連接此聯盟資料。':entry.name;
+   status.textContent=entry.code&&!entry.synced?'已儲存代碼，尚未連接此聯盟資料。':entry.name;
    onSelect(entry);
  }
  function add(){
-   const item=leagueEntry(get('leagueYear').value,get('leagueCode').value);
+   let item=leagueEntry(get('leagueYear').value,get('leagueCode').value);
    if(!item){status.textContent='請輸入球季起始年，以及 Yahoo 設定頁上的純數字聯盟代碼。';return;}
-   if(!saved.some(e=>e.key===item.key)){
+   const predefined=builtin.find(e=>e.key===item.key);
+   if(predefined)item=predefined;
+   if(!predefined&&!saved.some(e=>e.key===item.key)){
      if(saved.length>=25){status.textContent='此瀏覽器已儲存 25 個聯盟。';return;}
      saved.push(item);
      try{storage.setItem(KEY,JSON.stringify(saved.map(({code,season})=>({code,season}))));}catch{}

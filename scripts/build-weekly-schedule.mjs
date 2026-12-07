@@ -1,3 +1,4 @@
+import {TARGET} from '../dashboard-model.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -115,10 +116,10 @@ export function aggregateTeamWeek(result,{period,now=new Date(),sourceUrls=[]}={
   const any=teams.some(t=>t.VerifiedGames.length),status=coverage?'ok':any?'partial':'unavailable';
   return {SchemaVersion:1,Status:status,Source:'NBA official schedule',CheckedAtUtc:now.toISOString(),RetrievedAtUtc:status==='unavailable'?null:now.toISOString(),SourceUpdatedAtUtc:null,ErrorType:coverage?null:status==='partial'?'WeekScheduleCoverageIncomplete':'OfficialWeekScheduleUnavailable',...period,TimeZone:'Asia/Taipei',CoverageVerified:coverage,UnavailableDates:[...unavailable].sort(),UnknownTeams:[...unknown].sort(),TeamCatalogSourceUrl:TEAM_CATALOG_SOURCE,TeamCodeAliases:{...TEAM_CODE_ALIASES},SourceUrls:[...urls].sort(),Teams:teams};
 }
-export async function buildWeeklySchedule(dashboardPath,{now=new Date(),collect=collectSchedule,yahooBounds=null}={}){
+export async function buildWeeklySchedule(dashboardPath,{now=new Date(),collect=collectSchedule,yahooBounds=null,expectedTarget=TARGET}={}){
   const bytes=await fs.readFile(dashboardPath);if(bytes.length>1048576)problem('InvalidDashboard');
   let dashboard;try{dashboard=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes));}catch{problem('InvalidDashboard');}
-  if(dashboard?.SchemaVersion!==2||dashboard.League!=='Funny League 2026-27'||dashboard.Team!=='RayBookDown'||dashboard.Platform!=='yahoo'||!Number.isInteger(dashboard.Season)||!dashboard.Sections)problem('InvalidDashboard');
+  if(dashboard?.SchemaVersion!==2||Object.entries(expectedTarget).some(([key,value])=>dashboard[key]!==value)||!dashboard.Sections)problem('InvalidDashboard');
   const period=determineWeekPeriod(dashboard,{now,yahooBounds});
   const days=(Date.parse(period.RangeEndDateTaipei)-Date.parse(period.RangeStartDateTaipei))/DAY+1,sources=[];
   let result;
