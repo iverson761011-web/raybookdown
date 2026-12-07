@@ -7,6 +7,10 @@ param(
     [string]$HistoryOutputPath,
     [string]$LeagueOutputPath,
     [ValidateRange(5,120)][int]$RequestTimeoutSeconds = 30,
+    [string]$LeagueName = 'Funny League 2026-27',
+    [string]$TeamName = 'RayBookDown',
+    [int]$SeasonYear = 2026,
+    [string]$ExpectedLeagueKey,
     [switch]$FunctionsOnly
 )
 
@@ -342,12 +346,13 @@ function Read-FDDLeague {
 
 # Callback used by the imported, tested transport initializer.
 function Read-FlaimTeamContext {
-    param([object]$Context,[Collections.IDictionary]$Tools,[Collections.IDictionary]$Data,[string]$LeagueName,[string]$TeamName,[int]$SeasonYear)
+    param([object]$Context,[Collections.IDictionary]$Tools,[Collections.IDictionary]$Data,[string]$LeagueName,[string]$TeamName,[int]$SeasonYear,[string]$ExpectedLeagueKey)
     $allLeagues=Get-FDDArray (Get-FDDField $Data 'allLeagues') 1000
     $matches=@($allLeagues | Where-Object {
         (Get-FDDField $_ 'platform') -ceq 'yahoo' -and (Get-FDDField $_ 'sport') -ceq 'basketball' -and
         (Get-FDDField $_ 'leagueName') -ceq $LeagueName -and (Get-FDDField $_ 'teamName') -ceq $TeamName -and
-        [string](Get-FDDField $_ 'seasonYear') -ceq [string]$SeasonYear
+        [string](Get-FDDField $_ 'seasonYear') -ceq [string]$SeasonYear -and
+        (-not $ExpectedLeagueKey -or (Get-FDDField $_ 'leagueId') -ceq $ExpectedLeagueKey)
     })
     if ($matches.Count -ne 1) { Stop-FlaimDataFailure 'LeagueNotFound' }
     $selected=$matches[0]
@@ -494,7 +499,7 @@ function Assert-FDDNoCredentials {
     }
 }
 function Invoke-FlaimDashboardExport {
-    param([object]$Session,[string]$Destination,[int]$Seconds=30,[string]$HistoryDestination,[string]$LeagueDestination)
+    param([object]$Session,[string]$Destination,[int]$Seconds=30,[string]$HistoryDestination,[string]$LeagueDestination,[string]$LeagueName='Funny League 2026-27',[string]$TeamName='RayBookDown',[int]$SeasonYear=2026,[string]$ExpectedLeagueKey)
     $ErrorActionPreference='Stop';$VerbosePreference='SilentlyContinue';$DebugPreference='SilentlyContinue';$ProgressPreference='SilentlyContinue'
     $script:FDDLabels=[Collections.Generic.List[string]]::new();$temporary=$null;$snapshot=$null;$json=$null;$historyTemporary=$null;$historyFull=$null;$historyJson=$null
     $script:FDDReadHistory=-not [string]::IsNullOrWhiteSpace($HistoryDestination);$script:FDDHistory=$null;$script:FDDHistoryBounds=$null
@@ -512,7 +517,7 @@ function Invoke-FlaimDashboardExport {
             $leagueFull=[IO.Path]::GetFullPath($LeagueDestination);$leagueFolder=[IO.Path]::GetDirectoryName($leagueFull)
             if ([IO.Path]::GetExtension($leagueFull) -ine '.json' -or -not [IO.Directory]::Exists($leagueFolder) -or $leagueFull -ieq $full -or ($script:FDDReadHistory -and $leagueFull -ieq $historyFull)) {Stop-FlaimDataFailure 'InvalidOutputPath'}
         }
-        $snapshot=Invoke-FlaimDataTest -Session $Session -Seconds $Seconds -ReadTeam -LeagueName 'Funny League 2026-27' -TeamName 'RayBookDown' -SeasonYear 2026
+        $snapshot=Invoke-FlaimDataTest -Session $Session -Seconds $Seconds -ReadTeam -LeagueName $LeagueName -TeamName $TeamName -SeasonYear $SeasonYear -ExpectedLeagueKey $ExpectedLeagueKey
         if ($snapshot -isnot [Collections.IDictionary] -or (Get-FDDField $snapshot 'SchemaVersion') -ne 2) {Stop-FlaimDataFailure 'DashboardReadFailed'}
         Assert-FDDNoCredentials $Session $snapshot
         if ($script:FDDReadHistory) {
@@ -562,4 +567,4 @@ function Invoke-FlaimDashboardExport {
     }
 }
 
-if (-not $FunctionsOnly) {Invoke-FlaimDashboardExport -Session $Session -Destination $OutputPath -Seconds $RequestTimeoutSeconds -HistoryDestination $HistoryOutputPath -LeagueDestination $LeagueOutputPath}
+if (-not $FunctionsOnly) {Invoke-FlaimDashboardExport -Session $Session -Destination $OutputPath -Seconds $RequestTimeoutSeconds -HistoryDestination $HistoryOutputPath -LeagueDestination $LeagueOutputPath -LeagueName $LeagueName -TeamName $TeamName -SeasonYear $SeasonYear -ExpectedLeagueKey $ExpectedLeagueKey}

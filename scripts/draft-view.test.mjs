@@ -93,7 +93,7 @@ test('known league loads only published rules; different season and league codes
  assert.equal(fresh.get('leaguePick').value,'2027:123456');
  assert.equal(fresh.get('draftWorkspace').hidden,true);
  fresh.get('leagueYear').value='2026';fresh.get('leagueCode').value='123456';fresh.event('addLeague','click');
- assert.deepEqual(fresh.get('leaguePick').children.map(o=>o.value),['practice','default','2027:123456','2026:123456']);
+ assert.deepEqual(fresh.get('leaguePick').children.map(o=>o.value),['practice','default','2026:287407','2027:123456','2026:123456']);
  fresh.get('leaguePick').value='default';fresh.event('leaguePick','change');
  resolve({ok:true,text:async()=>raw});await new Promise(r=>setImmediate(r));
  assert.match(fresh.get('draftLeagueRules').textContent,/類別對戰.*沒有即時順位/);
@@ -106,7 +106,7 @@ test('league button switches in one tap and updates selection shared with the da
  assert.equal(ui.get('leagueDropdown').hidden,true);
  assert.equal(ui.get('leagueQuick').hidden,false);
  assert.equal(ui.get('leagueCode').value,'');
- const [, , oldLeague, newLeague]=ui.get('leagueQuick').children;
+ const [, , , oldLeague, newLeague]=ui.get('leagueQuick').children;
  assert.equal(oldLeague.attributes['aria-pressed'],'true');
  newLeague.handlers.get('click')();
  assert.equal(newLeague.attributes['aria-pressed'],'true');
@@ -128,5 +128,5 @@ test('adding a league closes its input form and switches overflow to the full li
  assert.equal(ui.get('leagueQuick').hidden,true);
  assert.equal(ui.get('leagueDropdown').hidden,false);
  assert.equal(ui.get('leaguePick').value,'2027:987');
- assert.equal(ui.get('leaguePick').children.length,6);
+ assert.equal(ui.get('leaguePick').children.length,7);
 });

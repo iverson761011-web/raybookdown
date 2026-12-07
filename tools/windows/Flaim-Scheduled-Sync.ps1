@@ -105,7 +105,7 @@ function Export-FlaimScheduledData {
 }
 function Publish-FlaimPublicFile {
     param([string]$RelativePath, [byte[]]$Bytes, [Security.SecureString]$RepositoryToken)
-    $publicPaths = @('data/dashboard.json','data/team.json','data/matchup-history.json','data/team-week-schedule.json','data/recommendations.json','data/recommendation-evidence.json','data/recommendation-history.json','data/league-teams.json','data/league-analysis.json')
+    $publicPaths = @('data/dashboard.json','data/team.json','data/matchup-history.json','data/team-week-schedule.json','data/recommendations.json','data/recommendation-evidence.json','data/recommendation-history.json','data/league-teams.json','data/league-analysis.json','data/second-league/bundle.json')
     if ($publicPaths -cnotcontains $RelativePath) { Stop-FlaimCloudFailure 'InvalidSnapshot' }
     $endpoint = 'repos/iverson761011-web/raybookdown/contents/' + $RelativePath
     $sha = Invoke-FlaimGh -GhArguments @('api',$endpoint,'-H','Accept:application/vnd.github.object+json','--jq','.sha') -Token $RepositoryToken -ReturnOutput
@@ -145,6 +145,18 @@ function Publish-FlaimScheduledData {
         $legacyBytes = [Text.UTF8Encoding]::new($false).GetBytes((ConvertTo-Json -InputObject $legacy -Depth 12))
         Publish-FlaimPublicFile 'data/team.json' $legacyBytes $RepositoryToken
     }
+}
+
+function Publish-FlaimSecondLeague {
+    param([object]$Session,[string]$Root,[Security.SecureString]$RepositoryToken)
+    $folder = Join-Path $Root 'data\second-league'
+    $bundle = Join-Path $folder 'bundle.json'
+    if (-not [IO.File]::Exists($bundle)) { return }
+    $staged = Join-Path $folder 'private-build-input.json'
+    $summary = & (Join-Path $PSScriptRoot 'Flaim-Export-Dashboard.ps1') -Session $Session -OutputPath $staged -LeagueName 'knsh fantasy' -TeamName "ZH's NO.1 TEAM" -SeasonYear 2026 -ExpectedLeagueKey '478.l.287407'
+    if ($summary.Exported -ne $true) { Stop-FlaimCloudFailure 'SecondLeagueExportFailed' }
+    Invoke-FlaimPublicNode (Join-Path $Root 'scriptsuild-second-league.mjs') $staged 'SecondLeagueBuildFailed'
+    Publish-FlaimPublicFile 'data/second-league/bundle.json' ([IO.File]::ReadAllBytes($bundle)) $RepositoryToken
 }
 
 function Invoke-FlaimScheduledSync {
@@ -194,11 +206,19 @@ function Invoke-FlaimScheduledSync {
         if ($export.Exported -ne $true) { Stop-FlaimCloudFailure 'DataExportFailed' }
         $stage = 'PublishPublicData'
         Publish-FlaimScheduledData $target $RepositoryToken
+        $secondState = 'ok'
+        try { Publish-FlaimSecondLeague $session $Root $RepositoryToken }
+        catch {
+            $secondState = 'unavailable'
+            $secondKind = $_.Exception.Data['CloudKind']
+            if (@('SecondLeagueExportFailed','SecondLeagueBuildFailed','GitHubCommandFailed','InvalidSnapshot','NodeCommandTimeout','NodeLaunchFailed') -ccontains $secondKind) { $secondState = $secondKind }
+            Write-Warning ('Second league was not published; existing snapshots retained. ErrorType=' + $secondState)
+        }
         return [pscustomobject]@{
             Synced = $true; CredentialStateSaved = $true; PlayerCount = $export.PlayerCount
             DataQuality = $(if ($null -ne $export.PSObject.Properties['SectionErrors'] -and @($export.SectionErrors).Count -gt 0) { 'partial' } else { 'complete' })
             SectionWarnings = $(if ($null -ne $export.PSObject.Properties['SectionErrors']) { @($export.SectionErrors) } else { @() })
-            ErrorType = $null; NextAction = 'Complete'
+            ErrorType = $null; NextAction = 'Complete'; SecondLeagueStatus = $secondState
         }
     }
     catch {

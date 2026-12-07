@@ -5,7 +5,7 @@ import {fileURLToPath} from 'node:url';
 import {normalizePlayerName} from './collect-recommendation-evidence.mjs';
 import {resolveTeam} from './build-weekly-schedule.mjs';
 import {addDays,taipeiDate} from './update-nba-schedule.mjs';
-import {normalizeDashboard} from '../dashboard-model.mjs';
+import {TARGET,normalizeDashboard} from '../dashboard-model.mjs';
 import {normalizeRecommendations} from '../features-model.mjs';
 
 const DAY=86400000,HOUR=3600000;
@@ -219,10 +219,10 @@ function sourcesFor(report,dashboard,evidence,week,reportDate){
   const seen=new Set();for(const row of [...(evidence?.PlayerGames??[])].filter(r=>/^002\d{7}$/.test(r?.GameId??'')&&date(r?.DateET)&&r.DateET<=reportDate&&r.DateET>=addDays(reportDate,-27)&&(!time(r.RetrievedAtUtc)||Date.parse(r.RetrievedAtUtc)<=Date.parse(report.GeneratedAtUtc))).sort((a,b)=>b.DateET.localeCompare(a.DateET))){const url=sourceUrl(row.SourceUrl);if(url&&!seen.has(url)){seen.add(url);sources.push({Name:'NBA官方比賽統計',RetrievedAtUtc:time(row.RetrievedAtUtc),SourceUpdatedAtUtc:null,Url:url});if(seen.size>=64)break;}}
   report.Sources=sources;
 }
-export function generateRecommendations({dashboard,evidence,week,previous=null,now=new Date(),targetTeamName='RayBookDown',previousTeamName=null,emphasisCategories=[]}={}){
+export function generateRecommendations({dashboard,evidence,week,previous=null,now=new Date(),targetIdentity=TARGET,targetTeamName=targetIdentity.Team,previousTeamName=null,emphasisCategories=[]}={}){
   const report=baseReport(evidence,week,now),target=date(evidence?.TargetNbaDateET);
-  if(!clean(targetTeamName,200)||dashboard?.League!=='Funny League 2026-27'||dashboard?.Team!==targetTeamName||dashboard?.Platform!=='yahoo'||dashboard?.Season!==2026||!target||target>etDate(now)){report.Status='unavailable';report.Reasons=['聯盟、所選球隊或官方目標日期無法核實；未使用未來資料。'];return report;}
-  if(previousTeamName!==null&&previousTeamName!==targetTeamName||targetTeamName!=='RayBookDown'&&previousTeamName!==targetTeamName)previous=null;
+  if(!clean(targetTeamName,200)||dashboard?.League!==targetIdentity.League||dashboard?.Team!==targetTeamName||dashboard?.Platform!==targetIdentity.Platform||dashboard?.Season!==targetIdentity.Season||!target||target>etDate(now)){report.Status='unavailable';report.Reasons=['聯盟、所選球隊或官方目標日期無法核實；未使用未來資料。'];return report;}
+  if(previousTeamName!==null&&previousTeamName!==targetTeamName||targetTeamName!==targetIdentity.Team&&previousTeamName!==targetTeamName)previous=null;
   const allowance=addAllowance(dashboard,now);
   let reportDate=target,backfilled=false;
   if(evidence?.Day?.Status==='waiting'){
