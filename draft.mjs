@@ -1,4 +1,4 @@
-import {initLeagueSwitch,DEFAULT_LEAGUE} from './league-switch.mjs?v=1';
+import {initLeagueSwitch,DEFAULT_LEAGUE} from './league-switch.mjs?v=2';
 import {normalizeDashboard} from './dashboard-model.mjs';
 import {analyzeDraft,parseBoard,parsePool,playerKey} from './draft-model.mjs?v=2';
 const q=id=>document.getElementById(id);

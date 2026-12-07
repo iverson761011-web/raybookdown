@@ -1,4 +1,4 @@
-import{initLeagueSwitch,DEFAULT_LEAGUE}from'./league-switch.mjs?v=1';
+import{initLeagueSwitch,DEFAULT_LEAGUE}from'./league-switch.mjs?v=2';
 import{initSourceRefresh}from'./source-refresh.mjs';
 import{buildWeekComparison,compareHistoricalTeams}from'./matchup-compare.mjs';
 import{normalizeDashboard,normalizeFeedUrl,normalizeSearch,sectionData,sectionState,formatTaipei,ageLabel,display,SECTION_NAMES}from'./dashboard-model.mjs';

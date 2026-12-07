@@ -11,13 +11,15 @@ export function initLeagueSwitch({page,onSelect,storage=globalThis.localStorage}
  const get=id=>document.getElementById(id);
  const select=get('leaguePick'),status=get('leaguePickStatus');
  const builtin=page==='draft'?[PRACTICE,DEFAULT_LEAGUE]:[DEFAULT_LEAGUE];
- const activeKey=KEY+':'+page;
+ const activeKey=KEY+':'+page, sharedKey=KEY+':active';
+ const quick=get('leagueQuick'),dropdown=get('leagueDropdown'),addForm=get('newLeague');
+ const chips=new Map();
  let saved=[],active;
  try {
    const raw=JSON.parse(storage.getItem(KEY)??'[]');
    if(Array.isArray(raw))saved=raw.slice(0,25).map(o=>leagueEntry(o?.season,o?.code)).filter(Boolean);
    saved=[...new Map(saved.map(e=>[e.key,e])).values()];
-   active=storage.getItem(activeKey);
+   active=storage.getItem(sharedKey)??storage.getItem(activeKey);
  }catch{}
  const entries=()=>[...builtin,...saved];
  const initial=entries().find(e=>e.key===active)??builtin[0];
@@ -26,10 +28,26 @@ export function initLeagueSwitch({page,onSelect,storage=globalThis.localStorage}
      const o=document.createElement('option');o.value=item.key;o.textContent=item.name;return o;
    }));
    select.value=entry.key;
+   const options=entries();
+   quick.hidden=options.length>5;dropdown.hidden=!quick.hidden;
+   if(chips.size!==options.length){
+     for(const item of options){
+       if(chips.has(item.key))continue;
+       const b=document.createElement('button');b.type='button';b.className='btn';b.textContent=item.name;
+       b.addEventListener('click',()=>choose(item,{save:true}));
+       chips.set(item.key,b);quick.append(b);
+     }
+   }
+   for(const [key,b] of chips)b.setAttribute('aria-pressed',String(key===entry.key));
  }
- function choose(entry){
+ function choose(entry,{save=false}={}){
    draw(entry);
-   try{storage.setItem(activeKey,entry.key);}catch{}
+   if(save){
+     try{
+       storage.setItem(activeKey,entry.key);
+       if(entry.key!==PRACTICE.key)storage.setItem(sharedKey,entry.key);
+     }catch{}
+   }
    status.textContent=entry.code?'已儲存代碼，尚未連接此聯盟資料。':entry.name;
    onSelect(entry);
  }
@@ -42,13 +60,15 @@ export function initLeagueSwitch({page,onSelect,storage=globalThis.localStorage}
      try{storage.setItem(KEY,JSON.stringify(saved.map(({code,season})=>({code,season}))));}catch{}
    }
    get('leagueCode').value='';
-   choose(item);
+   addForm.open=false;
+   choose(item,{save:true});
+   (quick.hidden?select:chips.get(item.key))?.focus?.();
  }
  get('addLeague').addEventListener('click',add);
  get('leagueCode').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();add();}});
  select.addEventListener('change',()=>{
    const entry=entries().find(e=>e.key===select.value);
-   if(entry)choose(entry);
+   if(entry)choose(entry,{save:true});
  });
  choose(initial);
 }
