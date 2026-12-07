@@ -34,3 +34,5 @@ test('league source errors cannot carry a false fresh read time or stale data ob
 
 // The same CI step also checks the separate draft recommendation view's model.
 import './draft-model.test.mjs';
+
+import './draft-view.test.mjs';

@@ -89,7 +89,7 @@ export function analyzeDraft({teams,seat,rounds,pool,board}){
     // An additional frontcourt option is useful as the starting lineup fills, not a first-round override.
     const bonus=isCenter(p)&&centers<2&&mine.length>=2&&known.length===mine.length?.18:0;
     const fit=z?labels.map((label,i)=>({label,val:z[i],weighted:weighted[i]})).sort((a,b)=>b.weighted-a.weighted):[];
-    return {...p,score:base+category+bonus,plus:fit.filter(v=>v.val>.3).slice(0,3).map(x=>x.label),minus:fit.filter(v=>v.val<-.3).slice(-2).map(x=>x.label),centerBonus:bonus>0,
+    return {...p,usedProjection:!!z,score:base+category+bonus,plus:fit.filter(v=>v.val>.3).slice(0,3).map(x=>x.label),minus:fit.filter(v=>v.val<-.3).slice(-2).map(x=>x.label),centerBonus:bonus>0,
       adpRisk:p.adp!==null&&nextPick!==null&&p.adp<nextPick};
   }).sort((a,b)=>b.score-a.score||a.rank-b.rank||a.name.localeCompare(b.name));
   return {current,myPick,nextPick,round:myPick?Math.ceil(myPick/teams):null,between:nextPick!==null&&myPick!==null?nextPick-myPick-1:null,turn:myPick===current,mine,centers,ranked,categories:!!projected,unmatched:board.filter(p=>!p.matched).length};
