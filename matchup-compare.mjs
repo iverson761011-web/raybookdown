@@ -135,3 +135,39 @@ export function buildWeekComparison({dashboard,league,ownSelectionKey,selectionK
  if(status==='ready'&&partial)status='partial';
  return{ownOptions,ownKey:ownTeam?.SelectionKey??null,ownName,options,selectedKey:selected?.SelectionKey??null,selectedName:selected?.Team??null,week,rows,comparisonScore,status,notes,ownSource:source(ownSection),otherSource:source(otherSection),ownOpponent:ownCurrent?text(own.Opponent):null,otherOpponent:otherCurrent?text(other.Opponent):null,ownScore:ownCurrent?own.OwnScore??null:null,otherScore:otherCurrent?other.OwnScore??null:null};
 }
+
+export function compareHistoricalTeams(week, preferredA, preferredB, userTeam) {
+ const pairs = week?.Pairs?.length ? week.Pairs : week?.Opponent ? [{
+  Home: userTeam, Away: week.Opponent, Categories: week.Categories, Status: week.Status
+ }] : [];
+ const sides = new Map(), duplicates = new Set();
+ for (const pair of pairs) {
+  for (const [name, reverse] of [[pair.Home,false],[pair.Away,true]]) {
+   if (!name) continue;
+   if (sides.has(name)) duplicates.add(name);
+   const categories = reverse ? pair.Categories.map(row => ({
+    ...row, OwnValue:row.OpponentValue, OpponentValue:row.OwnValue,
+    Result:({win:'loss',loss:'win',tie:'tie'})[row.Result] ?? null
+   })) : pair.Categories;
+   sides.set(name,{Categories:categories, status:pair.Status, opponent:reverse?pair.Home:pair.Away});
+  }
+ }
+ for (const name of duplicates) sides.delete(name);
+ const names = [...sides.keys()].sort((a,b)=>a.localeCompare(b,'zh-Hant'));
+ const a = sides.has(preferredA) ? preferredA : sides.has(userTeam) ? userTeam : names[0];
+ const available = names.filter(name=>name!==a);
+ const b = available.includes(preferredB) ? preferredB : available.includes(sides.get(a)?.opponent) ? sides.get(a).opponent : available[0];
+ const result = {names, available, a, b, rows:[], score:null};
+ if (!a || !b) return result;
+ const left = sides.get(a), right = sides.get(b);
+ const evidence = directionEvidence([...sides.values()].filter(side=>side.status!=='upcoming'));
+ const first = categoryMap(left.Categories,'own').rows, second = categoryMap(right.Categories,'other').rows;
+ const keys = new Set([...first.keys(),...second.keys(),...evidence.keys(),...categoryMap(week.Categories,'template').rows.keys()]);
+ for (const key of keys) {
+  const x = first.get(key), y = second.get(key), proof = evidence.get(key);
+  const outcome = categoryResult(x,y,proof,left.status!=='upcoming' && right.status!=='upcoming');
+  result.rows.push({label:x?.label??y?.label??proof?.label??'未知',left:x?.value,right:y?.value,result:outcome});
+ }
+ result.score = categoryScore(result.rows);
+ return result;
+}
