@@ -12,20 +12,24 @@
 .recommendation-card{border:1px solid #405775;border-radius:12px;padding:16px;margin:14px 0;background:#101c30}.recommendation-card h3{margin:0 0 8px;font-size:18px}.recommendation-card p{line-height:1.8;margin:8px 0}.recommendation-card ul{padding-left:21px;line-height:1.8}.recommendation-card .tag{margin:3px 6px 3px 0}.weekly-dates{min-width:175px}.source-line{margin:8px 0;overflow-wrap:anywhere}#weeklyTeamRows td:first-child{min-width:170px}#historyRows td:nth-child(2){min-width:150px}
 .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}.analysis-box{padding:16px;border:1px solid #405775;border-radius:12px;background:#101c30}.analysis-box h3{margin:0 0 10px}.analysis-box p{line-height:1.8;margin:7px 0}.analysis-box ul{padding-left:20px;line-height:1.9}.league-select{min-width:min(100%,300px)}#leagueCategoryRows td:first-child{min-width:90px}#leagueRosterRows td:first-child{min-width:150px}@media(max-width:700px){.analysis-grid{grid-template-columns:1fr}.league-select{width:100%}}
 .watch-card{border-color:#79633c}
+.league-quick{display:flex;flex-wrap:wrap;gap:8px}.league-quick[hidden]{display:none}.league-quick button{min-height:44px}.league-quick [aria-pressed="true"]{outline:2px solid #9ae6d5;outline-offset:-3px}.league-form{margin:12px 0}.league-form summary{cursor:pointer;width:fit-content;padding:8px 0}.league-form p{margin:8px 0}
 </style>
-<script type="module" src="./dashboard.mjs?v=3"></script>
+<script type="module" src="./dashboard.mjs?v=4"></script>
 </head>
 <body>
 <header><div class="muted">YAHOO FANTASY BASKETBALL · 2026–27</div><h1>🏀 RayBookDown 戰情中心</h1><div class="muted" id="leagueHeader">Funny League 2026-27 · 正在讀取資料</div></header>
 <main class="wrap">
 <noscript>請啟用 JavaScript 以讀取公開資料；此頁不會登入 Yahoo 或接收登入憑證。</noscript>
 <section aria-label="聯盟切換">
-<div class="toolbar"><label for="leaguePick">選擇聯盟</label><select id="leaguePick"></select>
-<label for="leagueYear">球季起始年</label><input type="number" id="leagueYear" min="2026" max="2100" value="2026">
+<div id="leagueQuick" class="league-quick" role="group" aria-label="選擇聯盟"></div>
+<div id="leagueDropdown" hidden><label for="leaguePick">選擇聯盟</label><select id="leaguePick"></select></div>
+<details id="newLeague" class="league-form"><summary id="newLeagueToggle">＋ 新增聯盟</summary>
+<div class="toolbar"><label for="leagueYear">球季起始年</label><input type="number" id="leagueYear" min="2026" max="2100" value="2026">
 <label for="leagueCode">Yahoo 聯盟代碼</label><input id="leagueCode" type="text" inputmode="numeric" maxlength="12" autocomplete="off" placeholder="輸入 League ID">
-<button class="btn" id="addLeague" type="button">新增／切換聯盟</button></div>
+<button class="btn" id="addLeague" type="button">儲存聯盟</button></div>
+</details>
 <p id="leaguePickStatus" role="status" aria-live="polite"></p>
-<p>代碼只用來辨識聯盟，不會授權 Yahoo 存取。新增的代碼只存於這個瀏覽器；未連接的聯盟不顯示其他聯盟的建議。</p>
+<p>每個聯盟只需新增一次。清單和切換選擇會保留在此瀏覽器；未連接的聯盟不會顯示其他聯盟的建議。</p>
 <p class="section-note">已同步的聯盟可在下方「每日補強」查看建議；「球隊分析」切換的是同一聯盟內的球隊。</p>
 <p id="otherLeagueInfo" hidden><a href="./draft.html">前往選秀作戰室</a></p>
 </section>

@@ -9,7 +9,8 @@ const prefix='raybookdown-draft-v2:';
 let instance=0;
 async function open(storage=new Map()){
  const element=()=>({
-  value:'',checked:false,textContent:'',children:[],handlers:new Map(),
+  value:'',checked:false,textContent:'',children:[],handlers:new Map(),attributes:{},
+  setAttribute(name,value){this.attributes[name]=value;},
   addEventListener(event,fn){this.handlers.set(event,fn);},
   replaceChildren(...children){this.children=children;},
   append(...children){this.children.push(...children);}
@@ -96,4 +97,36 @@ test('known league loads only published rules; different season and league codes
  fresh.get('leaguePick').value='default';fresh.event('leaguePick','change');
  resolve({ok:true,text:async()=>raw});await new Promise(r=>setImmediate(r));
  assert.match(fresh.get('draftLeagueRules').textContent,/類別對戰.*沒有即時順位/);
+});
+
+test('league button switches in one tap and updates selection shared with the dashboard',async()=>{
+ const key='raybookdown:league-list:v1';
+ const storage=new Map([[key,JSON.stringify([{season:'2027',code:'123456'},{season:'2028',code:'123457'}])],[key+':active','2027:123456']]);
+ const ui=await open(storage);
+ assert.equal(ui.get('leagueDropdown').hidden,true);
+ assert.equal(ui.get('leagueQuick').hidden,false);
+ assert.equal(ui.get('leagueCode').value,'');
+ const [, , oldLeague, newLeague]=ui.get('leagueQuick').children;
+ assert.equal(oldLeague.attributes['aria-pressed'],'true');
+ newLeague.handlers.get('click')();
+ assert.equal(newLeague.attributes['aria-pressed'],'true');
+ assert.equal(oldLeague.attributes['aria-pressed'],'false');
+ assert.equal(storage.get(key+':active'),'2028:123457');
+ assert.equal(ui.get('leagueCode').value,'');
+ const fresh=await open(storage);
+ assert.equal(fresh.get('leaguePick').value,'2028:123457');
+ fresh.get('leagueQuick').children[0].handlers.get('click')();
+ assert.equal(storage.get(key+':active'),'2028:123457','Trying the sandbox does not change the dashboard league');
+});
+test('adding a league closes its input form and switches overflow to the full list',async()=>{
+ const key='raybookdown:league-list:v1';
+ const storage=new Map([[key,JSON.stringify([123,456,789].map(code=>({season:'2027',code}))) ]]);
+ const ui=await open(storage);
+ ui.get('newLeague').open=true;ui.get('leagueYear').value='2027';ui.get('leagueCode').value='987';
+ ui.event('addLeague','click');
+ assert.equal(ui.get('newLeague').open,false);
+ assert.equal(ui.get('leagueQuick').hidden,true);
+ assert.equal(ui.get('leagueDropdown').hidden,false);
+ assert.equal(ui.get('leaguePick').value,'2027:987');
+ assert.equal(ui.get('leaguePick').children.length,6);
 });
