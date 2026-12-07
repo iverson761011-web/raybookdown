@@ -1,3 +1,5 @@
+import {initLeagueSwitch,DEFAULT_LEAGUE} from './league-switch.mjs?v=1';
+import {normalizeDashboard} from './dashboard-model.mjs';
 import {analyzeDraft,parseBoard,parsePool,playerKey} from './draft-model.mjs?v=2';
 const q=id=>document.getElementById(id);
 const initial={season:'2027',teams:'14',seat:'13',rounds:'11',pool:'',board:'',clock:'',demo:false,poolStamp:null,boardStamp:null};
@@ -112,4 +114,30 @@ q('demo').addEventListener('click',()=>{
  q('board').value=rows.slice(0,12).map((p,i)=>(i+1)+'. '+p.split(',')[0]).join('\n');
  q('clock').value='13';state.demo=true;q('outside').checked=false;run({ack:true,persist:true});
 });
-run();
+let leagueGeneration=0;
+initLeagueSwitch({page:'draft',onSelect:async entry=>{
+ const selected=++leagueGeneration;
+ q('draftWorkspace').hidden=entry.key!=='practice';
+ const leagueRules=q('draftLeagueRules');
+ if(entry.code){
+   leagueRules.textContent='這個聯盟還沒有可驗證的同步來源，不會沿用別的聯盟規則、順位或推薦。';
+   return;
+ }
+ if(entry.key!==DEFAULT_LEAGUE.key){
+   leagueRules.textContent='此處可試跑；試跑資料與聯盟資料分開。';
+   run();
+   return;
+ }
+ leagueRules.textContent='正在讀取已同步的聯盟規則…';
+ try{
+   const res=await fetch(new URL('./data/dashboard.json',location.href),{cache:'no-store',credentials:'omit',redirect:'error',referrerPolicy:'no-referrer'});
+   if(!res.ok)throw Error('Unavailable');
+   const text=await res.text();
+   if(text.length>1048576)throw Error('Large response');
+   const snapshot=normalizeDashboard(JSON.parse(text));
+   const rules=snapshot.Sections.Rules;
+   if(!rules.Data||!['ok','partial'].includes(rules.Status))throw Error('Rules unavailable');
+   if(selected!==leagueGeneration)return;
+   leagueRules.textContent=snapshot.League+' · '+(rules.Data.TeamCount?rules.Data.TeamCount+' 隊':'隊數未知')+' · '+({categories:'類別對戰',points:'積分制',roto:'累計排名'}[rules.Data.ScoringFormat]??'計分形式未知')+'。來源讀取：'+format(rules.RetrievedAtUtc)+'。目前沒有即時順位及逐籤資料，不提供此場即時選秀建議。';
+ }catch{if(selected===leagueGeneration)leagueRules.textContent='目前讀不到聯盟規則，未使用試跑值代替。';}
+}});
