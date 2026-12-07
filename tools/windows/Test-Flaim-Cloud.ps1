@@ -141,6 +141,14 @@ Test-Case 'Publish failure retains state and exposes no secrets' {
     $text=$result|Out-String
     Assert-Cloud (-not $text.Contains('fake-new-refresh') -and -not $text.Contains('fake-new-access'))
 }
+Test-Case 'Secondary league resolves the real builder path on Windows and rejects missing builds' {
+    $project = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..\..'))
+    $builder = Get-FlaimSecondLeagueBuilder $project
+    Assert-Cloud ([IO.File]::Exists($builder) -and [IO.Path]::GetFileName($builder) -ceq 'build-second-league.mjs')
+    $rejected=$false
+    try { Get-FlaimSecondLeagueBuilder $scratch } catch { $rejected=$_.Exception.Data['CloudKind'] -ceq 'SecondLeagueBuildFailed' }
+    Assert-Cloud $rejected
+}
 $writer.Dispose(); $inputSecret.Dispose(); $repositoryToken.Dispose()
 Write-Output ('CloudTests Passed='+$script:passed+'; Failed='+$script:failed)
 if ($script:failed) { exit 1 }

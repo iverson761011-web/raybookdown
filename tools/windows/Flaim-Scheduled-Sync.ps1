@@ -147,16 +147,26 @@ function Publish-FlaimScheduledData {
     }
 }
 
+function Get-FlaimSecondLeagueBuilder {
+    param([string]$Root)
+    $builder = Join-Path (Join-Path $Root 'scripts') 'build-second-league.mjs'
+    if (-not [IO.File]::Exists($builder)) { Stop-FlaimCloudFailure 'SecondLeagueBuildFailed' }
+    return $builder
+}
 function Publish-FlaimSecondLeague {
     param([object]$Session,[string]$Root,[Security.SecureString]$RepositoryToken)
     $folder = Join-Path $Root 'data\second-league'
     $bundle = Join-Path $folder 'bundle.json'
     if (-not [IO.File]::Exists($bundle)) { return }
     $staged = Join-Path $folder 'private-build-input.json'
-    $summary = & (Join-Path $PSScriptRoot 'Flaim-Export-Dashboard.ps1') -Session $Session -OutputPath $staged -LeagueName 'knsh fantasy' -TeamName "ZH's NO.1 TEAM" -SeasonYear 2026 -ExpectedLeagueKey '478.l.287407'
-    if ($summary.Exported -ne $true) { Stop-FlaimCloudFailure 'SecondLeagueExportFailed' }
-    Invoke-FlaimPublicNode (Join-Path $Root 'scriptsuild-second-league.mjs') $staged 'SecondLeagueBuildFailed'
-    Publish-FlaimPublicFile 'data/second-league/bundle.json' ([IO.File]::ReadAllBytes($bundle)) $RepositoryToken
+    try {
+        $summary = & (Join-Path $PSScriptRoot 'Flaim-Export-Dashboard.ps1') -Session $Session -OutputPath $staged -LeagueName 'knsh fantasy' -TeamName "ZH's NO.1 TEAM" -SeasonYear 2026 -ExpectedLeagueKey '478.l.287407'
+        if ($summary.Exported -ne $true) { Stop-FlaimCloudFailure 'SecondLeagueExportFailed' }
+        Invoke-FlaimPublicNode (Get-FlaimSecondLeagueBuilder $Root) $staged 'SecondLeagueBuildFailed'
+        Publish-FlaimPublicFile 'data/second-league/bundle.json' ([IO.File]::ReadAllBytes($bundle)) $RepositoryToken
+    } finally {
+        if ([IO.File]::Exists($staged)) { [IO.File]::Delete($staged) }
+    }
 }
 
 function Invoke-FlaimScheduledSync {
