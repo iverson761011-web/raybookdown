@@ -1,11 +1,11 @@
 {
   "SchemaVersion": 1,
-  "Status": "partial",
+  "Status": "ok",
   "Source": "NBA official schedule",
-  "CheckedAtUtc": "2026-12-09T05:26:42.499Z",
-  "RetrievedAtUtc": "2026-12-09T05:26:42.499Z",
+  "CheckedAtUtc": "2026-12-09T07:40:57.989Z",
+  "RetrievedAtUtc": "2026-12-09T07:40:57.989Z",
   "SourceUpdatedAtUtc": null,
-  "ErrorType": "WeekScheduleCoverageIncomplete",
+  "ErrorType": null,
   "PeriodBasis": "taipei_calendar",
   "PeriodLabel": "台灣日曆週（週一至週日；Yahoo 對戰週起訖未知）",
   "YahooWeekBoundsKnown": false,
@@ -16,11 +16,8 @@
   "PeriodStartAtUtc": "2026-12-06T16:00:00.000Z",
   "PeriodEndExclusiveAtUtc": "2026-12-13T16:00:00.000Z",
   "TimeZone": "Asia/Taipei",
-  "CoverageVerified": false,
-  "UnavailableDates": [
-    "2026-12-11",
-    "2026-12-12"
-  ],
+  "CoverageVerified": true,
+  "UnavailableDates": [],
   "UnknownTeams": [],
   "TeamCatalogSourceUrl": "https://www.nba.com/teams",
   "TeamCodeAliases": {
@@ -98,11 +95,13 @@
     "https://www.nba.com/game/0022601228",
     "https://www.nba.com/game/0022601229",
     "https://www.nba.com/game/0022601230",
+    "https://www.nba.com/game/0062600001",
     "https://www.nba.com/games?date=2026-12-06",
     "https://www.nba.com/games?date=2026-12-07",
     "https://www.nba.com/games?date=2026-12-08",
     "https://www.nba.com/games?date=2026-12-09",
     "https://www.nba.com/games?date=2026-12-10",
+    "https://www.nba.com/games?date=2026-12-11",
     "https://www.nba.com/games?date=2026-12-12",
     "https://www.nba.com/games?date=2026-12-13",
     "https://www.nba.com/teams"
@@ -111,8 +110,8 @@
     {
       "TeamCode": "ATL",
       "Team": "Atlanta Hawks",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 2,
+      "RemainingGames": 1,
       "DatesTaipei": [
         "2026-12-09",
         "2026-12-13"
@@ -138,26 +137,35 @@
     {
       "TeamCode": "BOS",
       "Team": "Boston Celtics",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 2,
+      "RemainingGames": 1,
       "DatesTaipei": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-12"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-12"
+      ],
       "VerifiedGames": [
         {
           "StartAtTaipei": "2026-12-09T08:00:00+08:00",
           "OpponentCode": "ATL",
           "Opponent": "Atlanta Hawks",
           "SourceUrl": "https://www.nba.com/game/0022601229"
+        },
+        {
+          "StartAtTaipei": "2026-12-12T09:00:00+08:00",
+          "OpponentCode": "SAS",
+          "Opponent": "San Antonio Spurs",
+          "SourceUrl": "https://www.nba.com/game/0062600001"
         }
       ]
     },
     {
       "TeamCode": "BKN",
       "Team": "Brooklyn Nets",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 2,
+      "RemainingGames": 1,
       "DatesTaipei": [
         "2026-12-08",
         "2026-12-11"
@@ -183,8 +191,8 @@
     {
       "TeamCode": "CHA",
       "Team": "Charlotte Hornets",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 3,
+      "RemainingGames": 2,
       "DatesTaipei": [
         "2026-12-08",
         "2026-12-11",
@@ -218,8 +226,8 @@
     {
       "TeamCode": "CHI",
       "Team": "Chicago Bulls",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 2,
+      "RemainingGames": 1,
       "DatesTaipei": [
         "2026-12-08",
         "2026-12-11"
@@ -245,8 +253,8 @@
     {
       "TeamCode": "CLE",
       "Team": "Cleveland Cavaliers",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 3,
+      "RemainingGames": 2,
       "DatesTaipei": [
         "2026-12-07",
         "2026-12-11",
@@ -280,8 +288,8 @@
     {
       "TeamCode": "DAL",
       "Team": "Dallas Mavericks",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 1,
+      "RemainingGames": 1,
       "DatesTaipei": [
         "2026-12-11"
       ],
@@ -300,8 +308,8 @@
     {
       "TeamCode": "DEN",
       "Team": "Denver Nuggets",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 3,
+      "RemainingGames": 2,
       "DatesTaipei": [
         "2026-12-07",
         "2026-12-11",
@@ -335,8 +343,8 @@
     {
       "TeamCode": "DET",
       "Team": "Detroit Pistons",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 1,
+      "RemainingGames": 1,
       "DatesTaipei": [
         "2026-12-11"
       ],
@@ -355,8 +363,8 @@
     {
       "TeamCode": "GSW",
       "Team": "Golden State Warriors",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 3,
+      "RemainingGames": 2,
       "DatesTaipei": [
         "2026-12-08",
         "2026-12-11",
@@ -390,8 +398,8 @@
     {
       "TeamCode": "HOU",
       "Team": "Houston Rockets",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 2,
+      "RemainingGames": 1,
       "DatesTaipei": [
         "2026-12-07",
         "2026-12-11"
@@ -417,8 +425,8 @@
     {
       "TeamCode": "IND",
       "Team": "Indiana Pacers",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 2,
+      "RemainingGames": 1,
       "DatesTaipei": [
         "2026-12-08",
         "2026-12-11"
@@ -444,8 +452,8 @@
     {
       "TeamCode": "LAC",
       "Team": "LA Clippers",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 2,
+      "RemainingGames": 1,
       "DatesTaipei": [
         "2026-12-07",
         "2026-12-11"
@@ -471,8 +479,8 @@
     {
       "TeamCode": "LAL",
       "Team": "Los Angeles Lakers",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 2,
+      "RemainingGames": 1,
       "DatesTaipei": [
         "2026-12-07",
         "2026-12-11"
@@ -498,8 +506,8 @@
     {
       "TeamCode": "MEM",
       "Team": "Memphis Grizzlies",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 2,
+      "RemainingGames": 1,
       "DatesTaipei": [
         "2026-12-09",
         "2026-12-13"
@@ -525,8 +533,8 @@
     {
       "TeamCode": "MIA",
       "Team": "Miami Heat",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 3,
+      "RemainingGames": 2,
       "DatesTaipei": [
         "2026-12-08",
         "2026-12-11",
@@ -560,8 +568,8 @@
     {
       "TeamCode": "MIL",
       "Team": "Milwaukee Bucks",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 3,
+      "RemainingGames": 2,
       "DatesTaipei": [
         "2026-12-07",
         "2026-12-11",
@@ -595,8 +603,8 @@
     {
       "TeamCode": "MIN",
       "Team": "Minnesota Timberwolves",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 3,
+      "RemainingGames": 2,
       "DatesTaipei": [
         "2026-12-07",
         "2026-12-11",
@@ -630,8 +638,8 @@
     {
       "TeamCode": "NOP",
       "Team": "New Orleans Pelicans",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 2,
+      "RemainingGames": 1,
       "DatesTaipei": [
         "2026-12-08",
         "2026-12-11"
@@ -657,8 +665,8 @@
     {
       "TeamCode": "NYK",
       "Team": "New York Knicks",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 3,
+      "RemainingGames": 2,
       "DatesTaipei": [
         "2026-12-07",
         "2026-12-11",
@@ -692,8 +700,8 @@
     {
       "TeamCode": "OKC",
       "Team": "Oklahoma City Thunder",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 2,
+      "RemainingGames": 1,
       "DatesTaipei": [
         "2026-12-07",
         "2026-12-11"
@@ -719,8 +727,8 @@
     {
       "TeamCode": "ORL",
       "Team": "Orlando Magic",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 3,
+      "RemainingGames": 2,
       "DatesTaipei": [
         "2026-12-07",
         "2026-12-11",
@@ -754,8 +762,8 @@
     {
       "TeamCode": "PHI",
       "Team": "Philadelphia 76ers",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 2,
+      "RemainingGames": 2,
       "DatesTaipei": [
         "2026-12-11",
         "2026-12-13"
@@ -782,8 +790,8 @@
     {
       "TeamCode": "PHX",
       "Team": "Phoenix Suns",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 3,
+      "RemainingGames": 2,
       "DatesTaipei": [
         "2026-12-07",
         "2026-12-11",
@@ -817,8 +825,8 @@
     {
       "TeamCode": "POR",
       "Team": "Portland Trail Blazers",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 2,
+      "RemainingGames": 2,
       "DatesTaipei": [
         "2026-12-11",
         "2026-12-13"
@@ -845,8 +853,8 @@
     {
       "TeamCode": "SAC",
       "Team": "Sacramento Kings",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 2,
+      "RemainingGames": 1,
       "DatesTaipei": [
         "2026-12-07",
         "2026-12-11"
@@ -872,26 +880,35 @@
     {
       "TeamCode": "SAS",
       "Team": "San Antonio Spurs",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 2,
+      "RemainingGames": 1,
       "DatesTaipei": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-12"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-12"
+      ],
       "VerifiedGames": [
         {
           "StartAtTaipei": "2026-12-09T10:30:00+08:00",
           "OpponentCode": "MEM",
           "Opponent": "Memphis Grizzlies",
           "SourceUrl": "https://www.nba.com/game/0022601230"
+        },
+        {
+          "StartAtTaipei": "2026-12-12T09:00:00+08:00",
+          "OpponentCode": "BOS",
+          "Opponent": "Boston Celtics",
+          "SourceUrl": "https://www.nba.com/game/0062600001"
         }
       ]
     },
     {
       "TeamCode": "TOR",
       "Team": "Toronto Raptors",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 2,
+      "RemainingGames": 1,
       "DatesTaipei": [
         "2026-12-08",
         "2026-12-11"
@@ -917,8 +934,8 @@
     {
       "TeamCode": "UTA",
       "Team": "Utah Jazz",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 3,
+      "RemainingGames": 2,
       "DatesTaipei": [
         "2026-12-07",
         "2026-12-11",
@@ -952,8 +969,8 @@
     {
       "TeamCode": "WAS",
       "Team": "Washington Wizards",
-      "TotalGames": null,
-      "RemainingGames": null,
+      "TotalGames": 3,
+      "RemainingGames": 2,
       "DatesTaipei": [
         "2026-12-07",
         "2026-12-11",
