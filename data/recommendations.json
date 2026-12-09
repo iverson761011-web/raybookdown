@@ -1,12 +1,12 @@
 {
   "SchemaVersion": 1,
   "Status": "insufficient_data",
-  "GeneratedAtUtc": "2026-12-09T11:39:46.492Z",
-  "ReportDateET": "2026-12-08",
+  "GeneratedAtUtc": "2026-12-09T23:34:31.346Z",
+  "ReportDateET": "2026-12-09",
   "Strategy": "aggressive_week",
   "Reasons": [
     "目前沒有候選通過全部加入條件，不以共用市場名單代替推薦。",
-    "另有64位可依本隊缺口做條件式觀察；觀察與加入建議分開顯示。"
+    "另有35位可依本隊缺口做條件式觀察；觀察與加入建議分開顯示。"
   ],
   "Candidates": [],
   "WatchCandidates": [
@@ -15,24 +15,23 @@
       "TeamCode": "PHI",
       "Availability": "free_agent",
       "RemainingGames": 2,
-      "SampleGames7": 2,
-      "SampleGames14": 6,
-      "InjuryStatus": "未知：缺少26小時內可核實的官方傷勢報告",
+      "SampleGames7": 1,
+      "SampleGames14": 5,
+      "InjuryStatus": "Probable",
       "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
-        "依RayBookDown的接近比項BLK、FG%、MIN整理，並非自由市場原始排名。",
+        "依本次官方報告狀態評估，仍非實際出賽保證。",
+        "依RayBookDown的接近比項BLK、FG%整理，並非自由市場原始排名。",
         "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+3.5",
-        "FG%估計差+0.005",
-        "MIN估計差+10.6",
+        "BLK估計差+4.7",
+        "FG%估計差+0.002",
         "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
       ],
       "Tradeoffs": [
-        "AST估計差-4.8",
+        "AST估計差-6.6",
+        "PTS估計差-13.0",
         "3PTM估計差-1.4",
-        "FT%估計差-0.005",
         "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
         "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
       ],
@@ -43,24 +42,23 @@
       "TeamCode": "CHA",
       "Availability": "free_agent",
       "RemainingGames": 2,
-      "SampleGames7": 2,
+      "SampleGames7": 1,
       "SampleGames14": 4,
-      "InjuryStatus": "未知：缺少26小時內可核實的官方傷勢報告",
+      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
       "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
-        "依RayBookDown的接近比項BLK、FG%、MIN整理，並非自由市場原始排名。",
+        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+        "依RayBookDown的接近比項BLK、FG%整理，並非自由市場原始排名。",
         "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+2.8",
-        "FG%估計差+0.005",
-        "MIN估計差+2.1",
+        "BLK估計差+3.5",
+        "FG%估計差+0.000",
         "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
       ],
       "Tradeoffs": [
-        "AST估計差-3.4",
+        "AST估計差-3.3",
+        "PTS估計差-12.9",
         "3PTM估計差-1.4",
-        "PTS估計差-7.5",
         "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
         "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
       ],
@@ -73,49 +71,22 @@
       "RemainingGames": 2,
       "SampleGames7": 2,
       "SampleGames14": 4,
-      "InjuryStatus": "未知：缺少26小時內可核實的官方傷勢報告",
+      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
       "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
+        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
         "依RayBookDown的接近比項BLK、MIN、FG%整理，並非自由市場原始排名。",
         "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
         "BLK估計差+1.6",
-        "MIN估計差+16.8",
-        "FG%估計差+0.003",
+        "MIN估計差+12.9",
+        "FG%估計差+0.001",
         "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
       ],
       "Tradeoffs": [
-        "AST估計差-5.4",
+        "AST估計差-5.3",
+        "PTS估計差-7.7",
         "FT%估計差-0.005",
-        "PTS估計差-4.8",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Dean Wade",
-      "TeamCode": "PHI",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 0,
-      "SampleGames14": 1,
-      "InjuryStatus": "未知：缺少26小時內可核實的官方傷勢報告",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
-        "依RayBookDown的接近比項BLK、MIN整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+2.0",
-        "MIN估計差+24.9",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "AST估計差-7.4",
-        "FT%估計差-0.024",
-        "FG%估計差-0.002",
         "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
         "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
       ],
@@ -127,76 +98,21 @@
       "Availability": "free_agent",
       "RemainingGames": 2,
       "SampleGames7": 1,
-      "SampleGames14": 5,
-      "InjuryStatus": "未知：缺少26小時內可核實的官方傷勢報告",
+      "SampleGames14": 4,
+      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
       "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
+        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
         "依RayBookDown的接近比項BLK整理，並非自由市場原始排名。",
         "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+3.4",
+        "BLK估計差+3.5",
         "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
       ],
       "Tradeoffs": [
-        "AST估計差-6.0",
-        "FG%估計差-0.006",
-        "PTS估計差-11.1",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Trevon Brazile",
-      "TeamCode": "DEN",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 2,
-      "SampleGames14": 5,
-      "InjuryStatus": "未知：缺少26小時內可核實的官方傷勢報告",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
-        "依RayBookDown的接近比項BLK、FG%、MIN整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+1.1",
-        "FG%估計差+0.005",
-        "MIN估計差+4.4",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "AST估計差-7.4",
-        "FT%估計差-0.005",
-        "PTS估計差-4.1",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Isaiah Jackson",
-      "TeamCode": "LAC",
-      "Availability": "free_agent",
-      "RemainingGames": 1,
-      "SampleGames7": 2,
-      "SampleGames14": 6,
-      "InjuryStatus": "未知：缺少26小時內可核實的官方傷勢報告",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
-        "依RayBookDown的接近比項BLK、FG%整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+1.2",
-        "FG%估計差+0.007",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "AST估計差-6.1",
-        "MIN估計差-10.7",
-        "3PTM估計差-1.3",
+        "AST估計差-5.9",
+        "FG%估計差-0.008",
+        "PTS估計差-13.8",
         "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
         "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
       ],
@@ -208,23 +124,103 @@
       "Availability": "free_agent",
       "RemainingGames": 2,
       "SampleGames7": 2,
-      "SampleGames14": 5,
-      "InjuryStatus": "未知：缺少26小時內可核實的官方傷勢報告",
+      "SampleGames14": 4,
+      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
       "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
+        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
         "依RayBookDown的接近比項BLK、MIN、FG%整理，並非自由市場原始排名。",
         "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+0.930",
-        "MIN估計差+21.5",
+        "BLK估計差+1.0",
+        "MIN估計差+17.7",
+        "FG%估計差+0.001",
+        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
+      ],
+      "Tradeoffs": [
+        "AST估計差-0.630",
+        "FT%估計差-0.002",
+        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
+        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
+      ],
+      "DropOptions": []
+    },
+    {
+      "Player": "Marvin Bagley III",
+      "TeamCode": "DEN",
+      "Availability": "free_agent",
+      "RemainingGames": 2,
+      "SampleGames7": 1,
+      "SampleGames14": 5,
+      "InjuryStatus": "未知：球隊尚未確認提交適用的官方報告",
+      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
+      "Reasons": [
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "依RayBookDown的接近比項BLK、FG%整理，並非自由市場原始排名。",
+        "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
+        "BLK估計差+1.4",
         "FG%估計差+0.002",
         "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
       ],
       "Tradeoffs": [
-        "AST估計差-1.2",
-        "FT%估計差-0.002",
-        "DREB估計差-0.335",
+        "AST估計差-6.7",
+        "ST估計差-0.930",
+        "FT%估計差-0.005",
+        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
+        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
+      ],
+      "DropOptions": []
+    },
+    {
+      "Player": "Isaiah Stewart",
+      "TeamCode": "MEM",
+      "Availability": "waivers",
+      "RemainingGames": 1,
+      "SampleGames7": 2,
+      "SampleGames14": 5,
+      "InjuryStatus": "未知：球隊尚未確認提交適用的官方報告",
+      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
+      "Reasons": [
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "讓渡開放時間與時區尚未核實，僅列觀察；球隊剩餘排定場次不等於可用場次。",
+        "依RayBookDown的接近比項BLK整理，並非自由市場原始排名。",
+        "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
+        "BLK估計差+2.0",
+        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
+      ],
+      "Tradeoffs": [
+        "AST估計差-6.5",
+        "MIN估計差-11.3",
+        "ST估計差-0.930",
+        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
+        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
+      ],
+      "DropOptions": []
+    },
+    {
+      "Player": "Brice Sensabaugh",
+      "TeamCode": "UTA",
+      "Availability": "free_agent",
+      "RemainingGames": 2,
+      "SampleGames7": 2,
+      "SampleGames14": 5,
+      "InjuryStatus": "未知：球隊尚未確認提交適用的官方報告",
+      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
+      "Reasons": [
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "依RayBookDown的接近比項MIN、BLK整理，並非自由市場原始排名。",
+        "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
+        "MIN估計差+29.0",
+        "BLK估計差+0.790",
+        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
+      ],
+      "Tradeoffs": [
+        "AST估計差-3.2",
+        "FG%估計差-0.001",
+        "FT%估計差-0.001",
         "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
         "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
       ],
@@ -235,13 +231,13 @@
     {
       "Player": "Darius Garland",
       "TeamCode": "LAC",
-      "SampleGames7": 2,
-      "SampleGames14": 6,
+      "SampleGames7": 1,
+      "SampleGames14": 5,
       "RemainingGames": 1,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": false
@@ -250,12 +246,12 @@
       "Player": "Donovan Mitchell",
       "TeamCode": "CLE",
       "SampleGames7": 2,
-      "SampleGames14": 5,
+      "SampleGames14": 4,
       "RemainingGames": 2,
       "Review": "保留：Yahoo標示不可丟棄",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
+        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": true
@@ -263,13 +259,13 @@
     {
       "Player": "Terrence Shannon Jr.",
       "TeamCode": "MIN",
-      "SampleGames7": 2,
-      "SampleGames14": 6,
+      "SampleGames7": 1,
+      "SampleGames14": 5,
       "RemainingGames": 2,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": false
@@ -277,13 +273,13 @@
     {
       "Player": "Kyle Kuzma",
       "TeamCode": "MIL",
-      "SampleGames7": 2,
-      "SampleGames14": 5,
+      "SampleGames7": 1,
+      "SampleGames14": 4,
       "RemainingGames": 2,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
+        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": false
@@ -292,12 +288,12 @@
       "Player": "Alperen Şengün",
       "TeamCode": "HOU",
       "SampleGames7": 1,
-      "SampleGames14": 5,
+      "SampleGames14": 4,
       "RemainingGames": 1,
       "Review": "保留：Yahoo標示不可丟棄",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": true
@@ -311,7 +307,7 @@
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
+        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": false
@@ -319,13 +315,13 @@
     {
       "Player": "Aday Mara",
       "TeamCode": "OKC",
-      "SampleGames7": 2,
+      "SampleGames7": 1,
       "SampleGames14": 2,
       "RemainingGames": 1,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": false
@@ -333,13 +329,13 @@
     {
       "Player": "Brook Lopez",
       "TeamCode": "LAC",
-      "SampleGames7": 2,
-      "SampleGames14": 6,
+      "SampleGames7": 1,
+      "SampleGames14": 5,
       "RemainingGames": 1,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": false
@@ -347,13 +343,13 @@
     {
       "Player": "Ivica Zubac",
       "TeamCode": "IND",
-      "SampleGames7": 2,
+      "SampleGames7": 1,
       "SampleGames14": 5,
       "RemainingGames": 1,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
+        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": false
@@ -361,13 +357,13 @@
     {
       "Player": "Goga Bitadze",
       "TeamCode": "ORL",
-      "SampleGames7": 2,
+      "SampleGames7": 1,
       "SampleGames14": 4,
       "RemainingGames": 2,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": false
@@ -375,13 +371,13 @@
     {
       "Player": "Zion Williamson",
       "TeamCode": "NOP",
-      "SampleGames7": 2,
+      "SampleGames7": 1,
       "SampleGames14": 4,
       "RemainingGames": 1,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
+        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": false
@@ -395,7 +391,7 @@
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": false
@@ -409,7 +405,7 @@
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "最新官方傷勢報告不完整、過期或球隊未知，僅列觀察。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": false
@@ -418,25 +414,25 @@
   "Sources": [
     {
       "Name": "Flaim / Yahoo Roster",
-      "RetrievedAtUtc": "2026-12-09T11:39:23.738Z",
+      "RetrievedAtUtc": "2026-12-09T23:34:06.404Z",
       "SourceUpdatedAtUtc": null,
       "Url": null
     },
     {
       "Name": "Flaim / Yahoo Market",
-      "RetrievedAtUtc": "2026-12-09T11:39:29.274Z",
+      "RetrievedAtUtc": "2026-12-09T23:34:10.299Z",
       "SourceUpdatedAtUtc": null,
       "Url": null
     },
     {
       "Name": "Flaim / Yahoo Matchup",
-      "RetrievedAtUtc": "2026-12-09T11:39:25.201Z",
+      "RetrievedAtUtc": "2026-12-09T23:34:06.951Z",
       "SourceUpdatedAtUtc": null,
       "Url": null
     },
     {
       "Name": "Flaim / Yahoo Budget",
-      "RetrievedAtUtc": "2026-12-09T11:39:26.108Z",
+      "RetrievedAtUtc": "2026-12-09T23:34:07.967Z",
       "SourceUpdatedAtUtc": null,
       "Url": null
     },
@@ -448,19 +444,19 @@
     },
     {
       "Name": "NBA官方完整比賽日",
-      "RetrievedAtUtc": "2026-12-09T11:39:11.489Z",
+      "RetrievedAtUtc": "2026-12-09T23:33:53.066Z",
       "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/games?date=2026-12-08"
+      "Url": "https://www.nba.com/games?date=2026-12-09"
     },
     {
       "Name": "NBA官方傷勢報告",
-      "RetrievedAtUtc": "2026-12-09T11:39:12.384Z",
-      "SourceUpdatedAtUtc": "2026-12-09T11:30:00.000Z",
-      "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_06_30AM.pdf"
+      "RetrievedAtUtc": "2026-12-09T23:33:53.894Z",
+      "SourceUpdatedAtUtc": "2026-12-09T23:30:00.000Z",
+      "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_06_30PM.pdf"
     },
     {
       "Name": "NBA官方週賽程",
-      "RetrievedAtUtc": "2026-12-09T11:39:45.670Z",
+      "RetrievedAtUtc": "2026-12-09T23:34:30.074Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/teams"
     },
@@ -484,7 +480,7 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-09T11:39:11.474Z",
+      "RetrievedAtUtc": "2026-12-09T23:33:52.341Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/gsw-vs-nop-0022601215/box-score"
     },
@@ -526,13 +522,13 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-09T11:39:10.946Z",
+      "RetrievedAtUtc": "2026-12-09T23:33:52.173Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/was-vs-nyk-0022601208/box-score"
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-09T11:39:11.397Z",
+      "RetrievedAtUtc": "2026-12-09T23:33:52.894Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/lal-vs-okc-0022601210/box-score"
     },
@@ -574,7 +570,7 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-09T11:39:10.482Z",
+      "RetrievedAtUtc": "2026-12-09T23:33:50.935Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/was-vs-mia-0022600337/box-score"
     },
@@ -784,7 +780,7 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-09T11:39:10.448Z",
+      "RetrievedAtUtc": "2026-12-09T23:33:50.156Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/nop-vs-por-0022600309/box-score"
     },
