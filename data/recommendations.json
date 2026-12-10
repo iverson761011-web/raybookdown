@@ -1,232 +1,16 @@
 {
   "SchemaVersion": 1,
-  "Status": "insufficient_data",
+  "Status": "waiting",
   "GeneratedAtUtc": "2026-12-10T11:46:13.765Z",
   "ReportDateET": "2026-12-09",
   "Strategy": "aggressive_week",
   "Reasons": [
     "目前沒有候選通過全部加入條件，不以共用市場名單代替推薦。",
-    "另有35位可依本隊缺口做條件式觀察；觀察與加入建議分開顯示。"
+    "另有35位可依本隊缺口做條件式觀察；觀察與加入建議分開顯示。",
+    "等待完賽期間尚未重新核實本隊缺口與比較球員；已清除舊觀察適配及不再合格的加入項目，待下一份完整報告重算。"
   ],
   "Candidates": [],
-  "WatchCandidates": [
-    {
-      "Player": "Adem Bona",
-      "TeamCode": "PHI",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 1,
-      "SampleGames14": 5,
-      "InjuryStatus": "Probable",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "依本次官方報告狀態評估，仍非實際出賽保證。",
-        "依RayBookDown的接近比項BLK、FG%整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+4.7",
-        "FG%估計差+0.002",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "AST估計差-6.6",
-        "PTS估計差-13.0",
-        "3PTM估計差-1.4",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Ryan Kalkbrenner",
-      "TeamCode": "CHA",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 1,
-      "SampleGames14": 4,
-      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-        "依RayBookDown的接近比項BLK、FG%整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+3.5",
-        "FG%估計差+0.000",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "AST估計差-3.3",
-        "PTS估計差-12.9",
-        "3PTM估計差-1.4",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Bilal Coulibaly",
-      "TeamCode": "WAS",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 2,
-      "SampleGames14": 4,
-      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-        "依RayBookDown的接近比項BLK、MIN、FG%整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+1.6",
-        "MIN估計差+12.9",
-        "FG%估計差+0.001",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "AST估計差-5.3",
-        "PTS估計差-7.7",
-        "FT%估計差-0.005",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Al Horford",
-      "TeamCode": "GSW",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 1,
-      "SampleGames14": 4,
-      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-        "依RayBookDown的接近比項BLK整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+3.5",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "AST估計差-5.9",
-        "FG%估計差-0.008",
-        "PTS估計差-13.8",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Sam Merrill",
-      "TeamCode": "CLE",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 2,
-      "SampleGames14": 4,
-      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-        "依RayBookDown的接近比項BLK、MIN、FG%整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+1.0",
-        "MIN估計差+17.7",
-        "FG%估計差+0.001",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "AST估計差-0.630",
-        "FT%估計差-0.002",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Marvin Bagley III",
-      "TeamCode": "DEN",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 1,
-      "SampleGames14": 5,
-      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-        "依RayBookDown的接近比項BLK、FG%整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+1.4",
-        "FG%估計差+0.002",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "AST估計差-6.7",
-        "ST估計差-0.930",
-        "FT%估計差-0.005",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Isaiah Stewart",
-      "TeamCode": "MEM",
-      "Availability": "waivers",
-      "RemainingGames": 1,
-      "SampleGames7": 2,
-      "SampleGames14": 5,
-      "InjuryStatus": "未知：球隊尚未確認提交適用的官方報告",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-        "讓渡開放時間與時區尚未核實，僅列觀察；球隊剩餘排定場次不等於可用場次。",
-        "依RayBookDown的接近比項BLK整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+2.0",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "AST估計差-6.5",
-        "MIN估計差-11.3",
-        "ST估計差-0.930",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Brice Sensabaugh",
-      "TeamCode": "UTA",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 2,
-      "SampleGames14": 5,
-      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-        "依RayBookDown的接近比項MIN、BLK整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Darius Garland與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "MIN估計差+29.0",
-        "BLK估計差+0.790",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "AST估計差-3.2",
-        "FG%估計差-0.001",
-        "FT%估計差-0.001",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    }
-  ],
+  "WatchCandidates": [],
   "DropReviews": [
     {
       "Player": "Darius Garland",
@@ -248,7 +32,7 @@
       "SampleGames7": 2,
       "SampleGames14": 4,
       "RemainingGames": 2,
-      "Review": "保留：Yahoo標示不可丟棄",
+      "Review": "保留：目前Yahoo標示不可丟棄；原報告表現比較未重算。",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
         "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
@@ -290,7 +74,7 @@
       "SampleGames7": 1,
       "SampleGames14": 4,
       "RemainingGames": 1,
-      "Review": "保留：Yahoo標示不可丟棄",
+      "Review": "保留：目前Yahoo標示不可丟棄；原報告表現比較未重算。",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
         "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
@@ -412,6 +196,24 @@
     }
   ],
   "Sources": [
+    {
+      "Name": "本次Flaim / Yahoo候選現況核對 Roster",
+      "RetrievedAtUtc": "2026-12-10T23:44:55.922Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": null
+    },
+    {
+      "Name": "本次Flaim / Yahoo候選現況核對 Market",
+      "RetrievedAtUtc": "2026-12-10T23:44:59.201Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": null
+    },
+    {
+      "Name": "本次NBA官方傷勢候選現況核對",
+      "RetrievedAtUtc": "2026-12-10T23:44:44.345Z",
+      "SourceUpdatedAtUtc": "2026-12-10T23:30:00.000Z",
+      "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_30PM.pdf"
+    },
     {
       "Name": "Flaim / Yahoo Roster",
       "RetrievedAtUtc": "2026-12-10T11:45:55.599Z",
@@ -855,6 +657,8 @@
     "以下為7/14日樣本與排定場次的情境估算，非實際出賽或類別勝率保證。",
     "對手後續增量、可用欄位、每週Add餘額與操作合法性仍需在Yahoo確認。",
     "本週剩餘Add未知或來源已過期；沒有從每週上限或觀察交易筆數推算可用額度。",
-    "Yahoo對戰週起訖與時區未核實；場次僅採標示的台灣日曆週，不宣稱等同Yahoo計次期間。"
+    "Yahoo對戰週起訖與時區未核實；場次僅採標示的台灣日曆週，不宣稱等同Yahoo計次期間。",
+    "目前目標美東2026-12-10尚未全部完賽；保留美東2026-12-09舊報告與原產生時間，未當作新完賽建議。",
+    "等待期間只另行核對目前持有／取得狀態、官方傷勢與保護標記；原GeneratedAtUtc、報告日期、樣本、剩餘場次及表現估算均未更新，也未產生新排序。"
   ]
 }
