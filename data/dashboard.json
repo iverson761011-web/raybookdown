@@ -4,13 +4,13 @@
   "Team": "RayBookDown",
   "Platform": "yahoo",
   "Season": 2026,
-  "GeneratedAtUtc": "2026-12-12T19:24:19.9312446+00:00",
+  "GeneratedAtUtc": "2026-12-13T09:22:28.6522094+00:00",
   "Sections": {
     "Rules": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-12T19:24:03.1481768+00:00",
-      "RetrievedAtUtc": "2026-12-12T19:24:03.1481768+00:00",
+      "CheckedAtUtc": "2026-12-13T09:22:16.4488848+00:00",
+      "RetrievedAtUtc": "2026-12-13T09:22:16.4488848+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -79,24 +79,23 @@
     "Roster": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-12T19:24:03.6846938+00:00",
-      "RetrievedAtUtc": "2026-12-12T19:24:03.6846938+00:00",
+      "CheckedAtUtc": "2026-12-13T09:22:16.9053112+00:00",
+      "RetrievedAtUtc": "2026-12-13T09:22:16.9053112+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
         "PlayerCount": 14,
         "Players": [
           {
-            "Player": "Brayden Burries",
+            "Player": "Darius Garland",
             "Position": "PG",
             "Status": null,
             "EligiblePositions": [
               "PG",
-              "SG",
               "G",
               "Util"
             ],
-            "TeamCode": "MIL",
+            "TeamCode": "LAC",
             "IsUndroppable": false
           },
           {
@@ -113,23 +112,8 @@
             "IsUndroppable": true
           },
           {
-            "Player": "Terrence Shannon Jr.",
-            "Position": "G",
-            "Status": "Q",
-            "EligiblePositions": [
-              "SG",
-              "G",
-              "SF",
-              "F",
-              "FC",
-              "Util"
-            ],
-            "TeamCode": "MIN",
-            "IsUndroppable": false
-          },
-          {
             "Player": "Kyshawn George",
-            "Position": "SF",
+            "Position": "G",
             "Status": null,
             "EligiblePositions": [
               "SG",
@@ -141,6 +125,22 @@
               "Util"
             ],
             "TeamCode": "WAS",
+            "IsUndroppable": false
+          },
+          {
+            "Player": "Zach LaVine",
+            "Position": "SF",
+            "Status": null,
+            "EligiblePositions": [
+              "PG",
+              "SG",
+              "G",
+              "SF",
+              "F",
+              "FC",
+              "Util"
+            ],
+            "TeamCode": "SAC",
             "IsUndroppable": false
           },
           {
@@ -172,56 +172,8 @@
             "IsUndroppable": false
           },
           {
-            "Player": "Goga Bitadze",
-            "Position": "C",
-            "Status": null,
-            "EligiblePositions": [
-              "C",
-              "FC",
-              "Util"
-            ],
-            "TeamCode": "ORL",
-            "IsUndroppable": false
-          },
-          {
-            "Player": "Robert Williams III",
-            "Position": "FC",
-            "Status": null,
-            "EligiblePositions": [
-              "C",
-              "FC",
-              "Util"
-            ],
-            "TeamCode": "POR",
-            "IsUndroppable": false
-          },
-          {
-            "Player": "Darius Garland",
-            "Position": "Util",
-            "Status": null,
-            "EligiblePositions": [
-              "PG",
-              "G",
-              "Util"
-            ],
-            "TeamCode": "LAC",
-            "IsUndroppable": false
-          },
-          {
-            "Player": "Aday Mara",
-            "Position": "Util",
-            "Status": null,
-            "EligiblePositions": [
-              "C",
-              "FC",
-              "Util"
-            ],
-            "TeamCode": "OKC",
-            "IsUndroppable": false
-          },
-          {
             "Player": "Ivica Zubac",
-            "Position": "Util",
+            "Position": "C",
             "Status": null,
             "EligiblePositions": [
               "C",
@@ -232,20 +184,52 @@
             "IsUndroppable": false
           },
           {
-            "Player": "Zach LaVine",
-            "Position": "IL",
-            "Status": "O",
+            "Player": "Aday Mara",
+            "Position": "FC",
+            "Status": null,
+            "EligiblePositions": [
+              "C",
+              "FC",
+              "Util"
+            ],
+            "TeamCode": "OKC",
+            "IsUndroppable": false
+          },
+          {
+            "Player": "Robert Williams III",
+            "Position": "Util",
+            "Status": null,
+            "EligiblePositions": [
+              "C",
+              "FC",
+              "Util"
+            ],
+            "TeamCode": "POR",
+            "IsUndroppable": false
+          },
+          {
+            "Player": "Goga Bitadze",
+            "Position": "Util",
+            "Status": null,
+            "EligiblePositions": [
+              "C",
+              "FC",
+              "Util"
+            ],
+            "TeamCode": "ORL",
+            "IsUndroppable": false
+          },
+          {
+            "Player": "Brayden Burries",
+            "Position": "Util",
+            "Status": null,
             "EligiblePositions": [
               "PG",
               "SG",
               "G",
-              "SF",
-              "F",
-              "FC",
-              "Util",
-              "IL"
+              "Util"
             ],
-            "TeamCode": "SAC",
+            "TeamCode": "MIL",
             "IsUndroppable": false
           },
           {
@@ -277,6 +261,22 @@
             ],
             "TeamCode": "MIL",
             "IsUndroppable": false
+          },
+          {
+            "Player": "Terrence Shannon Jr.",
+            "Position": "IL",
+            "Status": "O",
+            "EligiblePositions": [
+              "SG",
+              "G",
+              "SF",
+              "F",
+              "FC",
+              "Util",
+              "IL"
+            ],
+            "TeamCode": "MIN",
+            "IsUndroppable": false
           }
         ]
       }
@@ -284,8 +284,8 @@
     "Matchup": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-12T19:24:04.1683747+00:00",
-      "RetrievedAtUtc": "2026-12-12T19:24:04.1683747+00:00",
+      "CheckedAtUtc": "2026-12-13T09:22:17.2962081+00:00",
+      "RetrievedAtUtc": "2026-12-13T09:22:17.2962081+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -295,135 +295,135 @@
         "Status": "in_progress",
         "Opponent": "Derek's Boss Team",
         "OwnScore": {
-          "Wins": 5,
-          "Losses": 8,
+          "Wins": 4,
+          "Losses": 9,
           "Ties": 0
         },
         "OpponentScore": {
-          "Wins": 8,
-          "Losses": 5,
+          "Wins": 9,
+          "Losses": 4,
           "Ties": 0
         },
-        "OwnGamesRemaining": 11,
-        "OpponentGamesRemaining": 10,
+        "OwnGamesRemaining": 6,
+        "OpponentGamesRemaining": 5,
         "Categories": [
           {
             "Name": "Minutes Played",
             "Label": "MIN",
-            "OwnValue": "1357",
-            "OpponentValue": "1352",
+            "OwnValue": "1493",
+            "OpponentValue": "1490",
             "Result": "win",
             "DisplayOnly": false
           },
           {
             "Name": "Field Goals Made / Field Goals Attempted",
             "Label": "FGM/A",
-            "OwnValue": "275/526",
-            "OpponentValue": "230/424",
+            "OwnValue": "301/581",
+            "OpponentValue": "258/470",
             "Result": null,
             "DisplayOnly": true
           },
           {
             "Name": "Field Goal Percentage",
             "Label": "FG%",
-            "OwnValue": ".523",
-            "OpponentValue": ".542",
+            "OwnValue": ".518",
+            "OpponentValue": ".549",
             "Result": "loss",
             "DisplayOnly": false
           },
           {
             "Name": "Free Throws Made / Free Throws Attempted",
             "Label": "FTM/A",
-            "OwnValue": "129/183",
-            "OpponentValue": "109/142",
+            "OwnValue": "137/193",
+            "OpponentValue": "121/156",
             "Result": null,
             "DisplayOnly": true
           },
           {
             "Name": "Free Throw Percentage",
             "Label": "FT%",
-            "OwnValue": ".705",
-            "OpponentValue": ".768",
+            "OwnValue": ".710",
+            "OpponentValue": ".776",
             "Result": "loss",
             "DisplayOnly": false
           },
           {
             "Name": "3-point Shots Made",
             "Label": "3PTM",
-            "OwnValue": "70",
-            "OpponentValue": "51",
+            "OwnValue": "80",
+            "OpponentValue": "54",
             "Result": "win",
             "DisplayOnly": false
           },
           {
             "Name": "Points Scored",
             "Label": "PTS",
-            "OwnValue": "749",
-            "OpponentValue": "620",
+            "OwnValue": "819",
+            "OpponentValue": "691",
             "Result": "win",
             "DisplayOnly": false
           },
           {
             "Name": "Offensive Rebounds",
             "Label": "OREB",
-            "OwnValue": "80",
-            "OpponentValue": "84",
+            "OwnValue": "83",
+            "OpponentValue": "100",
             "Result": "loss",
             "DisplayOnly": false
           },
           {
             "Name": "Defensive Rebounds",
             "Label": "DREB",
-            "OwnValue": "179",
-            "OpponentValue": "203",
+            "OwnValue": "201",
+            "OpponentValue": "223",
             "Result": "loss",
             "DisplayOnly": false
           },
           {
             "Name": "Assists",
             "Label": "AST",
-            "OwnValue": "163",
-            "OpponentValue": "160",
+            "OwnValue": "179",
+            "OpponentValue": "176",
             "Result": "win",
             "DisplayOnly": false
           },
           {
             "Name": "Steals",
             "Label": "ST",
-            "OwnValue": "39",
-            "OpponentValue": "55",
+            "OwnValue": "49",
+            "OpponentValue": "57",
             "Result": "loss",
             "DisplayOnly": false
           },
           {
             "Name": "Blocked Shots",
             "Label": "BLK",
-            "OwnValue": "36",
-            "OpponentValue": "39",
+            "OwnValue": "41",
+            "OpponentValue": "44",
             "Result": "loss",
             "DisplayOnly": false
           },
           {
             "Name": "Turnovers",
             "Label": "TO",
-            "OwnValue": "92",
-            "OpponentValue": "91",
+            "OwnValue": "104",
+            "OpponentValue": "99",
             "Result": "loss",
             "DisplayOnly": false
           },
           {
             "Name": "Assist/Turnover Ratio",
             "Label": "A/T",
-            "OwnValue": "1.77",
-            "OpponentValue": "1.76",
-            "Result": "win",
+            "OwnValue": "1.72",
+            "OpponentValue": "1.78",
+            "Result": "loss",
             "DisplayOnly": false
           },
           {
             "Name": "Double-Doubles",
             "Label": "DD",
             "OwnValue": "9",
-            "OpponentValue": "12",
+            "OpponentValue": "13",
             "Result": "loss",
             "DisplayOnly": false
           }
@@ -433,7 +433,7 @@
     "Transactions": {
       "Status": "error",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-12T19:24:04.7476365+00:00",
+      "CheckedAtUtc": "2026-12-13T09:22:17.8918387+00:00",
       "RetrievedAtUtc": null,
       "SourceUpdatedAtUtc": null,
       "ErrorType": "TeamDataReadError",
@@ -442,8 +442,8 @@
     "Budget": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-12T19:24:05.0603061+00:00",
-      "RetrievedAtUtc": "2026-12-12T19:24:05.0603061+00:00",
+      "CheckedAtUtc": "2026-12-13T09:22:18.1576507+00:00",
+      "RetrievedAtUtc": "2026-12-13T09:22:18.1576507+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -457,8 +457,8 @@
     "Market": {
       "Status": "ok",
       "Source": "Flaim Fantasy / Yahoo",
-      "CheckedAtUtc": "2026-12-12T19:24:07.3267420+00:00",
-      "RetrievedAtUtc": "2026-12-12T19:24:07.3267420+00:00",
+      "CheckedAtUtc": "2026-12-13T09:22:19.6741252+00:00",
+      "RetrievedAtUtc": "2026-12-13T09:22:19.6741252+00:00",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
@@ -477,16 +477,16 @@
             "Player": "Brook Lopez",
             "Position": "C",
             "TeamCode": "LAC",
-            "Availability": "waivers",
+            "Availability": "free_agent",
             "PercentOwned": 50,
-            "WaiverDate": "2026-12-13"
+            "WaiverDate": null
           },
           {
             "Player": "Nic Claxton",
             "Position": "C",
             "TeamCode": "CHI",
             "Availability": "free_agent",
-            "PercentOwned": 45,
+            "PercentOwned": 44,
             "WaiverDate": null
           },
           {
@@ -519,14 +519,6 @@
             "TeamCode": "CHI",
             "Availability": "free_agent",
             "PercentOwned": 35,
-            "WaiverDate": null
-          },
-          {
-            "Player": "Julian Champagnie",
-            "Position": "SF,PF",
-            "TeamCode": "SAS",
-            "Availability": "free_agent",
-            "PercentOwned": 32,
             "WaiverDate": null
           },
           {
@@ -570,14 +562,6 @@
             "WaiverDate": null
           },
           {
-            "Player": "Yves Missi",
-            "Position": "C",
-            "TeamCode": "NOP",
-            "Availability": "free_agent",
-            "PercentOwned": 24,
-            "WaiverDate": null
-          },
-          {
             "Player": "Sandro Mamukelashvili",
             "Position": "PF,C",
             "TeamCode": "LAL",
@@ -586,11 +570,11 @@
             "WaiverDate": null
           },
           {
-            "Player": "Kris Dunn",
-            "Position": "PG,SG",
-            "TeamCode": "LAC",
+            "Player": "Yves Missi",
+            "Position": "C",
+            "TeamCode": "NOP",
             "Availability": "free_agent",
-            "PercentOwned": 21,
+            "PercentOwned": 23,
             "WaiverDate": null
           },
           {
@@ -598,7 +582,23 @@
             "Position": "SG,SF,PF",
             "TeamCode": "UTA",
             "Availability": "free_agent",
-            "PercentOwned": 20,
+            "PercentOwned": 21,
+            "WaiverDate": null
+          },
+          {
+            "Player": "Buddy Hield",
+            "Position": "SG,SF",
+            "TeamCode": "CHI",
+            "Availability": "waivers",
+            "PercentOwned": 21,
+            "WaiverDate": "2026-12-14"
+          },
+          {
+            "Player": "Kris Dunn",
+            "Position": "PG,SG",
+            "TeamCode": "LAC",
+            "Availability": "free_agent",
+            "PercentOwned": 21,
             "WaiverDate": null
           },
           {
@@ -618,17 +618,17 @@
             "WaiverDate": null
           },
           {
-            "Player": "Ja'Kobe Walter",
-            "Position": "PG,SG",
-            "TeamCode": "TOR",
-            "Availability": "free_agent",
-            "PercentOwned": 19,
-            "WaiverDate": null
-          },
-          {
             "Player": "Reed Sheppard",
             "Position": "PG,SG",
             "TeamCode": "HOU",
+            "Availability": "free_agent",
+            "PercentOwned": 20,
+            "WaiverDate": null
+          },
+          {
+            "Player": "Ja'Kobe Walter",
+            "Position": "PG,SG",
+            "TeamCode": "TOR",
             "Availability": "free_agent",
             "PercentOwned": 19,
             "WaiverDate": null
@@ -666,6 +666,14 @@
             "WaiverDate": null
           },
           {
+            "Player": "Bobby Portis Jr.",
+            "Position": "PF,C",
+            "TeamCode": "MIA",
+            "Availability": "free_agent",
+            "PercentOwned": 14,
+            "WaiverDate": null
+          },
+          {
             "Player": "Egor Dëmin",
             "Position": "PG,SG",
             "TeamCode": "BKN",
@@ -682,11 +690,19 @@
             "WaiverDate": null
           },
           {
-            "Player": "Bobby Portis Jr.",
-            "Position": "PF,C",
-            "TeamCode": "MIA",
+            "Player": "Kingston Flemings",
+            "Position": "PG",
+            "TeamCode": "ATL",
             "Availability": "free_agent",
-            "PercentOwned": 13,
+            "PercentOwned": 11,
+            "WaiverDate": null
+          },
+          {
+            "Player": "Mitchell Robinson",
+            "Position": "C",
+            "TeamCode": "BOS",
+            "Availability": "free_agent",
+            "PercentOwned": 11,
             "WaiverDate": null
           },
           {
@@ -714,27 +730,27 @@
             "WaiverDate": null
           },
           {
-            "Player": "Mitchell Robinson",
-            "Position": "C",
-            "TeamCode": "BOS",
-            "Availability": "free_agent",
-            "PercentOwned": 10,
-            "WaiverDate": null
-          },
-          {
-            "Player": "Gui Santos",
-            "Position": "SF,PF",
-            "TeamCode": "GSW",
+            "Player": "Kevin Huerter",
+            "Position": "SG,SF",
+            "TeamCode": "DET",
             "Availability": "free_agent",
             "PercentOwned": 9,
             "WaiverDate": null
           },
           {
-            "Player": "Kingston Flemings",
-            "Position": "PG",
-            "TeamCode": "ATL",
+            "Player": "Allen Graves",
+            "Position": "PF",
+            "TeamCode": "TOR",
+            "Availability": "waivers",
+            "PercentOwned": 8,
+            "WaiverDate": "2026-12-14"
+          },
+          {
+            "Player": "Anfernee Simons",
+            "Position": "PG,SG",
+            "TeamCode": "PHI",
             "Availability": "free_agent",
-            "PercentOwned": 9,
+            "PercentOwned": 8,
             "WaiverDate": null
           },
           {
@@ -746,27 +762,11 @@
             "WaiverDate": null
           },
           {
-            "Player": "Kevin Huerter",
-            "Position": "SG,SF",
-            "TeamCode": "DET",
-            "Availability": "free_agent",
-            "PercentOwned": 8,
-            "WaiverDate": null
-          },
-          {
             "Player": "Obi Toppin",
             "Position": "SF,PF",
             "TeamCode": "IND",
             "Availability": "free_agent",
             "PercentOwned": 8,
-            "WaiverDate": null
-          },
-          {
-            "Player": "Anfernee Simons",
-            "Position": "PG,SG",
-            "TeamCode": "PHI",
-            "Availability": "free_agent",
-            "PercentOwned": 7,
             "WaiverDate": null
           },
           {
@@ -834,14 +834,6 @@
             "WaiverDate": null
           },
           {
-            "Player": "Oso Ighodaro",
-            "Position": "C",
-            "TeamCode": "PHX",
-            "Availability": "free_agent",
-            "PercentOwned": 6,
-            "WaiverDate": null
-          },
-          {
             "Player": "Sam Merrill",
             "Position": "SG,SF",
             "TeamCode": "CLE",
@@ -890,6 +882,14 @@
             "WaiverDate": null
           },
           {
+            "Player": "Oso Ighodaro",
+            "Position": "C",
+            "TeamCode": "PHX",
+            "Availability": "free_agent",
+            "PercentOwned": 5,
+            "WaiverDate": null
+          },
+          {
             "Player": "Sam Hauser",
             "Position": "SF,PF",
             "TeamCode": "BOS",
@@ -914,6 +914,14 @@
             "WaiverDate": null
           },
           {
+            "Player": "Deandre Ayton",
+            "Position": "C",
+            "TeamCode": "WAS",
+            "Availability": "free_agent",
+            "PercentOwned": 4,
+            "WaiverDate": null
+          },
+          {
             "Player": "Jordan Goodwin",
             "Position": "PG,SG",
             "TeamCode": "PHX",
@@ -933,14 +941,6 @@
             "Player": "Bennett Stirtz",
             "Position": "PG",
             "TeamCode": "OKC",
-            "Availability": "free_agent",
-            "PercentOwned": 3,
-            "WaiverDate": null
-          },
-          {
-            "Player": "Deandre Ayton",
-            "Position": "C",
-            "TeamCode": "WAS",
             "Availability": "free_agent",
             "PercentOwned": 3,
             "WaiverDate": null
@@ -1178,6 +1178,14 @@
             "WaiverDate": null
           },
           {
+            "Player": "Leonard Miller",
+            "Position": "SF,PF",
+            "TeamCode": "CHI",
+            "Availability": "free_agent",
+            "PercentOwned": 1,
+            "WaiverDate": null
+          },
+          {
             "Player": "Luke Kennard",
             "Position": "SG,SF",
             "TeamCode": "PHX",
@@ -1242,14 +1250,6 @@
             "WaiverDate": null
           },
           {
-            "Player": "Leonard Miller",
-            "Position": "SF,PF",
-            "TeamCode": "CHI",
-            "Availability": "free_agent",
-            "PercentOwned": null,
-            "WaiverDate": null
-          },
-          {
             "Player": "Daeqwon Plowden",
             "Position": "SG,SF",
             "TeamCode": "SAC",
@@ -1271,8 +1271,8 @@
     "Schedule": {
       "Status": "ok",
       "Source": "NBA official schedule",
-      "CheckedAtUtc": "2026-12-12T19:24:20.118Z",
-      "RetrievedAtUtc": "2026-12-12T19:24:20.118Z",
+      "CheckedAtUtc": "2026-12-13T09:22:28.792Z",
+      "RetrievedAtUtc": "2026-12-13T09:22:28.792Z",
       "SourceUpdatedAtUtc": null,
       "ErrorType": null,
       "Data": {
