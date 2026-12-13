@@ -1,23 +1,22 @@
 {
   "SchemaVersion": 1,
-  "Status": "waiting",
-  "GeneratedAtUtc": "2026-12-12T10:13:30.425Z",
-  "ReportDateET": "2026-12-11",
+  "Status": "insufficient_data",
+  "GeneratedAtUtc": "2026-12-13T09:22:30.809Z",
+  "ReportDateET": "2026-12-12",
   "Strategy": "aggressive_week",
   "Reasons": [
     "目前沒有候選通過全部加入條件，不以共用市場名單代替推薦。",
-    "另有39位可依本隊缺口做條件式觀察；觀察與加入建議分開顯示。",
-    "等待完賽期間尚未重新核實本隊缺口與比較球員；已清除舊觀察適配及不再合格的加入項目，待下一份完整報告重算。"
+    "目前也沒有足夠依據整理本隊的觀察人選；不回填自由市場前幾名。"
   ],
   "Candidates": [],
   "WatchCandidates": [],
   "DropReviews": [
     {
-      "Player": "Brayden Burries",
-      "TeamCode": "MIL",
+      "Player": "Darius Garland",
+      "TeamCode": "LAC",
       "SampleGames7": 2,
       "SampleGames14": 5,
-      "RemainingGames": 1,
+      "RemainingGames": 0,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
@@ -29,37 +28,35 @@
     {
       "Player": "Donovan Mitchell",
       "TeamCode": "CLE",
-      "SampleGames7": 2,
-      "SampleGames14": 5,
-      "RemainingGames": 1,
-      "Review": "保留：目前Yahoo標示不可丟棄；原報告表現比較未重算。",
+      "SampleGames7": 3,
+      "SampleGames14": 6,
+      "RemainingGames": 0,
+      "Review": "保留：Yahoo標示不可丟棄",
       "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
       ],
       "Protected": true
     },
     {
-      "Player": "Terrence Shannon Jr.",
-      "TeamCode": "MIN",
-      "SampleGames7": 2,
+      "Player": "Kyshawn George",
+      "TeamCode": "WAS",
+      "SampleGames7": 3,
       "SampleGames14": 5,
-      "RemainingGames": 1,
+      "RemainingGames": 0,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": false
     },
     {
-      "Player": "Kyshawn George",
-      "TeamCode": "WAS",
-      "SampleGames7": 2,
-      "SampleGames14": 5,
-      "RemainingGames": 1,
+      "Player": "Zach LaVine",
+      "TeamCode": "SAC",
+      "SampleGames7": 0,
+      "SampleGames14": 0,
+      "RemainingGames": 0,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
@@ -72,9 +69,9 @@
       "Player": "Alperen Şengün",
       "TeamCode": "HOU",
       "SampleGames7": 2,
-      "SampleGames14": 5,
+      "SampleGames14": 4,
       "RemainingGames": 0,
-      "Review": "保留：目前Yahoo標示不可丟棄；原報告表現比較未重算。",
+      "Review": "保留：Yahoo標示不可丟棄",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
         "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
@@ -97,43 +94,15 @@
       "Protected": false
     },
     {
-      "Player": "Goga Bitadze",
-      "TeamCode": "ORL",
+      "Player": "Ivica Zubac",
+      "TeamCode": "IND",
       "SampleGames7": 2,
-      "SampleGames14": 5,
-      "RemainingGames": 1,
-      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
-      ],
-      "Protected": false
-    },
-    {
-      "Player": "Robert Williams III",
-      "TeamCode": "POR",
-      "SampleGames7": 2,
-      "SampleGames14": 2,
-      "RemainingGames": 1,
-      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
-      ],
-      "Protected": false
-    },
-    {
-      "Player": "Darius Garland",
-      "TeamCode": "LAC",
-      "SampleGames7": 2,
-      "SampleGames14": 5,
+      "SampleGames14": 4,
       "RemainingGames": 0,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": false
@@ -147,34 +116,46 @@
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+      ],
+      "Protected": false
+    },
+    {
+      "Player": "Robert Williams III",
+      "TeamCode": "POR",
+      "SampleGames7": 2,
+      "SampleGames14": 3,
+      "RemainingGames": 0,
+      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+      "Reasons": [
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
         "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": false
     },
     {
-      "Player": "Ivica Zubac",
-      "TeamCode": "IND",
-      "SampleGames7": 2,
+      "Player": "Goga Bitadze",
+      "TeamCode": "ORL",
+      "SampleGames7": 3,
       "SampleGames14": 5,
       "RemainingGames": 0,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
         "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": false
     },
     {
-      "Player": "Zach LaVine",
-      "TeamCode": "SAC",
-      "SampleGames7": 0,
-      "SampleGames14": 0,
+      "Player": "Brayden Burries",
+      "TeamCode": "MIL",
+      "SampleGames7": 3,
+      "SampleGames14": 5,
       "RemainingGames": 0,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
         "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
@@ -185,7 +166,7 @@
       "TeamCode": "MEM",
       "SampleGames7": 0,
       "SampleGames14": 0,
-      "RemainingGames": 1,
+      "RemainingGames": 0,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
@@ -199,11 +180,25 @@
       "TeamCode": "MIL",
       "SampleGames7": 2,
       "SampleGames14": 4,
-      "RemainingGames": 1,
+      "RemainingGames": 0,
       "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
+        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+      ],
+      "Protected": false
+    },
+    {
+      "Player": "Terrence Shannon Jr.",
+      "TeamCode": "MIN",
+      "SampleGames7": 2,
+      "SampleGames14": 5,
+      "RemainingGames": 0,
+      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+      "Reasons": [
+        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
+        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
       ],
       "Protected": false
@@ -211,44 +206,26 @@
   ],
   "Sources": [
     {
-      "Name": "本次Flaim / Yahoo候選現況核對 Roster",
-      "RetrievedAtUtc": "2026-12-12T19:24:03.684Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": null
-    },
-    {
-      "Name": "本次Flaim / Yahoo候選現況核對 Market",
-      "RetrievedAtUtc": "2026-12-12T19:24:07.326Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": null
-    },
-    {
-      "Name": "本次NBA官方傷勢候選現況核對",
-      "RetrievedAtUtc": "2026-12-12T19:23:43.879Z",
-      "SourceUpdatedAtUtc": "2026-12-12T19:15:00.000Z",
-      "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_02_15PM.pdf"
-    },
-    {
       "Name": "Flaim / Yahoo Roster",
-      "RetrievedAtUtc": "2026-12-12T10:13:12.659Z",
+      "RetrievedAtUtc": "2026-12-13T09:22:16.905Z",
       "SourceUpdatedAtUtc": null,
       "Url": null
     },
     {
       "Name": "Flaim / Yahoo Market",
-      "RetrievedAtUtc": "2026-12-12T10:13:15.425Z",
+      "RetrievedAtUtc": "2026-12-13T09:22:19.674Z",
       "SourceUpdatedAtUtc": null,
       "Url": null
     },
     {
       "Name": "Flaim / Yahoo Matchup",
-      "RetrievedAtUtc": "2026-12-12T10:13:13.081Z",
+      "RetrievedAtUtc": "2026-12-13T09:22:17.296Z",
       "SourceUpdatedAtUtc": null,
       "Url": null
     },
     {
       "Name": "Flaim / Yahoo Budget",
-      "RetrievedAtUtc": "2026-12-12T10:13:13.914Z",
+      "RetrievedAtUtc": "2026-12-13T09:22:18.157Z",
       "SourceUpdatedAtUtc": null,
       "Url": null
     },
@@ -260,27 +237,75 @@
     },
     {
       "Name": "NBA官方完整比賽日",
-      "RetrievedAtUtc": "2026-12-12T10:12:57.076Z",
+      "RetrievedAtUtc": "2026-12-13T09:22:05.108Z",
       "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/games?date=2026-12-11"
+      "Url": "https://www.nba.com/games?date=2026-12-12"
     },
     {
       "Name": "NBA官方傷勢報告",
-      "RetrievedAtUtc": "2026-12-12T10:12:59.898Z",
-      "SourceUpdatedAtUtc": "2026-12-12T10:00:00.000Z",
-      "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_05_00AM.pdf"
+      "RetrievedAtUtc": "2026-12-13T09:22:06.358Z",
+      "SourceUpdatedAtUtc": "2026-12-13T09:15:00.000Z",
+      "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_04_15AM.pdf"
     },
     {
       "Name": "NBA官方週賽程",
-      "RetrievedAtUtc": "2026-12-12T10:13:29.299Z",
+      "RetrievedAtUtc": "2026-12-13T09:22:29.731Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/teams"
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-11T23:03:35.711Z",
+      "RetrievedAtUtc": "2026-12-13T09:22:05.214Z",
       "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/hou-vs-lac-0022601226/box-score"
+      "Url": "https://www.nba.com/game/mil-vs-mem-0022600341/box-score"
+    },
+    {
+      "Name": "NBA官方比賽統計",
+      "RetrievedAtUtc": "2026-12-13T09:22:05.523Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/game/gsw-vs-cle-0022600344/box-score"
+    },
+    {
+      "Name": "NBA官方比賽統計",
+      "RetrievedAtUtc": "2026-12-13T09:22:05.313Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/game/cha-vs-was-0022600342/box-score"
+    },
+    {
+      "Name": "NBA官方比賽統計",
+      "RetrievedAtUtc": "2026-12-13T09:22:05.429Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/game/orl-vs-phi-0022600343/box-score"
+    },
+    {
+      "Name": "NBA官方比賽統計",
+      "RetrievedAtUtc": "2026-12-13T09:22:05.949Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/game/atl-vs-por-0022600348/box-score"
+    },
+    {
+      "Name": "NBA官方比賽統計",
+      "RetrievedAtUtc": "2026-12-13T09:22:05.642Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/game/nyk-vs-mia-0022600345/box-score"
+    },
+    {
+      "Name": "NBA官方比賽統計",
+      "RetrievedAtUtc": "2026-12-13T09:22:05.744Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/game/min-vs-phx-0022600346/box-score"
+    },
+    {
+      "Name": "NBA官方比賽統計",
+      "RetrievedAtUtc": "2026-12-13T09:22:05.839Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/game/den-vs-uta-0022600347/box-score"
+    },
+    {
+      "Name": "NBA官方比賽統計",
+      "RetrievedAtUtc": "2026-12-11T23:03:29.606Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/game/tor-vs-mil-0022601221/box-score"
     },
     {
       "Name": "NBA官方比賽統計",
@@ -302,21 +327,9 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-11T23:03:31.129Z",
+      "RetrievedAtUtc": "2026-12-11T23:03:35.711Z",
       "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/okc-vs-phx-0022601222/box-score"
-    },
-    {
-      "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-11T23:03:30.209Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/por-vs-dal-0022601228/box-score"
-    },
-    {
-      "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-11T23:03:26.201Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/chi-vs-orl-0022601217/box-score"
+      "Url": "https://www.nba.com/game/hou-vs-lac-0022601226/box-score"
     },
     {
       "Name": "NBA官方比賽統計",
@@ -326,9 +339,21 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-11T23:03:29.606Z",
+      "RetrievedAtUtc": "2026-12-11T23:03:26.201Z",
       "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/tor-vs-mil-0022601221/box-score"
+      "Url": "https://www.nba.com/game/chi-vs-orl-0022601217/box-score"
+    },
+    {
+      "Name": "NBA官方比賽統計",
+      "RetrievedAtUtc": "2026-12-11T23:03:30.209Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/game/por-vs-dal-0022601228/box-score"
+    },
+    {
+      "Name": "NBA官方比賽統計",
+      "RetrievedAtUtc": "2026-12-11T23:03:31.129Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/game/okc-vs-phx-0022601222/box-score"
     },
     {
       "Name": "NBA官方比賽統計",
@@ -344,7 +369,7 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-12T10:12:56.802Z",
+      "RetrievedAtUtc": "2026-12-13T09:22:05.006Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/uta-vs-lal-0022601224/box-score"
     },
@@ -368,15 +393,15 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-08T05:02:34.064Z",
+      "RetrievedAtUtc": "2026-12-13T09:22:04.960Z",
       "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/mia-vs-ind-0022601212/box-score"
+      "Url": "https://www.nba.com/game/gsw-vs-nop-0022601215/box-score"
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-12T10:12:56.320Z",
+      "RetrievedAtUtc": "2026-12-08T05:02:34.064Z",
       "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/gsw-vs-nop-0022601215/box-score"
+      "Url": "https://www.nba.com/game/mia-vs-ind-0022601212/box-score"
     },
     {
       "Name": "NBA官方比賽統計",
@@ -392,9 +417,9 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-07T04:38:14.522Z",
+      "RetrievedAtUtc": "2026-12-07T04:38:14.019Z",
       "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/lac-vs-min-0022601209/box-score"
+      "Url": "https://www.nba.com/game/mil-vs-uta-0022601206/box-score"
     },
     {
       "Name": "NBA官方比賽統計",
@@ -404,27 +429,27 @@
     },
     {
       "Name": "NBA官方比賽統計",
+      "RetrievedAtUtc": "2026-12-07T04:38:14.522Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/game/lac-vs-min-0022601209/box-score"
+    },
+    {
+      "Name": "NBA官方比賽統計",
+      "RetrievedAtUtc": "2026-12-13T09:22:04.703Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/game/was-vs-nyk-0022601208/box-score"
+    },
+    {
+      "Name": "NBA官方比賽統計",
       "RetrievedAtUtc": "2026-12-07T04:38:13.856Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/phx-vs-hou-0022601205/box-score"
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-12T10:12:55.548Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/was-vs-nyk-0022601208/box-score"
-    },
-    {
-      "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-12T10:12:55.920Z",
+      "RetrievedAtUtc": "2026-12-13T09:22:05.169Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/lal-vs-okc-0022601210/box-score"
-    },
-    {
-      "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-07T04:38:14.019Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/mil-vs-uta-0022601206/box-score"
     },
     {
       "Name": "NBA官方比賽統計",
@@ -464,7 +489,7 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-12T10:12:55.442Z",
+      "RetrievedAtUtc": "2026-12-13T09:22:04.576Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/was-vs-mia-0022600337/box-score"
     },
@@ -476,9 +501,27 @@
     },
     {
       "Name": "NBA官方比賽統計",
+      "RetrievedAtUtc": "2026-12-03T06:15:28.410Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/game/nyk-vs-mil-0022600331/box-score"
+    },
+    {
+      "Name": "NBA官方比賽統計",
       "RetrievedAtUtc": "2026-12-03T06:15:29.595Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/min-vs-lac-0022600335/box-score"
+    },
+    {
+      "Name": "NBA官方比賽統計",
+      "RetrievedAtUtc": "2026-12-03T06:15:28.925Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/game/lal-vs-nop-0022600332/box-score"
+    },
+    {
+      "Name": "NBA官方比賽統計",
+      "RetrievedAtUtc": "2026-12-03T06:15:28.502Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/game/orl-vs-dal-0022600330/box-score"
     },
     {
       "Name": "NBA官方比賽統計",
@@ -491,24 +534,6 @@
       "RetrievedAtUtc": "2026-12-03T06:15:29.132Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/ind-vs-atl-0022600336/box-score"
-    },
-    {
-      "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-03T06:15:28.502Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/orl-vs-dal-0022600330/box-score"
-    },
-    {
-      "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-03T06:15:28.925Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/lal-vs-nop-0022600332/box-score"
-    },
-    {
-      "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-03T06:15:28.410Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/nyk-vs-mil-0022600331/box-score"
     },
     {
       "Name": "NBA官方比賽統計",
@@ -542,12 +567,6 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-02T09:32:03.160Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/lac-vs-phx-0022600324/box-score"
-    },
-    {
-      "Name": "NBA官方比賽統計",
       "RetrievedAtUtc": "2026-12-02T09:32:02.229Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/ind-vs-cle-0022600319/box-score"
@@ -563,6 +582,12 @@
       "RetrievedAtUtc": "2026-12-02T09:32:03.054Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/tor-vs-hou-0022600323/box-score"
+    },
+    {
+      "Name": "NBA官方比賽統計",
+      "RetrievedAtUtc": "2026-12-02T09:32:03.160Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/game/lac-vs-phx-0022600324/box-score"
     },
     {
       "Name": "NBA官方比賽統計",
@@ -590,9 +615,9 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-01T06:09:29.897Z",
+      "RetrievedAtUtc": "2026-12-01T06:09:31.635Z",
       "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/lal-vs-hou-0022600315/box-score"
+      "Url": "https://www.nba.com/game/sas-vs-mil-0022600317/box-score"
     },
     {
       "Name": "NBA官方比賽統計",
@@ -602,63 +627,15 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-01T06:09:27.476Z",
+      "RetrievedAtUtc": "2026-12-01T06:09:29.897Z",
       "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/okc-vs-bkn-0022600314/box-score"
+      "Url": "https://www.nba.com/game/lal-vs-hou-0022600315/box-score"
     },
     {
       "Name": "NBA官方比賽統計",
       "RetrievedAtUtc": "2026-12-01T06:09:32.169Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/nop-vs-sac-0022600318/box-score"
-    },
-    {
-      "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-01T06:09:31.635Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/sas-vs-mil-0022600317/box-score"
-    },
-    {
-      "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-01T06:09:26.946Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/den-vs-det-0022600313/box-score"
-    },
-    {
-      "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-01T06:09:30.424Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/bos-vs-dal-0022600316/box-score"
-    },
-    {
-      "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-11-30T05:13:32.486Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/lac-vs-gsw-0022600310/box-score"
-    },
-    {
-      "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-11-30T05:13:29.777Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/mia-vs-cle-0022600305/box-score"
-    },
-    {
-      "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-11-30T05:13:32.865Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/min-vs-sac-0022600311/box-score"
-    },
-    {
-      "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-12T10:12:54.878Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/nop-vs-por-0022600309/box-score"
-    },
-    {
-      "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-11-30T05:13:31.011Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/orl-vs-det-0022600306/box-score"
     }
   ],
   "Week": {
@@ -671,8 +648,6 @@
     "以下為7/14日樣本與排定場次的情境估算，非實際出賽或類別勝率保證。",
     "對手後續增量、可用欄位、每週Add餘額與操作合法性仍需在Yahoo確認。",
     "本週剩餘Add未知或來源已過期；沒有從每週上限或觀察交易筆數推算可用額度。",
-    "Yahoo對戰週起訖與時區未核實；場次僅採標示的台灣日曆週，不宣稱等同Yahoo計次期間。",
-    "目前目標美東2026-12-12尚未全部完賽；保留美東2026-12-11舊報告與原產生時間，未當作新完賽建議。",
-    "等待期間只另行核對目前持有／取得狀態、官方傷勢與保護標記；原GeneratedAtUtc、報告日期、樣本、剩餘場次及表現估算均未更新，也未產生新排序。"
+    "Yahoo對戰週起訖與時區未核實；場次僅採標示的台灣日曆週，不宣稱等同Yahoo計次期間。"
   ]
 }
