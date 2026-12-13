@@ -2,8 +2,8 @@
   "SchemaVersion": 1,
   "Status": "ok",
   "Source": "NBA official schedule",
-  "CheckedAtUtc": "2026-12-13T09:45:01.750Z",
-  "RetrievedAtUtc": "2026-12-13T09:45:01.750Z",
+  "CheckedAtUtc": "2026-12-13T18:56:22.761Z",
+  "RetrievedAtUtc": "2026-12-13T18:56:22.761Z",
   "SourceUpdatedAtUtc": null,
   "ErrorType": null,
   "PeriodBasis": "taipei_calendar",
@@ -11,10 +11,10 @@
   "YahooWeekBoundsKnown": false,
   "YahooWeek": 7,
   "YahooWeekTimeZone": null,
-  "RangeStartDateTaipei": "2026-12-07",
-  "RangeEndDateTaipei": "2026-12-13",
-  "PeriodStartAtUtc": "2026-12-06T16:00:00.000Z",
-  "PeriodEndExclusiveAtUtc": "2026-12-13T16:00:00.000Z",
+  "RangeStartDateTaipei": "2026-12-14",
+  "RangeEndDateTaipei": "2026-12-20",
+  "PeriodStartAtUtc": "2026-12-13T16:00:00.000Z",
+  "PeriodEndExclusiveAtUtc": "2026-12-20T16:00:00.000Z",
   "TimeZone": "Asia/Taipei",
   "CoverageVerified": true,
   "UnavailableDates": [],
@@ -61,181 +61,285 @@
     "BRK": "BKN"
   },
   "SourceUrls": [
-    "https://www.nba.com/game/0022600341",
-    "https://www.nba.com/game/0022600342",
-    "https://www.nba.com/game/0022600343",
-    "https://www.nba.com/game/0022600344",
-    "https://www.nba.com/game/0022600345",
-    "https://www.nba.com/game/0022600346",
-    "https://www.nba.com/game/0022600347",
-    "https://www.nba.com/game/0022600348",
-    "https://www.nba.com/game/0022601205",
-    "https://www.nba.com/game/0022601206",
-    "https://www.nba.com/game/0022601207",
-    "https://www.nba.com/game/0022601208",
-    "https://www.nba.com/game/0022601209",
-    "https://www.nba.com/game/0022601210",
-    "https://www.nba.com/game/0022601211",
-    "https://www.nba.com/game/0022601212",
-    "https://www.nba.com/game/0022601213",
-    "https://www.nba.com/game/0022601214",
-    "https://www.nba.com/game/0022601215",
-    "https://www.nba.com/game/0022601216",
-    "https://www.nba.com/game/0022601217",
-    "https://www.nba.com/game/0022601218",
-    "https://www.nba.com/game/0022601219",
-    "https://www.nba.com/game/0022601220",
-    "https://www.nba.com/game/0022601221",
-    "https://www.nba.com/game/0022601222",
-    "https://www.nba.com/game/0022601223",
-    "https://www.nba.com/game/0022601224",
-    "https://www.nba.com/game/0022601225",
-    "https://www.nba.com/game/0022601226",
-    "https://www.nba.com/game/0022601227",
-    "https://www.nba.com/game/0022601228",
-    "https://www.nba.com/game/0022601229",
-    "https://www.nba.com/game/0022601230",
-    "https://www.nba.com/game/0062600001",
-    "https://www.nba.com/games?date=2026-12-06",
-    "https://www.nba.com/games?date=2026-12-07",
-    "https://www.nba.com/games?date=2026-12-08",
-    "https://www.nba.com/games?date=2026-12-09",
-    "https://www.nba.com/games?date=2026-12-10",
-    "https://www.nba.com/games?date=2026-12-11",
-    "https://www.nba.com/games?date=2026-12-12",
+    "https://www.nba.com/game/0022600349",
+    "https://www.nba.com/game/0022600350",
+    "https://www.nba.com/game/0022600351",
+    "https://www.nba.com/game/0022600352",
+    "https://www.nba.com/game/0022600353",
+    "https://www.nba.com/game/0022600354",
+    "https://www.nba.com/game/0022600355",
+    "https://www.nba.com/game/0022600356",
+    "https://www.nba.com/game/0022600357",
+    "https://www.nba.com/game/0022600358",
+    "https://www.nba.com/game/0022600359",
+    "https://www.nba.com/game/0022600360",
+    "https://www.nba.com/game/0022600361",
+    "https://www.nba.com/game/0022600362",
+    "https://www.nba.com/game/0022600363",
+    "https://www.nba.com/game/0022600364",
+    "https://www.nba.com/game/0022600365",
+    "https://www.nba.com/game/0022600366",
+    "https://www.nba.com/game/0022600367",
+    "https://www.nba.com/game/0022600368",
+    "https://www.nba.com/game/0022600369",
+    "https://www.nba.com/game/0022600370",
+    "https://www.nba.com/game/0022600371",
+    "https://www.nba.com/game/0022600372",
+    "https://www.nba.com/game/0022600373",
+    "https://www.nba.com/game/0022600374",
+    "https://www.nba.com/game/0022600375",
+    "https://www.nba.com/game/0022600376",
+    "https://www.nba.com/game/0022600377",
+    "https://www.nba.com/game/0022600378",
+    "https://www.nba.com/game/0022600379",
+    "https://www.nba.com/game/0022600380",
+    "https://www.nba.com/game/0022600381",
+    "https://www.nba.com/game/0022600382",
+    "https://www.nba.com/game/0022600383",
+    "https://www.nba.com/game/0022600384",
+    "https://www.nba.com/game/0022600385",
+    "https://www.nba.com/game/0022600386",
+    "https://www.nba.com/game/0022600387",
+    "https://www.nba.com/game/0022600388",
+    "https://www.nba.com/game/0022600389",
+    "https://www.nba.com/game/0022600390",
+    "https://www.nba.com/game/0022600391",
+    "https://www.nba.com/game/0022600392",
+    "https://www.nba.com/game/0022600393",
+    "https://www.nba.com/game/0022600394",
+    "https://www.nba.com/game/0022600395",
+    "https://www.nba.com/game/0022600396",
+    "https://www.nba.com/game/0022600397",
+    "https://www.nba.com/game/0022600398",
+    "https://www.nba.com/game/0022600399",
     "https://www.nba.com/games?date=2026-12-13",
+    "https://www.nba.com/games?date=2026-12-14",
+    "https://www.nba.com/games?date=2026-12-15",
+    "https://www.nba.com/games?date=2026-12-16",
+    "https://www.nba.com/games?date=2026-12-17",
+    "https://www.nba.com/games?date=2026-12-18",
+    "https://www.nba.com/games?date=2026-12-19",
+    "https://www.nba.com/games?date=2026-12-20",
     "https://www.nba.com/teams"
   ],
   "Teams": [
     {
       "TeamCode": "ATL",
       "Team": "Atlanta Hawks",
-      "TotalGames": 2,
-      "RemainingGames": 0,
+      "TotalGames": 3,
+      "RemainingGames": 3,
       "DatesTaipei": [
-        "2026-12-09",
-        "2026-12-13"
+        "2026-12-15",
+        "2026-12-18",
+        "2026-12-20"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-15",
+        "2026-12-18",
+        "2026-12-20"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-09T08:00:00+08:00",
-          "OpponentCode": "BOS",
-          "Opponent": "Boston Celtics",
-          "SourceUrl": "https://www.nba.com/game/0022601229"
+          "StartAtTaipei": "2026-12-15T10:00:00+08:00",
+          "OpponentCode": "PHX",
+          "Opponent": "Phoenix Suns",
+          "SourceUrl": "https://www.nba.com/game/0022600363"
         },
         {
-          "StartAtTaipei": "2026-12-13T11:00:00+08:00",
-          "OpponentCode": "POR",
-          "Opponent": "Portland Trail Blazers",
-          "SourceUrl": "https://www.nba.com/game/0022600348"
+          "StartAtTaipei": "2026-12-18T10:00:00+08:00",
+          "OpponentCode": "DEN",
+          "Opponent": "Denver Nuggets",
+          "SourceUrl": "https://www.nba.com/game/0022600383"
+        },
+        {
+          "StartAtTaipei": "2026-12-20T08:00:00+08:00",
+          "OpponentCode": "ORL",
+          "Opponent": "Orlando Magic",
+          "SourceUrl": "https://www.nba.com/game/0022600397"
         }
       ]
     },
     {
       "TeamCode": "BOS",
       "Team": "Boston Celtics",
-      "TotalGames": 2,
-      "RemainingGames": 0,
+      "TotalGames": 4,
+      "RemainingGames": 4,
       "DatesTaipei": [
-        "2026-12-09",
-        "2026-12-12"
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-09T08:00:00+08:00",
-          "OpponentCode": "ATL",
-          "Opponent": "Atlanta Hawks",
-          "SourceUrl": "https://www.nba.com/game/0022601229"
+          "StartAtTaipei": "2026-12-14T04:00:00+08:00",
+          "OpponentCode": "BKN",
+          "Opponent": "Brooklyn Nets",
+          "SourceUrl": "https://www.nba.com/game/0022600349"
         },
         {
-          "StartAtTaipei": "2026-12-12T09:00:00+08:00",
-          "OpponentCode": "SAS",
-          "Opponent": "San Antonio Spurs",
-          "SourceUrl": "https://www.nba.com/game/0062600001"
+          "StartAtTaipei": "2026-12-15T08:30:00+08:00",
+          "OpponentCode": "WAS",
+          "Opponent": "Washington Wizards",
+          "SourceUrl": "https://www.nba.com/game/0022600358"
+        },
+        {
+          "StartAtTaipei": "2026-12-17T08:00:00+08:00",
+          "OpponentCode": "WAS",
+          "Opponent": "Washington Wizards",
+          "SourceUrl": "https://www.nba.com/game/0022600368"
+        },
+        {
+          "StartAtTaipei": "2026-12-19T08:30:00+08:00",
+          "OpponentCode": "UTA",
+          "Opponent": "Utah Jazz",
+          "SourceUrl": "https://www.nba.com/game/0022600387"
         }
       ]
     },
     {
       "TeamCode": "BKN",
       "Team": "Brooklyn Nets",
-      "TotalGames": 2,
-      "RemainingGames": 0,
+      "TotalGames": 4,
+      "RemainingGames": 4,
       "DatesTaipei": [
-        "2026-12-08",
-        "2026-12-11"
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-08T09:00:00+08:00",
-          "OpponentCode": "CHI",
-          "Opponent": "Chicago Bulls",
-          "SourceUrl": "https://www.nba.com/game/0022601214"
+          "StartAtTaipei": "2026-12-14T04:00:00+08:00",
+          "OpponentCode": "BOS",
+          "Opponent": "Boston Celtics",
+          "SourceUrl": "https://www.nba.com/game/0022600349"
         },
         {
-          "StartAtTaipei": "2026-12-11T08:30:00+08:00",
-          "OpponentCode": "NOP",
-          "Opponent": "New Orleans Pelicans",
-          "SourceUrl": "https://www.nba.com/game/0022601219"
+          "StartAtTaipei": "2026-12-15T08:00:00+08:00",
+          "OpponentCode": "DET",
+          "Opponent": "Detroit Pistons",
+          "SourceUrl": "https://www.nba.com/game/0022600356"
+        },
+        {
+          "StartAtTaipei": "2026-12-17T08:30:00+08:00",
+          "OpponentCode": "DAL",
+          "Opponent": "Dallas Mavericks",
+          "SourceUrl": "https://www.nba.com/game/0022600373"
+        },
+        {
+          "StartAtTaipei": "2026-12-19T08:30:00+08:00",
+          "OpponentCode": "ORL",
+          "Opponent": "Orlando Magic",
+          "SourceUrl": "https://www.nba.com/game/0022600388"
         }
       ]
     },
     {
       "TeamCode": "CHA",
       "Team": "Charlotte Hornets",
-      "TotalGames": 3,
-      "RemainingGames": 0,
+      "TotalGames": 4,
+      "RemainingGames": 4,
       "DatesTaipei": [
-        "2026-12-08",
-        "2026-12-11",
-        "2026-12-13"
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-20"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-20"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-08T08:30:00+08:00",
+          "StartAtTaipei": "2026-12-15T08:00:00+08:00",
           "OpponentCode": "TOR",
           "Opponent": "Toronto Raptors",
-          "SourceUrl": "https://www.nba.com/game/0022601213"
+          "SourceUrl": "https://www.nba.com/game/0022600355"
         },
         {
-          "StartAtTaipei": "2026-12-11T08:00:00+08:00",
-          "OpponentCode": "NYK",
-          "Opponent": "New York Knicks",
-          "SourceUrl": "https://www.nba.com/game/0022601216"
+          "StartAtTaipei": "2026-12-17T08:00:00+08:00",
+          "OpponentCode": "LAC",
+          "Opponent": "LA Clippers",
+          "SourceUrl": "https://www.nba.com/game/0022600369"
         },
         {
-          "StartAtTaipei": "2026-12-13T08:00:00+08:00",
-          "OpponentCode": "WAS",
-          "Opponent": "Washington Wizards",
-          "SourceUrl": "https://www.nba.com/game/0022600342"
+          "StartAtTaipei": "2026-12-19T08:00:00+08:00",
+          "OpponentCode": "OKC",
+          "Opponent": "Oklahoma City Thunder",
+          "SourceUrl": "https://www.nba.com/game/0022600384"
+        },
+        {
+          "StartAtTaipei": "2026-12-20T07:00:00+08:00",
+          "OpponentCode": "POR",
+          "Opponent": "Portland Trail Blazers",
+          "SourceUrl": "https://www.nba.com/game/0022600396"
         }
       ]
     },
     {
       "TeamCode": "CHI",
       "Team": "Chicago Bulls",
-      "TotalGames": 2,
-      "RemainingGames": 0,
+      "TotalGames": 5,
+      "RemainingGames": 5,
       "DatesTaipei": [
-        "2026-12-08",
-        "2026-12-11"
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-20"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-20"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-08T09:00:00+08:00",
-          "OpponentCode": "BKN",
-          "Opponent": "Brooklyn Nets",
-          "SourceUrl": "https://www.nba.com/game/0022601214"
+          "StartAtTaipei": "2026-12-14T07:00:00+08:00",
+          "OpponentCode": "HOU",
+          "Opponent": "Houston Rockets",
+          "SourceUrl": "https://www.nba.com/game/0022600352"
         },
         {
-          "StartAtTaipei": "2026-12-11T08:00:00+08:00",
-          "OpponentCode": "ORL",
-          "Opponent": "Orlando Magic",
-          "SourceUrl": "https://www.nba.com/game/0022601217"
+          "StartAtTaipei": "2026-12-15T09:00:00+08:00",
+          "OpponentCode": "MIA",
+          "Opponent": "Miami Heat",
+          "SourceUrl": "https://www.nba.com/game/0022600359"
+        },
+        {
+          "StartAtTaipei": "2026-12-17T09:00:00+08:00",
+          "OpponentCode": "UTA",
+          "Opponent": "Utah Jazz",
+          "SourceUrl": "https://www.nba.com/game/0022600375"
+        },
+        {
+          "StartAtTaipei": "2026-12-19T09:00:00+08:00",
+          "OpponentCode": "SAS",
+          "Opponent": "San Antonio Spurs",
+          "SourceUrl": "https://www.nba.com/game/0022600395"
+        },
+        {
+          "StartAtTaipei": "2026-12-20T09:00:00+08:00",
+          "OpponentCode": "DAL",
+          "Opponent": "Dallas Mavericks",
+          "SourceUrl": "https://www.nba.com/game/0022600398"
         }
       ]
     },
@@ -243,49 +347,79 @@
       "TeamCode": "CLE",
       "Team": "Cleveland Cavaliers",
       "TotalGames": 3,
-      "RemainingGames": 0,
+      "RemainingGames": 3,
       "DatesTaipei": [
-        "2026-12-07",
-        "2026-12-11",
-        "2026-12-13"
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-07T07:00:00+08:00",
+          "StartAtTaipei": "2026-12-16T09:00:00+08:00",
+          "OpponentCode": "SAS",
+          "Opponent": "San Antonio Spurs",
+          "SourceUrl": "https://www.nba.com/game/0022600366"
+        },
+        {
+          "StartAtTaipei": "2026-12-17T08:00:00+08:00",
           "OpponentCode": "ORL",
           "Opponent": "Orlando Magic",
-          "SourceUrl": "https://www.nba.com/game/0022601207"
+          "SourceUrl": "https://www.nba.com/game/0022600372"
         },
         {
-          "StartAtTaipei": "2026-12-11T08:30:00+08:00",
-          "OpponentCode": "MIA",
-          "Opponent": "Miami Heat",
-          "SourceUrl": "https://www.nba.com/game/0022601220"
-        },
-        {
-          "StartAtTaipei": "2026-12-13T09:00:00+08:00",
-          "OpponentCode": "GSW",
-          "Opponent": "Golden State Warriors",
-          "SourceUrl": "https://www.nba.com/game/0022600344"
+          "StartAtTaipei": "2026-12-19T08:30:00+08:00",
+          "OpponentCode": "DET",
+          "Opponent": "Detroit Pistons",
+          "SourceUrl": "https://www.nba.com/game/0022600389"
         }
       ]
     },
     {
       "TeamCode": "DAL",
       "Team": "Dallas Mavericks",
-      "TotalGames": 1,
-      "RemainingGames": 0,
+      "TotalGames": 4,
+      "RemainingGames": 4,
       "DatesTaipei": [
-        "2026-12-11"
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-20"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-20"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-11T09:00:00+08:00",
-          "OpponentCode": "POR",
-          "Opponent": "Portland Trail Blazers",
-          "SourceUrl": "https://www.nba.com/game/0022601228"
+          "StartAtTaipei": "2026-12-15T09:00:00+08:00",
+          "OpponentCode": "MIL",
+          "Opponent": "Milwaukee Bucks",
+          "SourceUrl": "https://www.nba.com/game/0022600360"
+        },
+        {
+          "StartAtTaipei": "2026-12-17T08:30:00+08:00",
+          "OpponentCode": "BKN",
+          "Opponent": "Brooklyn Nets",
+          "SourceUrl": "https://www.nba.com/game/0022600373"
+        },
+        {
+          "StartAtTaipei": "2026-12-18T08:00:00+08:00",
+          "OpponentCode": "PHI",
+          "Opponent": "Philadelphia 76ers",
+          "SourceUrl": "https://www.nba.com/game/0022600382"
+        },
+        {
+          "StartAtTaipei": "2026-12-20T09:00:00+08:00",
+          "OpponentCode": "CHI",
+          "Opponent": "Chicago Bulls",
+          "SourceUrl": "https://www.nba.com/game/0022600398"
         }
       ]
     },
@@ -293,49 +427,79 @@
       "TeamCode": "DEN",
       "Team": "Denver Nuggets",
       "TotalGames": 3,
-      "RemainingGames": 0,
+      "RemainingGames": 3,
       "DatesTaipei": [
-        "2026-12-07",
-        "2026-12-11",
-        "2026-12-13"
+        "2026-12-16",
+        "2026-12-18",
+        "2026-12-20"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-16",
+        "2026-12-18",
+        "2026-12-20"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-07T10:00:00+08:00",
-          "OpponentCode": "SAC",
-          "Opponent": "Sacramento Kings",
-          "SourceUrl": "https://www.nba.com/game/0022601211"
+          "StartAtTaipei": "2026-12-16T12:00:00+08:00",
+          "OpponentCode": "POR",
+          "Opponent": "Portland Trail Blazers",
+          "SourceUrl": "https://www.nba.com/game/0022600367"
         },
         {
-          "StartAtTaipei": "2026-12-11T11:00:00+08:00",
-          "OpponentCode": "GSW",
-          "Opponent": "Golden State Warriors",
-          "SourceUrl": "https://www.nba.com/game/0022601223"
+          "StartAtTaipei": "2026-12-18T10:00:00+08:00",
+          "OpponentCode": "ATL",
+          "Opponent": "Atlanta Hawks",
+          "SourceUrl": "https://www.nba.com/game/0022600383"
         },
         {
-          "StartAtTaipei": "2026-12-13T10:30:00+08:00",
-          "OpponentCode": "UTA",
-          "Opponent": "Utah Jazz",
-          "SourceUrl": "https://www.nba.com/game/0022600347"
+          "StartAtTaipei": "2026-12-20T10:00:00+08:00",
+          "OpponentCode": "LAL",
+          "Opponent": "Los Angeles Lakers",
+          "SourceUrl": "https://www.nba.com/game/0022600399"
         }
       ]
     },
     {
       "TeamCode": "DET",
       "Team": "Detroit Pistons",
-      "TotalGames": 1,
-      "RemainingGames": 0,
+      "TotalGames": 4,
+      "RemainingGames": 4,
       "DatesTaipei": [
-        "2026-12-11"
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-11T08:00:00+08:00",
-          "OpponentCode": "PHI",
-          "Opponent": "Philadelphia 76ers",
-          "SourceUrl": "https://www.nba.com/game/0022601227"
+          "StartAtTaipei": "2026-12-14T06:00:00+08:00",
+          "OpponentCode": "IND",
+          "Opponent": "Indiana Pacers",
+          "SourceUrl": "https://www.nba.com/game/0022600351"
+        },
+        {
+          "StartAtTaipei": "2026-12-15T08:00:00+08:00",
+          "OpponentCode": "BKN",
+          "Opponent": "Brooklyn Nets",
+          "SourceUrl": "https://www.nba.com/game/0022600356"
+        },
+        {
+          "StartAtTaipei": "2026-12-17T08:00:00+08:00",
+          "OpponentCode": "PHX",
+          "Opponent": "Phoenix Suns",
+          "SourceUrl": "https://www.nba.com/game/0022600370"
+        },
+        {
+          "StartAtTaipei": "2026-12-19T08:30:00+08:00",
+          "OpponentCode": "CLE",
+          "Opponent": "Cleveland Cavaliers",
+          "SourceUrl": "https://www.nba.com/game/0022600389"
         }
       ]
     },
@@ -343,156 +507,231 @@
       "TeamCode": "GSW",
       "Team": "Golden State Warriors",
       "TotalGames": 3,
-      "RemainingGames": 0,
+      "RemainingGames": 3,
       "DatesTaipei": [
-        "2026-12-08",
-        "2026-12-11",
-        "2026-12-13"
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-08T09:00:00+08:00",
-          "OpponentCode": "NOP",
-          "Opponent": "New Orleans Pelicans",
-          "SourceUrl": "https://www.nba.com/game/0022601215"
+          "StartAtTaipei": "2026-12-15T09:00:00+08:00",
+          "OpponentCode": "MEM",
+          "Opponent": "Memphis Grizzlies",
+          "SourceUrl": "https://www.nba.com/game/0022600361"
         },
         {
-          "StartAtTaipei": "2026-12-11T11:00:00+08:00",
-          "OpponentCode": "DEN",
-          "Opponent": "Denver Nuggets",
-          "SourceUrl": "https://www.nba.com/game/0022601223"
+          "StartAtTaipei": "2026-12-17T08:00:00+08:00",
+          "OpponentCode": "IND",
+          "Opponent": "Indiana Pacers",
+          "SourceUrl": "https://www.nba.com/game/0022600371"
         },
         {
-          "StartAtTaipei": "2026-12-13T09:00:00+08:00",
-          "OpponentCode": "CLE",
-          "Opponent": "Cleveland Cavaliers",
-          "SourceUrl": "https://www.nba.com/game/0022600344"
+          "StartAtTaipei": "2026-12-19T08:00:00+08:00",
+          "OpponentCode": "TOR",
+          "Opponent": "Toronto Raptors",
+          "SourceUrl": "https://www.nba.com/game/0022600390"
         }
       ]
     },
     {
       "TeamCode": "HOU",
       "Team": "Houston Rockets",
-      "TotalGames": 2,
-      "RemainingGames": 0,
+      "TotalGames": 4,
+      "RemainingGames": 4,
       "DatesTaipei": [
-        "2026-12-07",
-        "2026-12-11"
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-07T04:30:00+08:00",
-          "OpponentCode": "PHX",
-          "Opponent": "Phoenix Suns",
-          "SourceUrl": "https://www.nba.com/game/0022601205"
+          "StartAtTaipei": "2026-12-14T07:00:00+08:00",
+          "OpponentCode": "CHI",
+          "Opponent": "Chicago Bulls",
+          "SourceUrl": "https://www.nba.com/game/0022600352"
         },
         {
-          "StartAtTaipei": "2026-12-11T11:30:00+08:00",
-          "OpponentCode": "LAC",
-          "Opponent": "LA Clippers",
-          "SourceUrl": "https://www.nba.com/game/0022601226"
+          "StartAtTaipei": "2026-12-15T09:30:00+08:00",
+          "OpponentCode": "NYK",
+          "Opponent": "New York Knicks",
+          "SourceUrl": "https://www.nba.com/game/0022600362"
+        },
+        {
+          "StartAtTaipei": "2026-12-17T09:30:00+08:00",
+          "OpponentCode": "MIL",
+          "Opponent": "Milwaukee Bucks",
+          "SourceUrl": "https://www.nba.com/game/0022600379"
+        },
+        {
+          "StartAtTaipei": "2026-12-19T09:00:00+08:00",
+          "OpponentCode": "MEM",
+          "Opponent": "Memphis Grizzlies",
+          "SourceUrl": "https://www.nba.com/game/0022600391"
         }
       ]
     },
     {
       "TeamCode": "IND",
       "Team": "Indiana Pacers",
-      "TotalGames": 2,
-      "RemainingGames": 0,
+      "TotalGames": 3,
+      "RemainingGames": 3,
       "DatesTaipei": [
-        "2026-12-08",
-        "2026-12-11"
+        "2026-12-14",
+        "2026-12-17",
+        "2026-12-18"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-14",
+        "2026-12-17",
+        "2026-12-18"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-08T08:00:00+08:00",
-          "OpponentCode": "MIA",
-          "Opponent": "Miami Heat",
-          "SourceUrl": "https://www.nba.com/game/0022601212"
+          "StartAtTaipei": "2026-12-14T06:00:00+08:00",
+          "OpponentCode": "DET",
+          "Opponent": "Detroit Pistons",
+          "SourceUrl": "https://www.nba.com/game/0022600351"
         },
         {
-          "StartAtTaipei": "2026-12-11T08:00:00+08:00",
-          "OpponentCode": "WAS",
-          "Opponent": "Washington Wizards",
-          "SourceUrl": "https://www.nba.com/game/0022601218"
+          "StartAtTaipei": "2026-12-17T08:00:00+08:00",
+          "OpponentCode": "GSW",
+          "Opponent": "Golden State Warriors",
+          "SourceUrl": "https://www.nba.com/game/0022600371"
+        },
+        {
+          "StartAtTaipei": "2026-12-18T08:00:00+08:00",
+          "OpponentCode": "POR",
+          "Opponent": "Portland Trail Blazers",
+          "SourceUrl": "https://www.nba.com/game/0022600381"
         }
       ]
     },
     {
       "TeamCode": "LAC",
       "Team": "LA Clippers",
-      "TotalGames": 2,
-      "RemainingGames": 0,
+      "TotalGames": 3,
+      "RemainingGames": 3,
       "DatesTaipei": [
-        "2026-12-07",
-        "2026-12-11"
+        "2026-12-14",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-14",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-07T08:00:00+08:00",
-          "OpponentCode": "MIN",
-          "Opponent": "Minnesota Timberwolves",
-          "SourceUrl": "https://www.nba.com/game/0022601209"
+          "StartAtTaipei": "2026-12-14T08:00:00+08:00",
+          "OpponentCode": "SAS",
+          "Opponent": "San Antonio Spurs",
+          "SourceUrl": "https://www.nba.com/game/0022600353"
         },
         {
-          "StartAtTaipei": "2026-12-11T11:30:00+08:00",
-          "OpponentCode": "HOU",
-          "Opponent": "Houston Rockets",
-          "SourceUrl": "https://www.nba.com/game/0022601226"
+          "StartAtTaipei": "2026-12-17T08:00:00+08:00",
+          "OpponentCode": "CHA",
+          "Opponent": "Charlotte Hornets",
+          "SourceUrl": "https://www.nba.com/game/0022600369"
+        },
+        {
+          "StartAtTaipei": "2026-12-19T09:00:00+08:00",
+          "OpponentCode": "MIA",
+          "Opponent": "Miami Heat",
+          "SourceUrl": "https://www.nba.com/game/0022600385"
         }
       ]
     },
     {
       "TeamCode": "LAL",
       "Team": "Los Angeles Lakers",
-      "TotalGames": 2,
-      "RemainingGames": 0,
+      "TotalGames": 4,
+      "RemainingGames": 4,
       "DatesTaipei": [
-        "2026-12-07",
-        "2026-12-11"
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-20"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-20"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-07T08:00:00+08:00",
-          "OpponentCode": "OKC",
-          "Opponent": "Oklahoma City Thunder",
-          "SourceUrl": "https://www.nba.com/game/0022601210"
+          "StartAtTaipei": "2026-12-15T11:00:00+08:00",
+          "OpponentCode": "NOP",
+          "Opponent": "New Orleans Pelicans",
+          "SourceUrl": "https://www.nba.com/game/0022600365"
         },
         {
-          "StartAtTaipei": "2026-12-11T11:00:00+08:00",
-          "OpponentCode": "UTA",
-          "Opponent": "Utah Jazz",
-          "SourceUrl": "https://www.nba.com/game/0022601224"
+          "StartAtTaipei": "2026-12-17T10:30:00+08:00",
+          "OpponentCode": "MIN",
+          "Opponent": "Minnesota Timberwolves",
+          "SourceUrl": "https://www.nba.com/game/0022600380"
+        },
+        {
+          "StartAtTaipei": "2026-12-19T09:00:00+08:00",
+          "OpponentCode": "MIN",
+          "Opponent": "Minnesota Timberwolves",
+          "SourceUrl": "https://www.nba.com/game/0022600393"
+        },
+        {
+          "StartAtTaipei": "2026-12-20T10:00:00+08:00",
+          "OpponentCode": "DEN",
+          "Opponent": "Denver Nuggets",
+          "SourceUrl": "https://www.nba.com/game/0022600399"
         }
       ]
     },
     {
       "TeamCode": "MEM",
       "Team": "Memphis Grizzlies",
-      "TotalGames": 2,
-      "RemainingGames": 0,
+      "TotalGames": 3,
+      "RemainingGames": 3,
       "DatesTaipei": [
-        "2026-12-09",
-        "2026-12-13"
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-09T10:30:00+08:00",
-          "OpponentCode": "SAS",
-          "Opponent": "San Antonio Spurs",
-          "SourceUrl": "https://www.nba.com/game/0022601230"
+          "StartAtTaipei": "2026-12-15T09:00:00+08:00",
+          "OpponentCode": "GSW",
+          "Opponent": "Golden State Warriors",
+          "SourceUrl": "https://www.nba.com/game/0022600361"
         },
         {
-          "StartAtTaipei": "2026-12-13T06:00:00+08:00",
-          "OpponentCode": "MIL",
-          "Opponent": "Milwaukee Bucks",
-          "SourceUrl": "https://www.nba.com/game/0022600341"
+          "StartAtTaipei": "2026-12-17T09:00:00+08:00",
+          "OpponentCode": "MIA",
+          "Opponent": "Miami Heat",
+          "SourceUrl": "https://www.nba.com/game/0022600376"
+        },
+        {
+          "StartAtTaipei": "2026-12-19T09:00:00+08:00",
+          "OpponentCode": "HOU",
+          "Opponent": "Houston Rockets",
+          "SourceUrl": "https://www.nba.com/game/0022600391"
         }
       ]
     },
@@ -500,31 +739,35 @@
       "TeamCode": "MIA",
       "Team": "Miami Heat",
       "TotalGames": 3,
-      "RemainingGames": 0,
+      "RemainingGames": 3,
       "DatesTaipei": [
-        "2026-12-08",
-        "2026-12-11",
-        "2026-12-13"
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-08T08:00:00+08:00",
-          "OpponentCode": "IND",
-          "Opponent": "Indiana Pacers",
-          "SourceUrl": "https://www.nba.com/game/0022601212"
+          "StartAtTaipei": "2026-12-15T09:00:00+08:00",
+          "OpponentCode": "CHI",
+          "Opponent": "Chicago Bulls",
+          "SourceUrl": "https://www.nba.com/game/0022600359"
         },
         {
-          "StartAtTaipei": "2026-12-11T08:30:00+08:00",
-          "OpponentCode": "CLE",
-          "Opponent": "Cleveland Cavaliers",
-          "SourceUrl": "https://www.nba.com/game/0022601220"
+          "StartAtTaipei": "2026-12-17T09:00:00+08:00",
+          "OpponentCode": "MEM",
+          "Opponent": "Memphis Grizzlies",
+          "SourceUrl": "https://www.nba.com/game/0022600376"
         },
         {
-          "StartAtTaipei": "2026-12-13T09:30:00+08:00",
-          "OpponentCode": "NYK",
-          "Opponent": "New York Knicks",
-          "SourceUrl": "https://www.nba.com/game/0022600345"
+          "StartAtTaipei": "2026-12-19T09:00:00+08:00",
+          "OpponentCode": "LAC",
+          "Opponent": "LA Clippers",
+          "SourceUrl": "https://www.nba.com/game/0022600385"
         }
       ]
     },
@@ -532,31 +775,35 @@
       "TeamCode": "MIL",
       "Team": "Milwaukee Bucks",
       "TotalGames": 3,
-      "RemainingGames": 0,
+      "RemainingGames": 3,
       "DatesTaipei": [
-        "2026-12-07",
-        "2026-12-11",
-        "2026-12-13"
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-07T06:00:00+08:00",
-          "OpponentCode": "UTA",
-          "Opponent": "Utah Jazz",
-          "SourceUrl": "https://www.nba.com/game/0022601206"
+          "StartAtTaipei": "2026-12-15T09:00:00+08:00",
+          "OpponentCode": "DAL",
+          "Opponent": "Dallas Mavericks",
+          "SourceUrl": "https://www.nba.com/game/0022600360"
         },
         {
-          "StartAtTaipei": "2026-12-11T09:00:00+08:00",
-          "OpponentCode": "TOR",
-          "Opponent": "Toronto Raptors",
-          "SourceUrl": "https://www.nba.com/game/0022601221"
+          "StartAtTaipei": "2026-12-17T09:30:00+08:00",
+          "OpponentCode": "HOU",
+          "Opponent": "Houston Rockets",
+          "SourceUrl": "https://www.nba.com/game/0022600379"
         },
         {
-          "StartAtTaipei": "2026-12-13T06:00:00+08:00",
-          "OpponentCode": "MEM",
-          "Opponent": "Memphis Grizzlies",
-          "SourceUrl": "https://www.nba.com/game/0022600341"
+          "StartAtTaipei": "2026-12-19T09:00:00+08:00",
+          "OpponentCode": "PHX",
+          "Opponent": "Phoenix Suns",
+          "SourceUrl": "https://www.nba.com/game/0022600392"
         }
       ]
     },
@@ -564,56 +811,79 @@
       "TeamCode": "MIN",
       "Team": "Minnesota Timberwolves",
       "TotalGames": 3,
-      "RemainingGames": 0,
+      "RemainingGames": 3,
       "DatesTaipei": [
-        "2026-12-07",
-        "2026-12-11",
-        "2026-12-13"
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-07T08:00:00+08:00",
-          "OpponentCode": "LAC",
-          "Opponent": "LA Clippers",
-          "SourceUrl": "https://www.nba.com/game/0022601209"
+          "StartAtTaipei": "2026-12-15T10:00:00+08:00",
+          "OpponentCode": "UTA",
+          "Opponent": "Utah Jazz",
+          "SourceUrl": "https://www.nba.com/game/0022600364"
         },
         {
-          "StartAtTaipei": "2026-12-11T11:00:00+08:00",
-          "OpponentCode": "SAC",
-          "Opponent": "Sacramento Kings",
-          "SourceUrl": "https://www.nba.com/game/0022601225"
+          "StartAtTaipei": "2026-12-17T10:30:00+08:00",
+          "OpponentCode": "LAL",
+          "Opponent": "Los Angeles Lakers",
+          "SourceUrl": "https://www.nba.com/game/0022600380"
         },
         {
-          "StartAtTaipei": "2026-12-13T10:00:00+08:00",
-          "OpponentCode": "PHX",
-          "Opponent": "Phoenix Suns",
-          "SourceUrl": "https://www.nba.com/game/0022600346"
+          "StartAtTaipei": "2026-12-19T09:00:00+08:00",
+          "OpponentCode": "LAL",
+          "Opponent": "Los Angeles Lakers",
+          "SourceUrl": "https://www.nba.com/game/0022600393"
         }
       ]
     },
     {
       "TeamCode": "NOP",
       "Team": "New Orleans Pelicans",
-      "TotalGames": 2,
-      "RemainingGames": 0,
+      "TotalGames": 4,
+      "RemainingGames": 4,
       "DatesTaipei": [
-        "2026-12-08",
-        "2026-12-11"
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-08T09:00:00+08:00",
-          "OpponentCode": "GSW",
-          "Opponent": "Golden State Warriors",
-          "SourceUrl": "https://www.nba.com/game/0022601215"
+          "StartAtTaipei": "2026-12-14T10:00:00+08:00",
+          "OpponentCode": "SAC",
+          "Opponent": "Sacramento Kings",
+          "SourceUrl": "https://www.nba.com/game/0022600354"
         },
         {
-          "StartAtTaipei": "2026-12-11T08:30:00+08:00",
-          "OpponentCode": "BKN",
-          "Opponent": "Brooklyn Nets",
-          "SourceUrl": "https://www.nba.com/game/0022601219"
+          "StartAtTaipei": "2026-12-15T11:00:00+08:00",
+          "OpponentCode": "LAL",
+          "Opponent": "Los Angeles Lakers",
+          "SourceUrl": "https://www.nba.com/game/0022600365"
+        },
+        {
+          "StartAtTaipei": "2026-12-17T09:00:00+08:00",
+          "OpponentCode": "NYK",
+          "Opponent": "New York Knicks",
+          "SourceUrl": "https://www.nba.com/game/0022600377"
+        },
+        {
+          "StartAtTaipei": "2026-12-19T09:00:00+08:00",
+          "OpponentCode": "SAC",
+          "Opponent": "Sacramento Kings",
+          "SourceUrl": "https://www.nba.com/game/0022600394"
         }
       ]
     },
@@ -621,88 +891,115 @@
       "TeamCode": "NYK",
       "Team": "New York Knicks",
       "TotalGames": 3,
-      "RemainingGames": 0,
+      "RemainingGames": 3,
       "DatesTaipei": [
-        "2026-12-07",
-        "2026-12-11",
-        "2026-12-13"
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-07T07:00:00+08:00",
+          "StartAtTaipei": "2026-12-15T09:30:00+08:00",
+          "OpponentCode": "HOU",
+          "Opponent": "Houston Rockets",
+          "SourceUrl": "https://www.nba.com/game/0022600362"
+        },
+        {
+          "StartAtTaipei": "2026-12-17T09:00:00+08:00",
+          "OpponentCode": "NOP",
+          "Opponent": "New Orleans Pelicans",
+          "SourceUrl": "https://www.nba.com/game/0022600377"
+        },
+        {
+          "StartAtTaipei": "2026-12-19T08:00:00+08:00",
           "OpponentCode": "WAS",
           "Opponent": "Washington Wizards",
-          "SourceUrl": "https://www.nba.com/game/0022601208"
-        },
-        {
-          "StartAtTaipei": "2026-12-11T08:00:00+08:00",
-          "OpponentCode": "CHA",
-          "Opponent": "Charlotte Hornets",
-          "SourceUrl": "https://www.nba.com/game/0022601216"
-        },
-        {
-          "StartAtTaipei": "2026-12-13T09:30:00+08:00",
-          "OpponentCode": "MIA",
-          "Opponent": "Miami Heat",
-          "SourceUrl": "https://www.nba.com/game/0022600345"
+          "SourceUrl": "https://www.nba.com/game/0022600386"
         }
       ]
     },
     {
       "TeamCode": "OKC",
       "Team": "Oklahoma City Thunder",
-      "TotalGames": 2,
-      "RemainingGames": 0,
+      "TotalGames": 3,
+      "RemainingGames": 3,
       "DatesTaipei": [
-        "2026-12-07",
-        "2026-12-11"
+        "2026-12-14",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-14",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-07T08:00:00+08:00",
-          "OpponentCode": "LAL",
-          "Opponent": "Los Angeles Lakers",
-          "SourceUrl": "https://www.nba.com/game/0022601210"
+          "StartAtTaipei": "2026-12-14T04:30:00+08:00",
+          "OpponentCode": "TOR",
+          "Opponent": "Toronto Raptors",
+          "SourceUrl": "https://www.nba.com/game/0022600350"
         },
         {
-          "StartAtTaipei": "2026-12-11T10:00:00+08:00",
-          "OpponentCode": "PHX",
-          "Opponent": "Phoenix Suns",
-          "SourceUrl": "https://www.nba.com/game/0022601222"
+          "StartAtTaipei": "2026-12-17T09:00:00+08:00",
+          "OpponentCode": "SAC",
+          "Opponent": "Sacramento Kings",
+          "SourceUrl": "https://www.nba.com/game/0022600378"
+        },
+        {
+          "StartAtTaipei": "2026-12-19T08:00:00+08:00",
+          "OpponentCode": "CHA",
+          "Opponent": "Charlotte Hornets",
+          "SourceUrl": "https://www.nba.com/game/0022600384"
         }
       ]
     },
     {
       "TeamCode": "ORL",
       "Team": "Orlando Magic",
-      "TotalGames": 3,
-      "RemainingGames": 0,
+      "TotalGames": 4,
+      "RemainingGames": 4,
       "DatesTaipei": [
-        "2026-12-07",
-        "2026-12-11",
-        "2026-12-13"
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-20"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-20"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-07T07:00:00+08:00",
-          "OpponentCode": "CLE",
-          "Opponent": "Cleveland Cavaliers",
-          "SourceUrl": "https://www.nba.com/game/0022601207"
-        },
-        {
-          "StartAtTaipei": "2026-12-11T08:00:00+08:00",
-          "OpponentCode": "CHI",
-          "Opponent": "Chicago Bulls",
-          "SourceUrl": "https://www.nba.com/game/0022601217"
-        },
-        {
-          "StartAtTaipei": "2026-12-13T08:30:00+08:00",
+          "StartAtTaipei": "2026-12-15T08:00:00+08:00",
           "OpponentCode": "PHI",
           "Opponent": "Philadelphia 76ers",
-          "SourceUrl": "https://www.nba.com/game/0022600343"
+          "SourceUrl": "https://www.nba.com/game/0022600357"
+        },
+        {
+          "StartAtTaipei": "2026-12-17T08:00:00+08:00",
+          "OpponentCode": "CLE",
+          "Opponent": "Cleveland Cavaliers",
+          "SourceUrl": "https://www.nba.com/game/0022600372"
+        },
+        {
+          "StartAtTaipei": "2026-12-19T08:30:00+08:00",
+          "OpponentCode": "BKN",
+          "Opponent": "Brooklyn Nets",
+          "SourceUrl": "https://www.nba.com/game/0022600388"
+        },
+        {
+          "StartAtTaipei": "2026-12-20T08:00:00+08:00",
+          "OpponentCode": "ATL",
+          "Opponent": "Atlanta Hawks",
+          "SourceUrl": "https://www.nba.com/game/0022600397"
         }
       ]
     },
@@ -710,24 +1007,27 @@
       "TeamCode": "PHI",
       "Team": "Philadelphia 76ers",
       "TotalGames": 2,
-      "RemainingGames": 0,
+      "RemainingGames": 2,
       "DatesTaipei": [
-        "2026-12-11",
-        "2026-12-13"
+        "2026-12-15",
+        "2026-12-18"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-15",
+        "2026-12-18"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-11T08:00:00+08:00",
-          "OpponentCode": "DET",
-          "Opponent": "Detroit Pistons",
-          "SourceUrl": "https://www.nba.com/game/0022601227"
-        },
-        {
-          "StartAtTaipei": "2026-12-13T08:30:00+08:00",
+          "StartAtTaipei": "2026-12-15T08:00:00+08:00",
           "OpponentCode": "ORL",
           "Opponent": "Orlando Magic",
-          "SourceUrl": "https://www.nba.com/game/0022600343"
+          "SourceUrl": "https://www.nba.com/game/0022600357"
+        },
+        {
+          "StartAtTaipei": "2026-12-18T08:00:00+08:00",
+          "OpponentCode": "DAL",
+          "Opponent": "Dallas Mavericks",
+          "SourceUrl": "https://www.nba.com/game/0022600382"
         }
       ]
     },
@@ -735,131 +1035,195 @@
       "TeamCode": "PHX",
       "Team": "Phoenix Suns",
       "TotalGames": 3,
-      "RemainingGames": 0,
+      "RemainingGames": 3,
       "DatesTaipei": [
-        "2026-12-07",
-        "2026-12-11",
-        "2026-12-13"
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-07T04:30:00+08:00",
-          "OpponentCode": "HOU",
-          "Opponent": "Houston Rockets",
-          "SourceUrl": "https://www.nba.com/game/0022601205"
+          "StartAtTaipei": "2026-12-15T10:00:00+08:00",
+          "OpponentCode": "ATL",
+          "Opponent": "Atlanta Hawks",
+          "SourceUrl": "https://www.nba.com/game/0022600363"
         },
         {
-          "StartAtTaipei": "2026-12-11T10:00:00+08:00",
-          "OpponentCode": "OKC",
-          "Opponent": "Oklahoma City Thunder",
-          "SourceUrl": "https://www.nba.com/game/0022601222"
+          "StartAtTaipei": "2026-12-17T08:00:00+08:00",
+          "OpponentCode": "DET",
+          "Opponent": "Detroit Pistons",
+          "SourceUrl": "https://www.nba.com/game/0022600370"
         },
         {
-          "StartAtTaipei": "2026-12-13T10:00:00+08:00",
-          "OpponentCode": "MIN",
-          "Opponent": "Minnesota Timberwolves",
-          "SourceUrl": "https://www.nba.com/game/0022600346"
+          "StartAtTaipei": "2026-12-19T09:00:00+08:00",
+          "OpponentCode": "MIL",
+          "Opponent": "Milwaukee Bucks",
+          "SourceUrl": "https://www.nba.com/game/0022600392"
         }
       ]
     },
     {
       "TeamCode": "POR",
       "Team": "Portland Trail Blazers",
-      "TotalGames": 2,
-      "RemainingGames": 0,
+      "TotalGames": 3,
+      "RemainingGames": 3,
       "DatesTaipei": [
-        "2026-12-11",
-        "2026-12-13"
+        "2026-12-16",
+        "2026-12-18",
+        "2026-12-20"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-16",
+        "2026-12-18",
+        "2026-12-20"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-11T09:00:00+08:00",
-          "OpponentCode": "DAL",
-          "Opponent": "Dallas Mavericks",
-          "SourceUrl": "https://www.nba.com/game/0022601228"
+          "StartAtTaipei": "2026-12-16T12:00:00+08:00",
+          "OpponentCode": "DEN",
+          "Opponent": "Denver Nuggets",
+          "SourceUrl": "https://www.nba.com/game/0022600367"
         },
         {
-          "StartAtTaipei": "2026-12-13T11:00:00+08:00",
-          "OpponentCode": "ATL",
-          "Opponent": "Atlanta Hawks",
-          "SourceUrl": "https://www.nba.com/game/0022600348"
+          "StartAtTaipei": "2026-12-18T08:00:00+08:00",
+          "OpponentCode": "IND",
+          "Opponent": "Indiana Pacers",
+          "SourceUrl": "https://www.nba.com/game/0022600381"
+        },
+        {
+          "StartAtTaipei": "2026-12-20T07:00:00+08:00",
+          "OpponentCode": "CHA",
+          "Opponent": "Charlotte Hornets",
+          "SourceUrl": "https://www.nba.com/game/0022600396"
         }
       ]
     },
     {
       "TeamCode": "SAC",
       "Team": "Sacramento Kings",
-      "TotalGames": 2,
-      "RemainingGames": 0,
+      "TotalGames": 3,
+      "RemainingGames": 3,
       "DatesTaipei": [
-        "2026-12-07",
-        "2026-12-11"
+        "2026-12-14",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-14",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-07T10:00:00+08:00",
-          "OpponentCode": "DEN",
-          "Opponent": "Denver Nuggets",
-          "SourceUrl": "https://www.nba.com/game/0022601211"
+          "StartAtTaipei": "2026-12-14T10:00:00+08:00",
+          "OpponentCode": "NOP",
+          "Opponent": "New Orleans Pelicans",
+          "SourceUrl": "https://www.nba.com/game/0022600354"
         },
         {
-          "StartAtTaipei": "2026-12-11T11:00:00+08:00",
-          "OpponentCode": "MIN",
-          "Opponent": "Minnesota Timberwolves",
-          "SourceUrl": "https://www.nba.com/game/0022601225"
+          "StartAtTaipei": "2026-12-17T09:00:00+08:00",
+          "OpponentCode": "OKC",
+          "Opponent": "Oklahoma City Thunder",
+          "SourceUrl": "https://www.nba.com/game/0022600378"
+        },
+        {
+          "StartAtTaipei": "2026-12-19T09:00:00+08:00",
+          "OpponentCode": "NOP",
+          "Opponent": "New Orleans Pelicans",
+          "SourceUrl": "https://www.nba.com/game/0022600394"
         }
       ]
     },
     {
       "TeamCode": "SAS",
       "Team": "San Antonio Spurs",
-      "TotalGames": 2,
-      "RemainingGames": 0,
+      "TotalGames": 4,
+      "RemainingGames": 4,
       "DatesTaipei": [
-        "2026-12-09",
-        "2026-12-12"
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-09T10:30:00+08:00",
-          "OpponentCode": "MEM",
-          "Opponent": "Memphis Grizzlies",
-          "SourceUrl": "https://www.nba.com/game/0022601230"
+          "StartAtTaipei": "2026-12-14T08:00:00+08:00",
+          "OpponentCode": "LAC",
+          "Opponent": "LA Clippers",
+          "SourceUrl": "https://www.nba.com/game/0022600353"
         },
         {
-          "StartAtTaipei": "2026-12-12T09:00:00+08:00",
-          "OpponentCode": "BOS",
-          "Opponent": "Boston Celtics",
-          "SourceUrl": "https://www.nba.com/game/0062600001"
+          "StartAtTaipei": "2026-12-16T09:00:00+08:00",
+          "OpponentCode": "CLE",
+          "Opponent": "Cleveland Cavaliers",
+          "SourceUrl": "https://www.nba.com/game/0022600366"
+        },
+        {
+          "StartAtTaipei": "2026-12-17T08:30:00+08:00",
+          "OpponentCode": "TOR",
+          "Opponent": "Toronto Raptors",
+          "SourceUrl": "https://www.nba.com/game/0022600374"
+        },
+        {
+          "StartAtTaipei": "2026-12-19T09:00:00+08:00",
+          "OpponentCode": "CHI",
+          "Opponent": "Chicago Bulls",
+          "SourceUrl": "https://www.nba.com/game/0022600395"
         }
       ]
     },
     {
       "TeamCode": "TOR",
       "Team": "Toronto Raptors",
-      "TotalGames": 2,
-      "RemainingGames": 0,
+      "TotalGames": 4,
+      "RemainingGames": 4,
       "DatesTaipei": [
-        "2026-12-08",
-        "2026-12-11"
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-08T08:30:00+08:00",
-          "OpponentCode": "CHA",
-          "Opponent": "Charlotte Hornets",
-          "SourceUrl": "https://www.nba.com/game/0022601213"
+          "StartAtTaipei": "2026-12-14T04:30:00+08:00",
+          "OpponentCode": "OKC",
+          "Opponent": "Oklahoma City Thunder",
+          "SourceUrl": "https://www.nba.com/game/0022600350"
         },
         {
-          "StartAtTaipei": "2026-12-11T09:00:00+08:00",
-          "OpponentCode": "MIL",
-          "Opponent": "Milwaukee Bucks",
-          "SourceUrl": "https://www.nba.com/game/0022601221"
+          "StartAtTaipei": "2026-12-15T08:00:00+08:00",
+          "OpponentCode": "CHA",
+          "Opponent": "Charlotte Hornets",
+          "SourceUrl": "https://www.nba.com/game/0022600355"
+        },
+        {
+          "StartAtTaipei": "2026-12-17T08:30:00+08:00",
+          "OpponentCode": "SAS",
+          "Opponent": "San Antonio Spurs",
+          "SourceUrl": "https://www.nba.com/game/0022600374"
+        },
+        {
+          "StartAtTaipei": "2026-12-19T08:00:00+08:00",
+          "OpponentCode": "GSW",
+          "Opponent": "Golden State Warriors",
+          "SourceUrl": "https://www.nba.com/game/0022600390"
         }
       ]
     },
@@ -867,31 +1231,35 @@
       "TeamCode": "UTA",
       "Team": "Utah Jazz",
       "TotalGames": 3,
-      "RemainingGames": 0,
+      "RemainingGames": 3,
       "DatesTaipei": [
-        "2026-12-07",
-        "2026-12-11",
-        "2026-12-13"
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-07T06:00:00+08:00",
-          "OpponentCode": "MIL",
-          "Opponent": "Milwaukee Bucks",
-          "SourceUrl": "https://www.nba.com/game/0022601206"
+          "StartAtTaipei": "2026-12-15T10:00:00+08:00",
+          "OpponentCode": "MIN",
+          "Opponent": "Minnesota Timberwolves",
+          "SourceUrl": "https://www.nba.com/game/0022600364"
         },
         {
-          "StartAtTaipei": "2026-12-11T11:00:00+08:00",
-          "OpponentCode": "LAL",
-          "Opponent": "Los Angeles Lakers",
-          "SourceUrl": "https://www.nba.com/game/0022601224"
+          "StartAtTaipei": "2026-12-17T09:00:00+08:00",
+          "OpponentCode": "CHI",
+          "Opponent": "Chicago Bulls",
+          "SourceUrl": "https://www.nba.com/game/0022600375"
         },
         {
-          "StartAtTaipei": "2026-12-13T10:30:00+08:00",
-          "OpponentCode": "DEN",
-          "Opponent": "Denver Nuggets",
-          "SourceUrl": "https://www.nba.com/game/0022600347"
+          "StartAtTaipei": "2026-12-19T08:30:00+08:00",
+          "OpponentCode": "BOS",
+          "Opponent": "Boston Celtics",
+          "SourceUrl": "https://www.nba.com/game/0022600387"
         }
       ]
     },
@@ -899,31 +1267,35 @@
       "TeamCode": "WAS",
       "Team": "Washington Wizards",
       "TotalGames": 3,
-      "RemainingGames": 0,
+      "RemainingGames": 3,
       "DatesTaipei": [
-        "2026-12-07",
-        "2026-12-11",
-        "2026-12-13"
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "RemainingDatesTaipei": [],
+      "RemainingDatesTaipei": [
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-19"
+      ],
       "VerifiedGames": [
         {
-          "StartAtTaipei": "2026-12-07T07:00:00+08:00",
+          "StartAtTaipei": "2026-12-15T08:30:00+08:00",
+          "OpponentCode": "BOS",
+          "Opponent": "Boston Celtics",
+          "SourceUrl": "https://www.nba.com/game/0022600358"
+        },
+        {
+          "StartAtTaipei": "2026-12-17T08:00:00+08:00",
+          "OpponentCode": "BOS",
+          "Opponent": "Boston Celtics",
+          "SourceUrl": "https://www.nba.com/game/0022600368"
+        },
+        {
+          "StartAtTaipei": "2026-12-19T08:00:00+08:00",
           "OpponentCode": "NYK",
           "Opponent": "New York Knicks",
-          "SourceUrl": "https://www.nba.com/game/0022601208"
-        },
-        {
-          "StartAtTaipei": "2026-12-11T08:00:00+08:00",
-          "OpponentCode": "IND",
-          "Opponent": "Indiana Pacers",
-          "SourceUrl": "https://www.nba.com/game/0022601218"
-        },
-        {
-          "StartAtTaipei": "2026-12-13T08:00:00+08:00",
-          "OpponentCode": "CHA",
-          "Opponent": "Charlotte Hornets",
-          "SourceUrl": "https://www.nba.com/game/0022600342"
+          "SourceUrl": "https://www.nba.com/game/0022600386"
         }
       ]
     }
