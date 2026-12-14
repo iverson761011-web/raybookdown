@@ -1,4 +1,4 @@
-import {TARGET,normalizeSearch} from './dashboard-model.mjs';
+import {TARGET,normalizeSearch} from './dashboard-model.mjs?v=20261214-1';
 
 const record=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
 const forbidden=/^(?:access[_-]?token|refresh[_-]?token|id[_-]?token|token|client[_-]?secret|secret|password|authorization|cookie|credentials?|bearer|code[_-]?verifier|code[_-]?challenge|state|session|mcp[_-]?session[_-]?id|league[_-]?(?:id|key)|team[_-]?(?:id|key)|player[_-]?(?:id|key))$/i;

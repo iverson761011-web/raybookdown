@@ -1,4 +1,4 @@
-import {SECOND_PROFILE} from './league-targets.mjs';
+import {SECOND_PROFILE} from './league-targets.mjs?v=20261214-1';
 // User-entered league codes stay in this browser; they are not authorization.
 const KEY='raybookdown:league-list:v1';
 export const DEFAULT_LEAGUE=Object.freeze({key:'default',name:'Funny League 2026–27',season:'2026'});

@@ -1,5 +1,5 @@
-import {beginSourceRefresh,observeSourceRefresh,WORKFLOW_URL,WORKFLOW_RUNS_URL} from './refresh-model.mjs';
-import {formatTaipei} from './dashboard-model.mjs';
+import {beginSourceRefresh,observeSourceRefresh,WORKFLOW_URL,WORKFLOW_RUNS_URL} from './refresh-model.mjs?v=20261214-1';
+import {formatTaipei} from './dashboard-model.mjs?v=20261214-1';
 
 const SOURCE_NAMES={Rules:'聯盟規則',Roster:'球員名單',Matchup:'比分與各比項',Transactions:'Add／Drop',Budget:'取得額度',Market:'自由市場',Schedule:'NBA 賽程',LeagueAnalysis:'聯盟各隊分析'};
 const PHASE_TEXT={idle:'尚未要求來源刷新。',awaiting_trigger:'請在新開的 GitHub 頁面選 main，再按 Run workflow。本站尚未確認雲端工作已啟動。',queued:'已確認新的 main 手動同步正在排隊。',running:'雲端正在向來源讀取資料。完成後會核對新的公開資料與來源時間。',success:'已確認本次雲端讀取與新快照。這代表重新讀取來源，不保證上游已提供即時最新資訊。',partial:'本次刷新有部分來源未取得完整的新資料，請查看下方狀態與時間。',failed:'雲端工作未成功；保留原資料時間，請查看同步紀錄。',unconfirmed:'尚未確認本次的新來源資料。可能仍待啟動、發布或連線核對，舊快照不會標示為已刷新。'};
