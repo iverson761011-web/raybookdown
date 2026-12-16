@@ -1,7 +1,7 @@
 {
   "SchemaVersion": 1,
   "Status": "ready",
-  "GeneratedAtUtc": "2026-12-16T09:56:38.900Z",
+  "GeneratedAtUtc": "2026-12-16T15:12:11.911Z",
   "ReportDateET": "2026-12-15",
   "Strategy": "aggressive_week",
   "Reasons": [
@@ -9,6 +9,31 @@
     "另有44位可依本隊缺口做條件式觀察；觀察與加入建議分開顯示。"
   ],
   "Candidates": [
+    {
+      "Player": "Isaac Okoro",
+      "TeamCode": "CHI",
+      "Availability": "free_agent",
+      "RemainingGames": 3,
+      "SampleGames7": 3,
+      "SampleGames14": 5,
+      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
+      "Recommendation": "條件式可評估加入：醫療狀態未知、信心較低；僅情境淨增益較佳，非健康或出賽保證",
+      "Reasons": [
+        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
+        "以7/14日每場數據65%/35%混合估算，與Brayden Burries在相同標示期間的剩餘排程做假設替換比較。",
+        "BLK估計差+1.7",
+        "MIN估計差+35.3",
+        "OREB估計差+2.9"
+      ],
+      "Tradeoffs": [
+        "ST估計差-0.790",
+        "FT%估計差-0.032",
+        "A/T估計差-0.122",
+        "比較未估計對手後續增量；FG/FT依投進與出手加權，A/T依AST及TO合計，沒有直接平均百分比。",
+        "比較對象醫療狀態未知；僅作條件式情境，不據此建議移除。"
+      ],
+      "DropOptions": []
+    },
     {
       "Player": "Buddy Hield",
       "TeamCode": "CHI",
@@ -468,25 +493,25 @@
   "Sources": [
     {
       "Name": "Flaim / Yahoo Roster",
-      "RetrievedAtUtc": "2026-12-16T09:56:18.300Z",
+      "RetrievedAtUtc": "2026-12-16T15:11:50.591Z",
       "SourceUpdatedAtUtc": null,
       "Url": null
     },
     {
       "Name": "Flaim / Yahoo Market",
-      "RetrievedAtUtc": "2026-12-16T09:56:21.866Z",
+      "RetrievedAtUtc": "2026-12-16T15:11:54.293Z",
       "SourceUpdatedAtUtc": null,
       "Url": null
     },
     {
       "Name": "Flaim / Yahoo Matchup",
-      "RetrievedAtUtc": "2026-12-16T09:56:18.753Z",
+      "RetrievedAtUtc": "2026-12-16T15:11:51.044Z",
       "SourceUpdatedAtUtc": null,
       "Url": null
     },
     {
       "Name": "Flaim / Yahoo Budget",
-      "RetrievedAtUtc": "2026-12-16T09:56:19.738Z",
+      "RetrievedAtUtc": "2026-12-16T15:11:51.952Z",
       "SourceUpdatedAtUtc": null,
       "Url": null
     },
@@ -498,19 +523,19 @@
     },
     {
       "Name": "NBA官方完整比賽日",
-      "RetrievedAtUtc": "2026-12-16T09:56:04.026Z",
+      "RetrievedAtUtc": "2026-12-16T15:11:37.449Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/games?date=2026-12-15"
     },
     {
       "Name": "NBA官方傷勢報告",
-      "RetrievedAtUtc": "2026-12-16T09:56:06.941Z",
-      "SourceUpdatedAtUtc": "2026-12-16T09:45:00.000Z",
-      "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_45AM.pdf"
+      "RetrievedAtUtc": "2026-12-16T15:11:39.323Z",
+      "SourceUpdatedAtUtc": "2026-12-16T15:00:00.000Z",
+      "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_10_00AM.pdf"
     },
     {
       "Name": "NBA官方週賽程",
-      "RetrievedAtUtc": "2026-12-16T09:56:38.101Z",
+      "RetrievedAtUtc": "2026-12-16T15:12:10.940Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/teams"
     },
@@ -564,15 +589,15 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-15T16:08:46.102Z",
-      "SourceUpdatedAtUtc": null,
-      "Url": "https://www.nba.com/game/mia-vs-chi-0022600359/box-score"
-    },
-    {
-      "Name": "NBA官方比賽統計",
       "RetrievedAtUtc": "2026-12-15T16:08:49.621Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/atl-vs-phx-0022600363/box-score"
+    },
+    {
+      "Name": "NBA官方比賽統計",
+      "RetrievedAtUtc": "2026-12-15T16:08:46.102Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": "https://www.nba.com/game/mia-vs-chi-0022600359/box-score"
     },
     {
       "Name": "NBA官方比賽統計",
@@ -660,7 +685,7 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-16T09:56:03.640Z",
+      "RetrievedAtUtc": "2026-12-16T15:11:37.091Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/den-vs-uta-0022600347/box-score"
     },
@@ -738,7 +763,7 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-16T09:56:02.528Z",
+      "RetrievedAtUtc": "2026-12-16T15:11:36.935Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/uta-vs-lal-0022601224/box-score"
     },
@@ -768,7 +793,7 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-16T09:56:02.455Z",
+      "RetrievedAtUtc": "2026-12-16T15:11:35.644Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/gsw-vs-nop-0022601215/box-score"
     },
@@ -804,7 +829,7 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-16T09:56:02.213Z",
+      "RetrievedAtUtc": "2026-12-16T15:11:35.384Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/was-vs-nyk-0022601208/box-score"
     },
@@ -816,7 +841,7 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-16T09:56:03.328Z",
+      "RetrievedAtUtc": "2026-12-16T15:11:36.886Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/lal-vs-okc-0022601210/box-score"
     },
@@ -864,7 +889,7 @@
     },
     {
       "Name": "NBA官方比賽統計",
-      "RetrievedAtUtc": "2026-12-16T09:56:01.204Z",
+      "RetrievedAtUtc": "2026-12-16T15:11:35.060Z",
       "SourceUpdatedAtUtc": null,
       "Url": "https://www.nba.com/game/was-vs-mia-0022600337/box-score"
     },
