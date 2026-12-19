@@ -1,12 +1,13 @@
 {
   "SchemaVersion": 1,
-  "Status": "ready",
+  "Status": "waiting",
   "GeneratedAtUtc": "2026-12-18T10:26:30.528Z",
   "ReportDateET": "2026-12-17",
   "Strategy": "aggressive_week",
   "Reasons": [
     "加入建議僅列已通過樣本、傷勢、場次、取得方式及完整正向比較的候選。",
-    "另有76位可依本隊缺口做條件式觀察；觀察與加入建議分開顯示。"
+    "另有76位可依本隊缺口做條件式觀察；觀察與加入建議分開顯示。",
+    "等待完賽期間尚未重新核實本隊缺口與比較球員；已清除舊觀察適配及不再合格的加入項目，待下一份完整報告重算。"
   ],
   "Candidates": [
     {
@@ -60,214 +61,7 @@
       "DropOptions": []
     }
   ],
-  "WatchCandidates": [
-    {
-      "Player": "Quentin Grimes",
-      "TeamCode": "LAL",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 2,
-      "SampleGames14": 4,
-      "InjuryStatus": "未知：球隊尚未確認提交適用的官方報告",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-        "依RayBookDown的接近比項3PTM、MIN整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Ivica Zubac與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "3PTM估計差+7.3",
-        "MIN估計差+69.9",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "A/T估計差-0.292",
-        "TO估計差+6.5（失誤較少較好）",
-        "FG%估計差-0.002",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Buddy Hield",
-      "TeamCode": "CHI",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 3,
-      "SampleGames14": 5,
-      "InjuryStatus": "未知：球隊尚未確認提交適用的官方報告",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-        "依RayBookDown的接近比項3PTM、MIN整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Ivica Zubac與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "3PTM估計差+6.3",
-        "MIN估計差+32.4"
-      ],
-      "Tradeoffs": [
-        "TO估計差+1.3（失誤較少較好）",
-        "A/T估計差-0.003",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Grayson Allen",
-      "TeamCode": "CHA",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 3,
-      "SampleGames14": 5,
-      "InjuryStatus": "未知：球隊尚未確認提交適用的官方報告",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-        "依RayBookDown的接近比項3PTM、MIN整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Ivica Zubac與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "3PTM估計差+4.6",
-        "MIN估計差+57.6"
-      ],
-      "Tradeoffs": [
-        "FG%估計差-0.007",
-        "TO估計差+2.1（失誤較少較好）",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Daniss Jenkins",
-      "TeamCode": "DET",
-      "Availability": "waivers",
-      "RemainingGames": 1,
-      "SampleGames7": 3,
-      "SampleGames14": 5,
-      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-        "讓渡開放時間與時區尚未核實，僅列觀察；球隊剩餘排定場次不等於可用場次。",
-        "依RayBookDown的接近比項3PTM、MIN整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Ivica Zubac與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "3PTM估計差+4.0",
-        "MIN估計差+32.8"
-      ],
-      "Tradeoffs": [
-        "TO估計差+2.4（失誤較少較好）",
-        "A/T估計差-0.061",
-        "FG%估計差-0.002",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Tre Jones",
-      "TeamCode": "CHI",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 3,
-      "SampleGames14": 5,
-      "InjuryStatus": "未知：球隊尚未確認提交適用的官方報告",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-        "依RayBookDown的接近比項DD、MIN、3PTM整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Ivica Zubac與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "DD估計差+0.573",
-        "MIN估計差+40.2",
-        "3PTM估計差+0.140"
-      ],
-      "Tradeoffs": [
-        "TO估計差+6.0（失誤較少較好）",
-        "A/T估計差-0.061",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Jake LaRavia",
-      "TeamCode": "LAL",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 2,
-      "SampleGames14": 4,
-      "InjuryStatus": "未知：球隊尚未確認提交適用的官方報告",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-        "依RayBookDown的接近比項MIN、3PTM整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Ivica Zubac與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "MIN估計差+55.2",
-        "3PTM估計差+2.0",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "TO估計差+1.6（失誤較少較好）",
-        "FT%估計差-0.006",
-        "FG%估計差-0.000",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Collin Sexton",
-      "TeamCode": "LAL",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 2,
-      "SampleGames14": 4,
-      "InjuryStatus": "未知：球隊尚未確認提交適用的官方報告",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-        "依RayBookDown的接近比項3PTM、MIN整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Ivica Zubac與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "3PTM估計差+2.8",
-        "MIN估計差+29.7",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "A/T估計差-0.268",
-        "TO估計差+5.5（失誤較少較好）",
-        "FG%估計差-0.002",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "De'Anthony Melton",
-      "TeamCode": "GSW",
-      "Availability": "free_agent",
-      "RemainingGames": 1,
-      "SampleGames7": 2,
-      "SampleGames14": 3,
-      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-        "依RayBookDown的接近比項3PTM、MIN整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Ivica Zubac與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "3PTM估計差+3.1",
-        "MIN估計差+24.0",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "A/T估計差-0.078",
-        "TO估計差+2.0（失誤較少較好）",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    }
-  ],
+  "WatchCandidates": [],
   "DropReviews": [
     {
       "Player": "Brayden Burries",
@@ -288,7 +82,7 @@
       "SampleGames7": 3,
       "SampleGames14": 5,
       "RemainingGames": 1,
-      "Review": "保留：Yahoo標示不可丟棄",
+      "Review": "保留：目前Yahoo標示不可丟棄；原報告表現比較未重算。",
       "Reasons": [
         "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
@@ -367,7 +161,7 @@
       "SampleGames7": 2,
       "SampleGames14": 4,
       "RemainingGames": 1,
-      "Review": "保留：Yahoo標示不可丟棄",
+      "Review": "保留：目前Yahoo標示不可丟棄；原報告表現比較未重算。",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
         "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
@@ -446,6 +240,24 @@
     }
   ],
   "Sources": [
+    {
+      "Name": "本次Flaim / Yahoo候選現況核對 Roster",
+      "RetrievedAtUtc": "2026-12-19T01:29:22.168Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": null
+    },
+    {
+      "Name": "本次Flaim / Yahoo候選現況核對 Market",
+      "RetrievedAtUtc": "2026-12-19T01:29:25.251Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": null
+    },
+    {
+      "Name": "本次NBA官方傷勢候選現況核對",
+      "RetrievedAtUtc": "2026-12-19T01:29:09.864Z",
+      "SourceUpdatedAtUtc": "2026-12-19T01:15:00.000Z",
+      "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_08_15PM.pdf"
+    },
     {
       "Name": "Flaim / Yahoo Roster",
       "RetrievedAtUtc": "2026-12-18T10:26:09.657Z",
@@ -889,6 +701,8 @@
     "以下為7/14日樣本與排定場次的情境估算，非實際出賽或類別勝率保證。",
     "對手後續增量、可用欄位、每週Add餘額與操作合法性仍需在Yahoo確認。",
     "本週剩餘Add未知或來源已過期；沒有從每週上限或觀察交易筆數推算可用額度。",
-    "Yahoo對戰週起訖與時區未核實；場次僅採標示的台灣日曆週，不宣稱等同Yahoo計次期間。"
+    "Yahoo對戰週起訖與時區未核實；場次僅採標示的台灣日曆週，不宣稱等同Yahoo計次期間。",
+    "目前目標美東2026-12-18尚未全部完賽；保留美東2026-12-17舊報告與原產生時間，未當作新完賽建議。",
+    "等待期間只另行核對目前持有／取得狀態、官方傷勢與保護標記；原GeneratedAtUtc、報告日期、樣本、剩餘場次及表現估算均未更新，也未產生新排序。"
   ]
 }
