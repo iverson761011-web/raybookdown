@@ -1,12 +1,13 @@
 {
   "SchemaVersion": 1,
-  "Status": "ready",
+  "Status": "waiting",
   "GeneratedAtUtc": "2026-12-23T11:16:54.717Z",
   "ReportDateET": "2026-12-22",
   "Strategy": "aggressive_week",
   "Reasons": [
     "加入建議僅列已通過樣本、傷勢、場次、取得方式及完整正向比較的候選。",
-    "另有43位可依本隊缺口做條件式觀察；觀察與加入建議分開顯示。"
+    "另有43位可依本隊缺口做條件式觀察；觀察與加入建議分開顯示。",
+    "等待完賽期間尚未重新核實本隊缺口與比較球員；已清除舊觀察適配及不再合格的加入項目，待下一份完整報告重算。"
   ],
   "Candidates": [
     {
@@ -79,31 +80,6 @@
         "ST估計差-0.950",
         "OREB估計差-1.5",
         "PTS估計差-3.6",
-        "比較未估計對手後續增量；FG/FT依投進與出手加權，A/T依AST及TO合計，沒有直接平均百分比。",
-        "比較對象醫療狀態未知；僅作條件式情境，不據此建議移除。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Jake LaRavia",
-      "TeamCode": "LAL",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 4,
-      "SampleGames14": 6,
-      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
-      "Recommendation": "條件式可評估加入：醫療狀態未知、信心較低；僅情境淨增益較佳，非健康或出賽保證",
-      "Reasons": [
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-        "以7/14日每場數據65%/35%混合估算，與Brayden Burries在相同標示期間的剩餘排程做假設替換比較。",
-        "BLK估計差+0.558",
-        "MIN估計差+32.8",
-        "DREB估計差+2.0"
-      ],
-      "Tradeoffs": [
-        "FT%估計差-0.013",
-        "TO估計差+0.408（失誤較少較好）",
-        "OREB估計差-0.275",
         "比較未估計對手後續增量；FG/FT依投進與出手加權，A/T依AST及TO合計，沒有直接平均百分比。",
         "比較對象醫療狀態未知；僅作條件式情境，不據此建議移除。"
       ],
@@ -183,252 +159,9 @@
         "比較對象醫療狀態未知；僅作條件式情境，不據此建議移除。"
       ],
       "DropOptions": []
-    },
-    {
-      "Player": "Scoot Henderson",
-      "TeamCode": "POR",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 3,
-      "SampleGames14": 6,
-      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
-      "Recommendation": "條件式可評估加入：醫療狀態未知、信心較低；僅情境淨增益較佳，非健康或出賽保證",
-      "Reasons": [
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-        "以7/14日每場數據65%/35%混合估算，與Brayden Burries在相同標示期間的剩餘排程做假設替換比較。",
-        "3PTM估計差+3.4",
-        "MIN估計差+22.7",
-        "PTS估計差+9.5"
-      ],
-      "Tradeoffs": [
-        "TO估計差+2.5（失誤較少較好）",
-        "DREB估計差-1.0",
-        "FG%估計差-0.018",
-        "比較未估計對手後續增量；FG/FT依投進與出手加權，A/T依AST及TO合計，沒有直接平均百分比。",
-        "比較對象醫療狀態未知；僅作條件式情境，不據此建議移除。"
-      ],
-      "DropOptions": []
     }
   ],
-  "WatchCandidates": [
-    {
-      "Player": "Deandre Ayton",
-      "TeamCode": "WAS",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 1,
-      "SampleGames14": 1,
-      "InjuryStatus": "未知：球隊尚未確認提交適用的官方報告",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-        "依RayBookDown的接近比項BLK、DREB、PTS整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Brayden Burries與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+4.0",
-        "DREB估計差+12.5",
-        "PTS估計差+1.7",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "3PTM估計差-1.4",
-        "ST估計差-2.0",
-        "AST估計差-3.7",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Goga Bitadze",
-      "TeamCode": "ORL",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 3,
-      "SampleGames14": 6,
-      "InjuryStatus": "未知：球隊尚未確認提交適用的官方報告",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-        "依RayBookDown的接近比項BLK、DREB、PTS整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Brayden Burries與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+2.1",
-        "DREB估計差+9.5",
-        "PTS估計差+2.2",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "3PTM估計差-1.4",
-        "ST估計差-1.8",
-        "FT%估計差-0.012",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "De'Anthony Melton",
-      "TeamCode": "GSW",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 0,
-      "SampleGames14": 2,
-      "InjuryStatus": "未知：球隊尚未確認提交適用的官方報告",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-        "依RayBookDown的接近比項BLK、PTS整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Brayden Burries與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+3.0",
-        "PTS估計差+14.7",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "TO估計差+2.5（失誤較少較好）",
-        "DREB估計差-0.475",
-        "OREB估計差-0.950",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Yves Missi",
-      "TeamCode": "NOP",
-      "Availability": "waivers",
-      "RemainingGames": 2,
-      "SampleGames7": 4,
-      "SampleGames14": 7,
-      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-        "讓渡開放時間與時區尚未核實，僅列觀察；球隊剩餘排定場次不等於可用場次。",
-        "依RayBookDown的接近比項BLK、DREB、PTS整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Brayden Burries與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+2.4",
-        "DREB估計差+0.800",
-        "PTS估計差+0.125"
-      ],
-      "Tradeoffs": [
-        "3PTM估計差-1.4",
-        "FT%估計差-0.015",
-        "ST估計差-1.1",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Robert Williams III",
-      "TeamCode": "POR",
-      "Availability": "waivers",
-      "RemainingGames": 2,
-      "SampleGames7": 3,
-      "SampleGames14": 6,
-      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-        "讓渡開放時間與時區尚未核實，僅列觀察；球隊剩餘排定場次不等於可用場次。",
-        "依RayBookDown的接近比項BLK、DREB整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Brayden Burries與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+2.0",
-        "DREB估計差+3.2"
-      ],
-      "Tradeoffs": [
-        "FT%估計差-0.026",
-        "3PTM估計差-1.4",
-        "ST估計差-0.900",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Andre Drummond",
-      "TeamCode": "NYK",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 0,
-      "SampleGames14": 2,
-      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-        "依RayBookDown的接近比項BLK整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Brayden Burries與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+3.0",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "PTS估計差-12.3",
-        "3PTM估計差-1.4",
-        "ST估計差-2.0",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Miles McBride",
-      "TeamCode": "NYK",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 0,
-      "SampleGames14": 1,
-      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-        "依RayBookDown的接近比項BLK、DREB整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Brayden Burries與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+2.0",
-        "DREB估計差+2.5",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "AST估計差-3.7",
-        "FG%估計差-0.024",
-        "PTS估計差-4.3",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    },
-    {
-      "Player": "Landry Shamet",
-      "TeamCode": "NYK",
-      "Availability": "free_agent",
-      "RemainingGames": 2,
-      "SampleGames7": 1,
-      "SampleGames14": 4,
-      "InjuryStatus": "醫療未知（球隊已提交、未列名；不代表健康）",
-      "Recommendation": "個別化觀察：可能適合本隊缺口，尚未通過完整加入條件",
-      "Reasons": [
-        "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
-        "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
-        "依RayBookDown的接近比項BLK、PTS、DREB整理，並非自由市場原始排名。",
-        "僅以已核實的近7/14日樣本，假設比較Brayden Burries與本候選在標示期間的排定場次；這不是建議移除該球員。",
-        "BLK估計差+1.5",
-        "PTS估計差+17.3",
-        "DREB估計差+1.1",
-        "觀察樣本或逐場覆蓋未達正式推薦門檻；上述只是待確認的條件式適配。"
-      ],
-      "Tradeoffs": [
-        "FT%估計差-0.011",
-        "AST估計差-1.5",
-        "A/T估計差-0.026",
-        "尚未通過完整加入條件；傷勢、讓渡生效、可用位置與實際出賽必須另行核實。",
-        "比較沒有估計對手後續增量，亦不是整體實力、健康或可出賽保證。"
-      ],
-      "DropOptions": []
-    }
-  ],
+  "WatchCandidates": [],
   "DropReviews": [
     {
       "Player": "Brayden Burries",
@@ -449,7 +182,7 @@
       "SampleGames7": 4,
       "SampleGames14": 7,
       "RemainingGames": 1,
-      "Review": "保留：Yahoo標示不可丟棄",
+      "Review": "保留：目前Yahoo標示不可丟棄；原報告表現比較未重算。",
       "Reasons": [
         "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
         "尚未同時達到兩觀察窗與多場下滑條件，保留觀察，不因單場低迷建議移除。"
@@ -476,13 +209,14 @@
       "SampleGames7": 2,
       "SampleGames14": 5,
       "RemainingGames": 2,
-      "Review": "暫緩換人判斷：傷勢風險或醫療狀態未知，不把缺賽／復健視為真實能力下滑",
+      "Review": "觀察舊報告：目前持有狀態或保護欄位未知，不能視為可移除。",
       "Reasons": [
         "7/14日樣本各需至少3場，且觀察期間官方比分與統計覆蓋需完整。",
         "未以沒有傷勢列項推定健康；需等球隊適用日期報告。",
-        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
+        "沒有足夠的前7/14日基準，不以一場低迷判定該移除。",
+        "目前陣容／不可丟棄欄位未核實；舊保護標記不作為現在的移除依據。"
       ],
-      "Protected": false
+      "Protected": null
     },
     {
       "Player": "Zion Williamson",
@@ -570,7 +304,7 @@
       "SampleGames7": 3,
       "SampleGames14": 5,
       "RemainingGames": 1,
-      "Review": "保留：Yahoo標示不可丟棄",
+      "Review": "保留：目前Yahoo標示不可丟棄；原報告表現比較未重算。",
       "Reasons": [
         "已核實球隊提交適用日期報告，但未列名並非健康確認；只可做醫療未知的條件情境，降低信心。",
         "沒有足夠的前7/14日基準，不以一場低迷判定該移除。"
@@ -607,6 +341,24 @@
     }
   ],
   "Sources": [
+    {
+      "Name": "本次Flaim / Yahoo候選現況核對 Roster",
+      "RetrievedAtUtc": "2026-12-24T02:51:43.519Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": null
+    },
+    {
+      "Name": "本次Flaim / Yahoo候選現況核對 Market",
+      "RetrievedAtUtc": "2026-12-24T02:51:46.560Z",
+      "SourceUpdatedAtUtc": null,
+      "Url": null
+    },
+    {
+      "Name": "本次NBA官方傷勢候選現況核對",
+      "RetrievedAtUtc": "2026-12-24T02:51:32.079Z",
+      "SourceUpdatedAtUtc": "2026-12-24T02:45:00.000Z",
+      "Url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_09_45PM.pdf"
+    },
     {
       "Name": "Flaim / Yahoo Roster",
       "RetrievedAtUtc": "2026-12-23T11:16:37.933Z",
@@ -1050,6 +802,8 @@
     "以下為7/14日樣本與排定場次的情境估算，非實際出賽或類別勝率保證。",
     "對手後續增量、可用欄位、每週Add餘額與操作合法性仍需在Yahoo確認。",
     "本週剩餘Add未知或來源已過期；沒有從每週上限或觀察交易筆數推算可用額度。",
-    "Yahoo對戰週起訖與時區未核實；場次僅採標示的台灣日曆週，不宣稱等同Yahoo計次期間。"
+    "Yahoo對戰週起訖與時區未核實；場次僅採標示的台灣日曆週，不宣稱等同Yahoo計次期間。",
+    "目前目標美東2026-12-23尚未全部完賽；保留美東2026-12-22舊報告與原產生時間，未當作新完賽建議。",
+    "等待期間只另行核對目前持有／取得狀態、官方傷勢與保護標記；原GeneratedAtUtc、報告日期、樣本、剩餘場次及表現估算均未更新，也未產生新排序。"
   ]
 }
